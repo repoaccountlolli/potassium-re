@@ -1,0 +1,1 @@
+STATUS: DONE 2026-11-29. Verdict: NEGATIVE — Potassium.dll does NOT import iphlpapi. 10 searches ran (5 strings, 3 XOR-C4 byte patterns, 2 grep passes). All empty. Reconciles F64's "iphlpapi listed" claim as incorrect for this SHA256. Deliverable: 2026-11-29-F130-iphlpapi.md.

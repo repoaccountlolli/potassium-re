@@ -1,0 +1,594 @@
+[
+  {
+    "idx": 200,
+    "file_off": "0x4e3230",
+    "va": "0x1804e4830",
+    "ciphertext": ".?AVKnqyjw@HwduytUU@@",
+    "decoded": ".?AVFilter@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 201,
+    "file_off": "0x4e3378",
+    "va": "0x1804e4978",
+    "ciphertext": ".?AVXMF701@HwduytUU@@",
+    "decoded": ".?AVSHA256@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 202,
+    "file_off": "0x4e34f8",
+    "va": "0x1804e4af8",
+    "ciphertext": ".?AVHwduytRfyjwnfq@HwduytUU@@",
+    "decoded": ".?AVCryptoMaterial@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 203,
+    "file_off": "0x4e3528",
+    "va": "0x1804e4b28",
+    "ciphertext": ".?AVWfsitrSzrgjwLjsjwfytw@HwduytUU@@",
+    "decoded": ".?AVRandomNumberGenerator@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 204,
+    "file_off": "0x4e3618",
+    "va": "0x1804e4c18",
+    "ciphertext": ".?AVGqthpHnumjw@HwduytUU@@",
+    "decoded": ".?AVBlockCipher@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 205,
+    "file_off": "0x4e3648",
+    "va": "0x1804e4c48",
+    "ciphertext": ".?AVHqtsfgqj@HwduytUU@@",
+    "decoded": ".?AVClonable@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 206,
+    "file_off": "0x4e3778",
+    "va": "0x1804e4d78",
+    "ciphertext": ".?AVFzymjsynhfyjiXdrrjywnhHnumjw@HwduytUU@@",
+    "decoded": ".?AVAuthenticatedSymmetricCipher@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 207,
+    "file_off": "0x4e37b8",
+    "va": "0x1804e4db8",
+    "ciphertext": ".?AVGfxjS_Jshtijw@HwduytUU@@",
+    "decoded": ".?AVBaseN_Encoder@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 208,
+    "file_off": "0x4e3930",
+    "va": "0x1804e4f30",
+    "ciphertext": ".?AVexception@detail@json_abi_v3_12_0@nlohmann@@",
+    "decoded": ".?AVzsxzkodji@yzovdg@enji_vwd_q8_67_5@igjchvii@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 209,
+    "file_off": "0x4e3978",
+    "va": "0x1804e4f78",
+    "ciphertext": ".?AVJruyd@HwduytUU@@",
+    "decoded": ".?AVEmpty@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 210,
+    "file_off": "0x4e39a0",
+    "va": "0x1804e4fa0",
+    "ciphertext": ".?AVStyHtudfgqj@HwduytUU@@",
+    "decoded": ".?AVNotCopyable@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 211,
+    "file_off": "0x4e39d0",
+    "va": "0x1804e4fd0",
+    "ciphertext": ".?AVTFJU_Gfxj@HwduytUU@@",
+    "decoded": ".?AVOAEP_Base@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 212,
+    "file_off": "0x4e3a00",
+    "va": "0x1804e5000",
+    "ciphertext": ".?AVFzymjsynhfyjiXdrrjywnhHnumjwGfxj@HwduytUU@@",
+    "decoded": ".?AVAuthenticatedSymmetricCipherBase@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 213,
+    "file_off": "0x4e3b38",
+    "va": "0x1804e5138",
+    "ciphertext": ".?AVXyiWfsitrIjanhjWSL@@",
+    "decoded": ".?AVStdRandomDeviceRNG@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 214,
+    "file_off": "0x4e3b68",
+    "va": "0x1804e5168",
+    "ciphertext": ".?AVUP_Jshwduytw@HwduytUU@@",
+    "decoded": ".?AVPK_Encryptor@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 215,
+    "file_off": "0x4e3b98",
+    "va": "0x1804e5198",
+    "ciphertext": ".?AVJsh@Wnosifjq@HwduytUU@@",
+    "decoded": ".?AVEnc@Rijndael@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 216,
+    "file_off": "0x4e3bc8",
+    "va": "0x1804e51c8",
+    "ciphertext": ".?AVU6818_RLK6@HwduytUU@@",
+    "decoded": ".?AVP1363_MGF1@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 217,
+    "file_off": "0x4e3cc8",
+    "va": "0x1804e52c8",
+    "ciphertext": ".?AVLwtzujw@HwduytUU@@",
+    "decoded": ".?AVGrouper@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 218,
+    "file_off": "0x4e3cf0",
+    "va": "0x1804e52f0",
+    "ciphertext": ".?AVWXFKzshynts@HwduytUU@@",
+    "decoded": ".?AVRSAFunction@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 219,
+    "file_off": "0x4e3f10",
+    "va": "0x1804e5510",
+    "ciphertext": ".?AVBfnyfgqj@HwduytUU@@",
+    "decoded": ".?AVWaitable@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 220,
+    "file_off": "0x4e3f88",
+    "va": "0x1804e5588",
+    "ciphertext": ".?AVGfxjS_Ijhtijw@HwduytUU@@",
+    "decoded": ".?AVBaseN_Decoder@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 221,
+    "file_off": "0x4e3fb8",
+    "va": "0x1804e55b8",
+    "ciphertext": ".?AVXtzwhj@HwduytUU@@",
+    "decoded": ".?AVSource@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 222,
+    "file_off": "0x4e3fe0",
+    "va": "0x1804e55e0",
+    "ciphertext": ".?AVUwtcdKnqyjw@HwduytUU@@",
+    "decoded": ".?AVProxyFilter@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 223,
+    "file_off": "0x4e40f8",
+    "va": "0x1804e56f8",
+    "ciphertext": ".?AVYwfuittwKzshynts@HwduytUU@@",
+    "decoded": ".?AVTrapdoorFunction@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 224,
+    "file_off": "0x4e4270",
+    "va": "0x1804e5870",
+    "ciphertext": ".?AVFXS6Tgojhy@HwduytUU@@",
+    "decoded": ".?AVASN1Object@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 225,
+    "file_off": "0x4e4308",
+    "va": "0x1804e5908",
+    "ciphertext": ".?AVC054UzgqnhPjd@HwduytUU@@",
+    "decoded": ".?AVX509PublicKey@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 226,
+    "file_off": "0x4e44e0",
+    "va": "0x1804e5ae0",
+    "ciphertext": ".?AVKnqyjwBnymGzkkjwjiNsuzy@HwduytUU@@",
+    "decoded": ".?AVFilterWithBufferedInput@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 227,
+    "file_off": "0x4e4518",
+    "va": "0x1804e5b18",
+    "ciphertext": ".?AVXywnslXtzwhj@HwduytUU@@",
+    "decoded": ".?AVStringSource@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 228,
+    "file_off": "0x4e4548",
+    "va": "0x1804e5b48",
+    "ciphertext": ".?AVXnruqjUwtcdKnqyjw@HwduytUU@@",
+    "decoded": ".?AVSimpleProxyFilter@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 229,
+    "file_off": "0x4e4580",
+    "va": "0x1804e5b80",
+    "ciphertext": ".?AVRjxxfljFzymjsynhfyntsHtij@HwduytUU@@",
+    "decoded": ".?AVMessageAuthenticationCode@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 230,
+    "file_off": "0x4e4860",
+    "va": "0x1804e5e60",
+    "ciphertext": ".?AVMjcJshtijw@HwduytUU@@",
+    "decoded": ".?AVHexEncoder@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 231,
+    "file_off": "0x4e4890",
+    "va": "0x1804e5e90",
+    "ciphertext": ".?AVXMF839@HwduytUU@@",
+    "decoded": ".?AVSHA384@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 232,
+    "file_off": "0x4e4b38",
+    "va": "0x1804e6138",
+    "ciphertext": ".?AVHGH_Ijhwduynts@HwduytUU@@",
+    "decoded": ".?AVCBC_Decryption@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 233,
+    "file_off": "0x4e5050",
+    "va": "0x1804e6650",
+    "ciphertext": ".?AVGqthpTwnjsyjiHnumjwRtijGfxj@HwduytUU@@",
+    "decoded": ".?AVBlockOrientedCipherModeBase@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 234,
+    "file_off": "0x4e5288",
+    "va": "0x1804e6888",
+    "ciphertext": ".?AVTKG_RtijUtqnhd@HwduytUU@@",
+    "decoded": ".?AVOFB_ModePolicy@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 235,
+    "file_off": "0x4e52b8",
+    "va": "0x1804e68b8",
+    "ciphertext": ".?AVHGH_Jshwduynts@HwduytUU@@",
+    "decoded": ".?AVCBC_Encryption@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 236,
+    "file_off": "0x4e5478",
+    "va": "0x1804e6a78",
+    "ciphertext": ".?AUGqthpUfiinslXhmjrjIjk@HwduytUU@@",
+    "decoded": ".?AUBlockPaddingSchemeDef@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 237,
+    "file_off": "0x4e54b0",
+    "va": "0x1804e6ab0",
+    "ciphertext": ".?AVXMF8_067@HwduytUU@@",
+    "decoded": ".?AVSHA3_512@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 238,
+    "file_off": "0x4e5578",
+    "va": "0x1804e6b78",
+    "ciphertext": ".?AVMjcIjhtijw@HwduytUU@@",
+    "decoded": ".?AVHexDecoder@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 239,
+    "file_off": "0x4e5a28",
+    "va": "0x1804e7028",
+    "ciphertext": ".?AVHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@",
+    "decoded": ".?AVCFB_CipherAbstractPolicy@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 240,
+    "file_off": "0x4e5b08",
+    "va": "0x1804e7108",
+    "ciphertext": ".?AVXMF067@HwduytUU@@",
+    "decoded": ".?AVSHA512@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 241,
+    "file_off": "0x4e5c98",
+    "va": "0x1804e7298",
+    "ciphertext": ".?AVJHG_TsjBfd@HwduytUU@@",
+    "decoded": ".?AVECB_OneWay@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 242,
+    "file_off": "0x4e60b8",
+    "va": "0x1804e76b8",
+    "ciphertext": ".?AVRI0@Bjfp6@HwduytUU@@",
+    "decoded": ".?AVMD5@Weak1@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 243,
+    "file_off": "0x4e6368",
+    "va": "0x1804e7968",
+    "ciphertext": ".?AVXMF8_779@HwduytUU@@",
+    "decoded": ".?AVSHA3_224@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 244,
+    "file_off": "0x4e6390",
+    "va": "0x1804e7990",
+    "ciphertext": ".?AUKnqyjwUzyXufhjMjqujw@HwduytUU@@",
+    "decoded": ".?AUFilterPutSpaceHelper@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 245,
+    "file_off": "0x4e6620",
+    "va": "0x1804e7c20",
+    "ciphertext": ".?AVXywjfrYwfsxktwrfyntsKnqyjw@HwduytUU@@",
+    "decoded": ".?AVStreamTransformationFilter@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 246,
+    "file_off": "0x4e6890",
+    "va": "0x1804e7e90",
+    "ciphertext": ".?AVIjh@Wnosifjq@HwduytUU@@",
+    "decoded": ".?AVDec@Rijndael@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 247,
+    "file_off": "0x4e68c0",
+    "va": "0x1804e7ec0",
+    "ciphertext": ".?AVXMF8_839@HwduytUU@@",
+    "decoded": ".?AVSHA3_384@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 248,
+    "file_off": "0x4e6a50",
+    "va": "0x1804e8050",
+    "ciphertext": ".?AVXMF6@HwduytUU@@",
+    "decoded": ".?AVSHA1@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 249,
+    "file_off": "0x4e6ba0",
+    "va": "0x1804e81a0",
+    "ciphertext": ".?AVHKG_RtijUtqnhd@HwduytUU@@",
+    "decoded": ".?AVCFB_ModePolicy@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 250,
+    "file_off": "0x4e6ce8",
+    "va": "0x1804e82e8",
+    "ciphertext": ".?AVMRFH_Gfxj@HwduytUU@@",
+    "decoded": ".?AVHMAC_Base@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 251,
+    "file_off": "0x4e6dc8",
+    "va": "0x1804e83c8",
+    "ciphertext": ".?AVXMF779@HwduytUU@@",
+    "decoded": ".?AVSHA224@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 252,
+    "file_off": "0x4e7368",
+    "va": "0x1804e8968",
+    "ciphertext": ".?AVXMF8@HwduytUU@@",
+    "decoded": ".?AVSHA3@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 253,
+    "file_off": "0x4e7538",
+    "va": "0x1804e8b38",
+    "ciphertext": ".?AVHGH_RtijGfxj@HwduytUU@@",
+    "decoded": ".?AVCBC_ModeBase@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 254,
+    "file_off": "0x4e7568",
+    "va": "0x1804e8b68",
+    "ciphertext": ".?AVXMF8_701@HwduytUU@@",
+    "decoded": ".?AVSHA3_256@CryptoPP@@",
+    "classify": "CryptoPP"
+  },
+  {
+    "idx": 255,
+    "file_off": "0x4e7788",
+    "va": "0x1804e8d88",
+    "ciphertext": ".?AVGfxjYduj@IwfbnslFUN@@",
+    "decoded": ".?AVBaseType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 256,
+    "file_off": "0x4e77b8",
+    "va": "0x1804e8db8",
+    "ciphertext": ".?AVVzfiYduj@IwfbnslFUN@@",
+    "decoded": ".?AVQuadType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 257,
+    "file_off": "0x4e77e8",
+    "va": "0x1804e8de8",
+    "ciphertext": ".?AVYwnfslqjYduj@IwfbnslFUN@@",
+    "decoded": ".?AVTriangleType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 258,
+    "file_off": "0x4e7818",
+    "va": "0x1804e8e18",
+    "ciphertext": ".?AVHnwhqjYduj@IwfbnslFUN@@",
+    "decoded": ".?AVCircleType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 259,
+    "file_off": "0x4e7848",
+    "va": "0x1804e8e48",
+    "ciphertext": ".?AVXvzfwjYduj@IwfbnslFUN@@",
+    "decoded": ".?AVSquareType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 260,
+    "file_off": "0x4e7878",
+    "va": "0x1804e8e78",
+    "ciphertext": ".?AVKtsyYduj@IwfbnslFUN@@",
+    "decoded": ".?AVFontType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 261,
+    "file_off": "0x4e78a8",
+    "va": "0x1804e8ea8",
+    "ciphertext": ".?AVQnsjYduj@IwfbnslFUN@@",
+    "decoded": ".?AVLineType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 262,
+    "file_off": "0x4e78d8",
+    "va": "0x1804e8ed8",
+    "ciphertext": ".?AVYjcyYduj@IwfbnslFUN@@",
+    "decoded": ".?AVTextType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 263,
+    "file_off": "0x4e7908",
+    "va": "0x1804e8f08",
+    "ciphertext": ".?AVXmfijwYduj@IwfbnslFUN@@",
+    "decoded": ".?AVShaderType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 264,
+    "file_off": "0x4e7938",
+    "va": "0x1804e8f38",
+    "ciphertext": ".?AVNrfljYduj@IwfbnslFUN@@",
+    "decoded": ".?AVImageType@DrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 265,
+    "file_off": "0x4e7968",
+    "va": "0x1804e8f68",
+    "ciphertext": ".?AVQnsjYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVLineType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 266,
+    "file_off": "0x4e79a0",
+    "va": "0x1804e8fa0",
+    "ciphertext": ".?AVWjhyfslqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVRectangleType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 267,
+    "file_off": "0x4e79d8",
+    "va": "0x1804e8fd8",
+    "ciphertext": ".?AVGfxjYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVBaseType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 268,
+    "file_off": "0x4e7a10",
+    "va": "0x1804e9010",
+    "ciphertext": ".?AVVzfiYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVQuadType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 269,
+    "file_off": "0x4e7a48",
+    "va": "0x1804e9048",
+    "ciphertext": ".?AVYjcyYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVTextType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 270,
+    "file_off": "0x4e7a80",
+    "va": "0x1804e9080",
+    "ciphertext": ".?AVYwnfslqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVTriangleType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 271,
+    "file_off": "0x4e7ab8",
+    "va": "0x1804e90b8",
+    "ciphertext": ".?AVHnwhqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "decoded": ".?AVCircleType@ImmediateDrawingAPI@@",
+    "classify": "UNKNOWN"
+  },
+  {
+    "idx": 272,
+    "file_off": "0x4e8230",
+    "va": "0x1804e9830",
+    "ciphertext": ".?AVWtgqtcJshtijw@@",
+    "decoded": ".?AVRobloxEncoder@@",
+    "classify": "Potassium-own"
+  },
+  {
+    "idx": 273,
+    "file_off": "0x4e8258",
+    "va": "0x1804e9858",
+    "ciphertext": ".?AVGdyjhtijJshtijw@Qzfz@@",
+    "decoded": ".?AVBytecodeEncoder@Luau@@",
+    "classify": "Luau"
+  }
+]

@@ -1,0 +1,4169 @@
+[
+  {
+    "va": "0x00000001804E0020",
+    "section": ".data-raw",
+    "file_offset_in_section": 8224,
+    "ciphertext": ".?AVGJWIjhtijJww@HwduytUU@@",
+    "plaintext": ".?AVBERDecodeErr@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E0050",
+    "section": ".data-raw",
+    "file_offset_in_section": 8272,
+    "ciphertext": ".?AVNsafqniHnumjwyjcy@HwduytUU@@",
+    "plaintext": ".?AVInvalidCiphertext@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E0090",
+    "section": ".data-raw",
+    "file_offset_in_section": 8336,
+    "ciphertext": ".?AUStHmfssjqXzuutwy@GzkkjwjiYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AUNoChannelSupport@BufferedTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 54
+  },
+  {
+    "va": "0x00000001804E00D8",
+    "section": ".data-raw",
+    "file_offset_in_section": 8408,
+    "ciphertext": ".?AVNsafqniPjdQjslym@HwduytUU@@",
+    "plaintext": ".?AVInvalidKeyLength@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E0108",
+    "section": ".data-raw",
+    "file_offset_in_section": 8456,
+    "ciphertext": ".?AVXjqkYjxyKfnqzwj@HwduytUU@@",
+    "plaintext": ".?AVSelfTestFailure@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E0170",
+    "section": ".data-raw",
+    "file_offset_in_section": 8560,
+    "ciphertext": ".?AV?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@",
+    "plaintext": ".?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cls": "STL",
+    "len": 65
+  },
+  {
+    "va": "0x00000001804E01C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 8648,
+    "ciphertext": ".?AVNsyjljw@HwduytUU@@",
+    "plaintext": ".?AVInteger@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E01F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 8688,
+    "ciphertext": ".?AUJH7SUtnsy@HwduytUU@@",
+    "plaintext": ".?AUEC2NPoint@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E0220",
+    "section": ".data-raw",
+    "file_offset_in_section": 8736,
+    "ciphertext": ".?AUJHUUtnsy@HwduytUU@@",
+    "plaintext": ".?AUECPPoint@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E0248",
+    "section": ".data-raw",
+    "file_offset_in_section": 8776,
+    "ciphertext": ".?AVInanijGdEjwt@Nsyjljw@HwduytUU@@",
+    "plaintext": ".?AVDivideByZero@Integer@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 35
+  },
+  {
+    "va": "0x00000001804E02B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 8880,
+    "ciphertext": ".?AUGqthpnslNsuzyTsqd@GzkkjwjiYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AUBlockingInputOnly@BufferedTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 55
+  },
+  {
+    "va": "0x00000001804E0300",
+    "section": ".data-raw",
+    "file_offset_in_section": 8960,
+    "ciphertext": ".?AUNsafqniHmfssjqSfrj@GzkkjwjiYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AUInvalidChannelName@BufferedTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 56
+  },
+  {
+    "va": "0x00000001804E0350",
+    "section": ".data-raw",
+    "file_offset_in_section": 9040,
+    "ciphertext": ".?AVMfxmAjwnknhfyntsKfnqji@MfxmAjwnknhfyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVHashVerificationFailed@HashVerificationFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 60
+  },
+  {
+    "va": "0x00000001804E03A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 9120,
+    "ciphertext": ".?AVGdyjFwwfdUfwfrjyjw@HwduytUU@@",
+    "plaintext": ".?AVByteArrayParameter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E03E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 9184,
+    "ciphertext": ".?AW4BlockPaddingScheme@BlockPaddingSchemeDef@CryptoPP@@",
+    "plaintext": ".?AW9WgjxfKvyydibNxczhz@WgjxfKvyydibNxczhzYza@XmtkojKK@@",
+    "cls": "unknown",
+    "len": 56
+  },
+  {
+    "va": "0x00000001804E0450",
+    "section": ".data-raw",
+    "file_offset_in_section": 9296,
+    "ciphertext": ".?AVGfiXyfyj@FzymjsynhfyjiXdrrjywnhHnumjw@HwduytUU@@",
+    "plaintext": ".?AVBadState@AuthenticatedSymmetricCipher@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 52
+  },
+  {
+    "va": "0x00000001804E0498",
+    "section": ".data-raw",
+    "file_offset_in_section": 9368,
+    "ciphertext": ".?AVMfxmNsuzyYttQtsl@HwduytUU@@",
+    "plaintext": ".?AVHashInputTooLong@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E04C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 9416,
+    "ciphertext": ".?AVbad_alloc@std@@",
+    "plaintext": ".?AVwvy_vggjx@noy@@",
+    "cls": "unknown",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E04F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 9456,
+    "ciphertext": ".?AVexception@std@@",
+    "plaintext": ".?AVzsxzkodji@noy@@",
+    "cls": "unknown",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E0518",
+    "section": ".data-raw",
+    "file_offset_in_section": 9496,
+    "ciphertext": ".?AVbad_array_new_length@std@@",
+    "plaintext": ".?AVwvy_vmmvt_izr_gziboc@noy@@",
+    "cls": "unknown",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E0548",
+    "section": ".data-raw",
+    "file_offset_in_section": 9544,
+    "ciphertext": ".?AV?$htqqfyj@I@xyi@@",
+    "plaintext": ".?AV?$collate@D@std@@",
+    "cls": "STL",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E0570",
+    "section": ".data-raw",
+    "file_offset_in_section": 9584,
+    "ciphertext": ".?AVbad_cast@std@@",
+    "plaintext": ".?AVwvy_xvno@noy@@",
+    "cls": "unknown",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E0598",
+    "section": ".data-raw",
+    "file_offset_in_section": 9624,
+    "ciphertext": ".?AV?$htqqfyj_gdsfrj@I@xyi@@",
+    "plaintext": ".?AV?$collate_byname@D@std@@",
+    "cls": "STL",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E05D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 9680,
+    "ciphertext": ".?AV<qfrgif_6>@?6??rfpjHfshjqqfyntsWjvzjxyBnymYnrjtzy@nc@@DF?FA?$kzshynts@$$F1F_SCE@xyi@@MFJFZ?$fytrnh@_S@9@@E@",
+    "plaintext": ".?AV<lambda_1>@?1??makeCancellationRequestWithTimeout@ix@@YA?AV?$function@$$A6A_NXZ@std@@HAEAU?$atomic@_N@4@@Z@",
+    "cls": "IXWebSocket",
+    "len": 111
+  },
+  {
+    "va": "0x00000001804E06A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 9888,
+    "ciphertext": ".?AV<qfrgif_6>@?1??wzs@BjgXthpjy@nc@@VJFFCCE@",
+    "plaintext": ".?AV<lambda_1>@?6??run@WebSocket@ix@@QEAAXXZ@",
+    "cls": "IXWebSocket",
+    "len": 45
+  },
+  {
+    "va": "0x00000001804E0748",
+    "section": ".data-raw",
+    "file_offset_in_section": 10056,
+    "ciphertext": ".?AVHtrunqjJwwtw@Qzfz@@",
+    "plaintext": ".?AVCompileError@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E0770",
+    "section": ".data-raw",
+    "file_offset_in_section": 10096,
+    "ciphertext": ".?AVhzxytr_jchjuynts@@",
+    "plaintext": ".?AVcustom_exception@@",
+    "cls": "unknown",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E0798",
+    "section": ".data-raw",
+    "file_offset_in_section": 10136,
+    "ciphertext": ".?AVruntime_error@std@@",
+    "plaintext": ".?AVmpiodhz_zmmjm@noy@@",
+    "cls": "unknown",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E07C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 10176,
+    "ciphertext": ".?AVsystem_error@std@@",
+    "plaintext": ".?AVntnozh_zmmjm@noy@@",
+    "cls": "unknown",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E07E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 10216,
+    "ciphertext": ".?AVfilesystem_error@filesystem@std@@",
+    "plaintext": ".?AVadgzntnozh_zmmjm@adgzntnozh@noy@@",
+    "cls": "unknown",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E0820",
+    "section": ".data-raw",
+    "file_offset_in_section": 10272,
+    "ciphertext": ".?AV_System_error@std@@",
+    "plaintext": ".?AV_Ntnozh_zmmjm@noy@@",
+    "cls": "unknown",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E0848",
+    "section": ".data-raw",
+    "file_offset_in_section": 10312,
+    "ciphertext": ".?AVNsafqniIfyfKtwrfy@HwduytUU@@",
+    "plaintext": ".?AVInvalidDataFormat@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E0880",
+    "section": ".data-raw",
+    "file_offset_in_section": 10368,
+    "ciphertext": ".?AVWjlJchjuynts@bnswjl@@",
+    "plaintext": ".?AVRegException@winreg@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E08B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 10416,
+    "ciphertext": ".?AVHfsstyKqzxm@HwduytUU@@",
+    "plaintext": ".?AVCannotFlush@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E09C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 10696,
+    "ciphertext": ".?AVJchjuynts@HwduytUU@@",
+    "plaintext": ".?AVException@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E0A00",
+    "section": ".data-raw",
+    "file_offset_in_section": 10752,
+    "ciphertext": ".?AUNsuzyWjojhyji@?$NsuzyWjojhynsl@AGzkkjwjiYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AUInputRejected@?$InputRejecting@VBufferedTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 80
+  },
+  {
+    "va": "0x00000001804E0A80",
+    "section": ".data-raw",
+    "file_offset_in_section": 10880,
+    "ciphertext": ".?AVNsafqniFwlzrjsy@HwduytUU@@",
+    "plaintext": ".?AVInvalidArgument@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E0AB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 10928,
+    "ciphertext": ".?AVNsafqniRfyjwnfq@HwduytRfyjwnfq@HwduytUU@@",
+    "plaintext": ".?AVInvalidMaterial@CryptoMaterial@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 45
+  },
+  {
+    "va": "0x00000001804E0AF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 10992,
+    "ciphertext": ".?AVStyNruqjrjsyji@HwduytUU@@",
+    "plaintext": ".?AVNotImplemented@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E0B20",
+    "section": ".data-raw",
+    "file_offset_in_section": 11040,
+    "ciphertext": ".?AVAfqzjYdujRnxrfyhm@SfrjAfqzjUfnwx@HwduytUU@@",
+    "plaintext": ".?AVValueTypeMismatch@NameValuePairs@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 47
+  },
+  {
+    "va": "0x00000001804E0B60",
+    "section": ".data-raw",
+    "file_offset_in_section": 11104,
+    "ciphertext": ".?AVHtsxyGdyjFwwfdUfwfrjyjw@HwduytUU@@",
+    "plaintext": ".?AVConstByteArrayParameter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 38
+  },
+  {
+    "va": "0x00000001804E0BA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 11168,
+    "ciphertext": ".?AVUfwfrjyjwStyZxji@FqltwnymrUfwfrjyjwxGfxj@HwduytUU@@",
+    "plaintext": ".?AVParameterNotUsed@AlgorithmParametersBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 55
+  },
+  {
+    "va": "0x00000001804E0BF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 11248,
+    "ciphertext": ".?AUNsuzyWjojhyji@?$NsuzyWjojhynsl@AKnqyjw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AUInputRejected@?$InputRejecting@VFilter@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 64
+  },
+  {
+    "va": "0x00000001804E0C60",
+    "section": ".data-raw",
+    "file_offset_in_section": 11360,
+    "ciphertext": ".?AV<qfrgif_9>@?6???W<qfrgif_6>@?6??whtsxtqjnsuzy@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@",
+    "plaintext": ".?AV<lambda_4>@?1???R<lambda_1>@?1??rconsoleinput@@YAHPEAUlua_State@@@Z@QEBA@XZ@",
+    "cls": "unknown",
+    "len": 80
+  },
+  {
+    "va": "0x00000001804E0D80",
+    "section": ".data-raw",
+    "file_offset_in_section": 11648,
+    "ciphertext": ".?AVnsafqni_nyjwfytw@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@",
+    "plaintext": ".?AVinvalid_iterator@detail@json_abi_v3_12_0@nlohmann@@",
+    "cls": "nlohmann",
+    "len": 55
+  },
+  {
+    "va": "0x00000001804E0DD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 11728,
+    "ciphertext": ".?AV<qfrgif_1>@?6???W<qfrgif_73>@?6??wjvzjxy@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@",
+    "plaintext": ".?AV<lambda_6>@?1???R<lambda_28>@?1??request@@YAHPEAUlua_State@@@Z@QEBA@XZ@",
+    "cls": "unknown",
+    "len": 75
+  },
+  {
+    "va": "0x00000001804E12D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 13008,
+    "ciphertext": ".?AVTNI@HwduytUU@@",
+    "plaintext": ".?AVOID@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E12F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 13048,
+    "ciphertext": ".?AVGJWLjsjwfqIjhtijw@HwduytUU@@",
+    "plaintext": ".?AVBERGeneralDecoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E1330",
+    "section": ".data-raw",
+    "file_offset_in_section": 13104,
+    "ciphertext": ".?AVIJWLjsjwfqJshtijw@HwduytUU@@",
+    "plaintext": ".?AVDERGeneralEncoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E1368",
+    "section": ".data-raw",
+    "file_offset_in_section": 13160,
+    "ciphertext": ".?AVGdyjVzjzj@HwduytUU@@",
+    "plaintext": ".?AVByteQueue@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E13A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 13216,
+    "ciphertext": ".?AV?$Gzkkjwqjxx@AGzkkjwjiYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$Bufferless@VBufferedTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 62
+  },
+  {
+    "va": "0x00000001804E13F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 13296,
+    "ciphertext": ".?AVGJWXjvzjshjIjhtijw@HwduytUU@@",
+    "plaintext": ".?AVBERSequenceDecoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E1428",
+    "section": ".data-raw",
+    "file_offset_in_section": 13352,
+    "ciphertext": ".?AVIJWXjvzjshjJshtijw@HwduytUU@@",
+    "plaintext": ".?AVDERSequenceEncoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E1460",
+    "section": ".data-raw",
+    "file_offset_in_section": 13408,
+    "ciphertext": ".?AVMfxmKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVHashFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E1490",
+    "section": ".data-raw",
+    "file_offset_in_section": 13456,
+    "ciphertext": ".?AVFwwfdXnsp@HwduytUU@@",
+    "plaintext": ".?AVArraySink@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E14C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 13504,
+    "ciphertext": ".?AVFwwfdCtwXnsp@HwduytUU@@",
+    "plaintext": ".?AVArrayXorSink@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E14F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 13552,
+    "ciphertext": ".?AVSzqqSfrjAfqzjUfnwx@HwduytUU@@",
+    "plaintext": ".?AVNullNameValuePairs@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E1528",
+    "section": ".data-raw",
+    "file_offset_in_section": 13608,
+    "ciphertext": ".?AVGnyGzhpjy@HwduytUU@@",
+    "plaintext": ".?AVBitBucket@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E1558",
+    "section": ".data-raw",
+    "file_offset_in_section": 13656,
+    "ciphertext": ".?AVHqfxxSzqqWSL@HwduytUU@@",
+    "plaintext": ".?AVClassNullRNG@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E1588",
+    "section": ".data-raw",
+    "file_offset_in_section": 13704,
+    "ciphertext": ".?AVUP_IjkfzqyJshwduyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVPK_DefaultEncryptionFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 41
+  },
+  {
+    "va": "0x00000001804E15C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 13768,
+    "ciphertext": ".?AVHtrgnsjiSfrjAfqzjUfnwx@HwduytUU@@",
+    "plaintext": ".?AVCombinedNameValuePairs@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E1600",
+    "section": ".data-raw",
+    "file_offset_in_section": 13824,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@UJGJ@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@PEBE@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E1648",
+    "section": ".data-raw",
+    "file_offset_in_section": 13896,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@J@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@E@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 46
+  },
+  {
+    "va": "0x00000001804E1688",
+    "section": ".data-raw",
+    "file_offset_in_section": 13960,
+    "ciphertext": ".?AVRtizqfwFwnymrjynh@HwduytUU@@",
+    "plaintext": ".?AVModularArithmetic@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E16C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 14016,
+    "ciphertext": ".?AV?$FgxywfhyWnsl@ANsyjljw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractRing@VInteger@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E1710",
+    "section": ".data-raw",
+    "file_offset_in_section": 14096,
+    "ciphertext": ".?AV?$FgxywfhyLwtzu@ANsyjljw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractGroup@VInteger@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E1758",
+    "section": ".data-raw",
+    "file_offset_in_section": 14168,
+    "ciphertext": ".?AVRtsyltrjwdWjuwjxjsyfynts@HwduytUU@@",
+    "plaintext": ".?AVMontgomeryRepresentation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 39
+  },
+  {
+    "va": "0x00000001804E1790",
+    "section": ".data-raw",
+    "file_offset_in_section": 14224,
+    "ciphertext": ".?AVRzqynuqnhfynajLwtzuY@?$FgxywfhyWnsl@ANsyjljw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AVMultiplicativeGroupT@?$AbstractRing@VInteger@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 70
+  },
+  {
+    "va": "0x00000001804E17E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 14312,
+    "ciphertext": ".?AUNsnynfqnejNsyjljw@HwduytUU@@",
+    "plaintext": ".?AUInitializeInteger@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E1820",
+    "section": ".data-raw",
+    "file_offset_in_section": 14368,
+    "ciphertext": ".?AV?$FgxywfhyJzhqnijfsItrfns@ANsyjljw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractEuclideanDomain@VInteger@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 60
+  },
+  {
+    "va": "0x00000001804E1870",
+    "section": ".data-raw",
+    "file_offset_in_section": 14448,
+    "ciphertext": ".?AV?$JzhqnijfsItrfnsTk@ANsyjljw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$EuclideanDomainOf@VInteger@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 54
+  },
+  {
+    "va": "0x00000001804E18B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 14520,
+    "ciphertext": ".?AVFzymjsynhfyjiJshwduyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVAuthenticatedEncryptionFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 44
+  },
+  {
+    "va": "0x00000001804E18F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 14584,
+    "ciphertext": ".?AVFzymjsynhfyjiIjhwduyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVAuthenticatedDecryptionFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 44
+  },
+  {
+    "va": "0x00000001804E1938",
+    "section": ".data-raw",
+    "file_offset_in_section": 14648,
+    "ciphertext": ".?AVMfxmAjwnknhfyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVHashVerificationFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E1970",
+    "section": ".data-raw",
+    "file_offset_in_section": 14704,
+    "ciphertext": ".?AV?$HzxytrXnlsfqUwtuflfynts@AXnsp@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CustomSignalPropagation@VSink@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 57
+  },
+  {
+    "va": "0x00000001804E19C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 14784,
+    "ciphertext": ".?AV?$HzxytrKqzxmUwtuflfynts@AXnsp@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CustomFlushPropagation@VSink@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 56
+  },
+  {
+    "va": "0x00000001804E1A10",
+    "section": ".data-raw",
+    "file_offset_in_section": 14864,
+    "ciphertext": ".?AVTzyuzyUwtcd@HwduytUU@@",
+    "plaintext": ".?AVOutputProxy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E1A40",
+    "section": ".data-raw",
+    "file_offset_in_section": 14912,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@B9GqthpUfiinslXhmjrj@GqthpUfiinslXhmjrjIjk@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@W4BlockPaddingScheme@BlockPaddingSchemeDef@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 98
+  },
+  {
+    "va": "0x00000001804E1AB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 15032,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@N@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@I@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 46
+  },
+  {
+    "va": "0x00000001804E1AF8",
+    "section": ".data-raw",
+    "file_offset_in_section": 15096,
+    "ciphertext": ".?AVFqltwnymrUfwfrjyjwx@HwduytUU@@",
+    "plaintext": ".?AVAlgorithmParameters@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E1B30",
+    "section": ".data-raw",
+    "file_offset_in_section": 15152,
+    "ciphertext": ".?AVRjxxfljVzjzj@HwduytUU@@",
+    "plaintext": ".?AVMessageQueue@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E1B60",
+    "section": ".data-raw",
+    "file_offset_in_section": 15200,
+    "ciphertext": ".?AV?$FzytXnlsfqnsl@AGzkkjwjiYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AutoSignaling@VBufferedTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 65
+  },
+  {
+    "va": "0x00000001804E1BB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 15288,
+    "ciphertext": ".?AVyduj_nskt@@",
+    "plaintext": ".?AVtype_info@@",
+    "cls": "RTTI-internal",
+    "len": 15
+  },
+  {
+    "va": "0x00000001804E1BD8",
+    "section": ".data-raw",
+    "file_offset_in_section": 15320,
+    "ciphertext": ".?AV_Stij_nk@xyi@@",
+    "plaintext": ".?AV_Node_if@std@@",
+    "cls": "STL",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E1C00",
+    "section": ".data-raw",
+    "file_offset_in_section": 15360,
+    "ciphertext": ".?AV?$_Stij_xyw@I@xyi@@",
+    "plaintext": ".?AV?$_Node_str@D@std@@",
+    "cls": "STL",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E1C28",
+    "section": ".data-raw",
+    "file_offset_in_section": 15400,
+    "ciphertext": ".?AV_Stij_jsi_wju@xyi@@",
+    "plaintext": ".?AV_Node_end_rep@std@@",
+    "cls": "STL",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E1C50",
+    "section": ".data-raw",
+    "file_offset_in_section": 15440,
+    "ciphertext": ".?AV_Stij_jsi_lwtzu@xyi@@",
+    "plaintext": ".?AV_Node_end_group@std@@",
+    "cls": "STL",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E1C80",
+    "section": ".data-raw",
+    "file_offset_in_section": 15488,
+    "ciphertext": ".?AV_Stij_gfhp@xyi@@",
+    "plaintext": ".?AV_Node_back@std@@",
+    "cls": "STL",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E1CA8",
+    "section": ".data-raw",
+    "file_offset_in_section": 15528,
+    "ciphertext": ".?AV_Kfhjy_gfxj@xyi@@",
+    "plaintext": ".?AV_Facet_base@std@@",
+    "cls": "STL",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E1CD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 15568,
+    "ciphertext": ".?AU_Hwy_sjb_ijqjyj@xyi@@",
+    "plaintext": ".?AU_Crt_new_delete@std@@",
+    "cls": "STL",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E1D00",
+    "section": ".data-raw",
+    "file_offset_in_section": 15616,
+    "ciphertext": ".?AV_Stij_gfxj@xyi@@",
+    "plaintext": ".?AV_Node_base@std@@",
+    "cls": "STL",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E1D28",
+    "section": ".data-raw",
+    "file_offset_in_section": 15656,
+    "ciphertext": ".?AV_Wtty_stij@xyi@@",
+    "plaintext": ".?AV_Root_node@std@@",
+    "cls": "STL",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E1D50",
+    "section": ".data-raw",
+    "file_offset_in_section": 15696,
+    "ciphertext": ".?AVkfhjy@qthfqj@xyi@@",
+    "plaintext": ".?AVfacet@locale@std@@",
+    "cls": "STL",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E1D78",
+    "section": ".data-raw",
+    "file_offset_in_section": 15736,
+    "ciphertext": ".?AV_Stij_fxxjwy@xyi@@",
+    "plaintext": ".?AV_Node_assert@std@@",
+    "cls": "STL",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E1DA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 15776,
+    "ciphertext": ".?AV_Stij_wju@xyi@@",
+    "plaintext": ".?AV_Node_rep@std@@",
+    "cls": "STL",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E1DD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 15824,
+    "ciphertext": ".?AV?$_Stij_hqfxx@IA?$wjljc_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$_Node_class@DV?$regex_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 48
+  },
+  {
+    "va": "0x00000001804E1E18",
+    "section": ".data-raw",
+    "file_offset_in_section": 15896,
+    "ciphertext": ".?AV_Stij_hfuyzwj@xyi@@",
+    "plaintext": ".?AV_Node_capture@std@@",
+    "cls": "STL",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E1E40",
+    "section": ".data-raw",
+    "file_offset_in_section": 15936,
+    "ciphertext": ".?AV_Stij_jsink@xyi@@",
+    "plaintext": ".?AV_Node_endif@std@@",
+    "cls": "STL",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E1E70",
+    "section": ".data-raw",
+    "file_offset_in_section": 15984,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6??rfpjHfshjqqfyntsWjvzjxyBnymYnrjtzy@nc@@DF?FA?$kzshynts@$$F1F_SCE@xyi@@MFJFZ?$fytrnh@_S@0@@E@_S$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??makeCancellationRequestWithTimeout@ix@@YA?AV?$function@$$A6A_NXZ@std@@HAEAU?$atomic@_N@5@@Z@_N$$V@std@@",
+    "cls": "IXWebSocket",
+    "len": 145
+  },
+  {
+    "va": "0x00000001804E1F18",
+    "section": ".data-raw",
+    "file_offset_in_section": 16152,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@_S$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_base@_N$$V@std@@",
+    "cls": "STL",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E1F48",
+    "section": ".data-raw",
+    "file_offset_in_section": 16200,
+    "ciphertext": ".?AV_Wjk_htzsy_gfxj@xyi@@",
+    "plaintext": ".?AV_Ref_count_base@std@@",
+    "cls": "STL",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E1F78",
+    "section": ".data-raw",
+    "file_offset_in_section": 16248,
+    "ciphertext": ".?AV?$_Wjk_htzsy_tgo7@Aymwjfi@xyi@@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_obj2@Vthread@std@@@std@@",
+    "cls": "STL",
+    "len": 41
+  },
+  {
+    "va": "0x00000001804E1FC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 16320,
+    "ciphertext": ".?AV?$_Wjk_htzsy_wjxtzwhj@UJFZfiiwnskt@@U1FCUJFZ6@@E@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_resource@PEAUaddrinfo@@P6AXPEAU1@@Z@std@@",
+    "cls": "STL",
+    "len": 58
+  },
+  {
+    "va": "0x00000001804E2010",
+    "section": ".data-raw",
+    "file_offset_in_section": 16400,
+    "ciphertext": ".?AV?$gfxnh_xywnslxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@",
+    "plaintext": ".?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cls": "STL",
+    "len": 71
+  },
+  {
+    "va": "0x00000001804E2070",
+    "section": ".data-raw",
+    "file_offset_in_section": 16496,
+    "ciphertext": ".?AV?$gfxnh_xywnslgzk@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@",
+    "plaintext": ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cls": "STL",
+    "len": 68
+  },
+  {
+    "va": "0x00000001804E20C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 16584,
+    "ciphertext": ".?AVntx_gfxj@xyi@@",
+    "plaintext": ".?AVios_base@std@@",
+    "cls": "STL",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E20F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 16624,
+    "ciphertext": ".?AV?$gfxnh_ntxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E2138",
+    "section": ".data-raw",
+    "file_offset_in_section": 16696,
+    "ciphertext": ".?AV?$_Ntxg@M@xyi@@",
+    "plaintext": ".?AV?$_Iosb@H@std@@",
+    "cls": "STL",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E2160",
+    "section": ".data-raw",
+    "file_offset_in_section": 16736,
+    "ciphertext": ".?AV?$gfxnh_xywjfrgzk@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 51
+  },
+  {
+    "va": "0x00000001804E21B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 16816,
+    "ciphertext": ".?AV?$gfxnh_nxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_istream@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E21F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 16888,
+    "ciphertext": ".?AV?$gfxnh_ntx@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_ios@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 45
+  },
+  {
+    "va": "0x00000001804E2240",
+    "section": ".data-raw",
+    "file_offset_in_section": 16960,
+    "ciphertext": ".?AV?$gfxnh_txywjfr@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E2290",
+    "section": ".data-raw",
+    "file_offset_in_section": 17040,
+    "ciphertext": ".?AV?$gfxnh_txywnslxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@",
+    "plaintext": ".?AV?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cls": "STL",
+    "len": 72
+  },
+  {
+    "va": "0x00000001804E22F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 17136,
+    "ciphertext": ".?AV?$gfxnh_knqjgzk@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E2340",
+    "section": ".data-raw",
+    "file_offset_in_section": 17216,
+    "ciphertext": ".?AV?$gfxnh_nkxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E2388",
+    "section": ".data-raw",
+    "file_offset_in_section": 17288,
+    "ciphertext": ".?AVXjqjhyNsyjwwzuy@nc@@",
+    "plaintext": ".?AVSelectInterrupt@ix@@",
+    "cls": "IXWebSocket",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E23B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 17336,
+    "ciphertext": ".?AVXjqjhyNsyjwwzuyJajsy@nc@@",
+    "plaintext": ".?AVSelectInterruptEvent@ix@@",
+    "cls": "IXWebSocket",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E23E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 17384,
+    "ciphertext": ".?AVXthpjy@nc@@",
+    "plaintext": ".?AVSocket@ix@@",
+    "cls": "IXWebSocket",
+    "len": 15
+  },
+  {
+    "va": "0x00000001804E2408",
+    "section": ".data-raw",
+    "file_offset_in_section": 17416,
+    "ciphertext": ".?AV?$_Wjk_htzsy_tgo7@AISXQttpzu@nc@@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_obj2@VDNSLookup@ix@@@std@@",
+    "cls": "IXWebSocket",
+    "len": 43
+  },
+  {
+    "va": "0x00000001804E2448",
+    "section": ".data-raw",
+    "file_offset_in_section": 17480,
+    "ciphertext": ".?AVXthpjyRgjiYQX@nc@@",
+    "plaintext": ".?AVSocketMbedTLS@ix@@",
+    "cls": "IXWebSocket",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E2470",
+    "section": ".data-raw",
+    "file_offset_in_section": 17520,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_base@X$$V@std@@",
+    "cls": "STL",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E24A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 17568,
+    "ciphertext": ".?AV?$hyduj@J@xyi@@",
+    "plaintext": ".?AV?$ctype@E@std@@",
+    "cls": "STL",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E24C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 17608,
+    "ciphertext": ".?AUhyduj_gfxj@xyi@@",
+    "plaintext": ".?AUctype_base@std@@",
+    "cls": "STL",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E24F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 17648,
+    "ciphertext": ".?AU_Hyduj_htsxyfsyx_gfxj@xyi@@",
+    "plaintext": ".?AU_Ctype_constants_base@std@@",
+    "cls": "STL",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E2520",
+    "section": ".data-raw",
+    "file_offset_in_section": 17696,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6???5BjgXthpjy@nc@@VJFF@CE@CLFJGA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@_P_S@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???0WebSocket@ix@@QEAA@XZ@XGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K_N@std@@",
+    "cls": "IXWebSocket",
+    "len": 143
+  },
+  {
+    "va": "0x00000001804E25C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 17856,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@CFJGA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@_P_SB9RjxxfljPnsi@BjgXthpjyYwfsxutwy@nc@@@xyi@@",
+    "plaintext": ".?AV?$_Func_base@XAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K_NW4MessageKind@WebSocketTransport@ix@@@std@@",
+    "cls": "IXWebSocket",
+    "len": 130
+  },
+  {
+    "va": "0x00000001804E2660",
+    "section": ".data-raw",
+    "file_offset_in_section": 18016,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@CLFJGA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@_P_S@xyi@@",
+    "plaintext": ".?AV?$_Func_base@XGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K_N@std@@",
+    "cls": "STL",
+    "len": 94
+  },
+  {
+    "va": "0x00000001804E26D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 18128,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?1??wzs@BjgXthpjy@nc@@VJFFCCE@CFJGA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@_P_SB9RjxxfljPnsi@BjgXthpjyYwfsxutwy@9@@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?6??run@WebSocket@ix@@QEAAXXZ@XAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K_NW4MessageKind@WebSocketTransport@4@@std@@",
+    "cls": "IXWebSocket",
+    "len": 179
+  },
+  {
+    "va": "0x00000001804E27A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 18336,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@CFJGA?$zsnvzj_uyw@ZBjgXthpjyRjxxflj@nc@@Z?$ijkfzqy_ijqjyj@ZBjgXthpjyRjxxflj@nc@@@xyi@@@xyi@@@xyi@@",
+    "plaintext": ".?AV?$_Func_base@XAEBV?$unique_ptr@UWebSocketMessage@ix@@U?$default_delete@UWebSocketMessage@ix@@@std@@@std@@@std@@",
+    "cls": "IXWebSocket",
+    "len": 115
+  },
+  {
+    "va": "0x00000001804E2828",
+    "section": ".data-raw",
+    "file_offset_in_section": 18472,
+    "ciphertext": ".?AVFxyYduj@Qzfz@@",
+    "plaintext": ".?AVAstType@Luau@@",
+    "cls": "Luau",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E2850",
+    "section": ".data-raw",
+    "file_offset_in_section": 18512,
+    "ciphertext": ".?AVFxyJcuwHtsxyfsySzrgjw@Qzfz@@",
+    "plaintext": ".?AVAstExprConstantNumber@Luau@@",
+    "cls": "Luau",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E2888",
+    "section": ".data-raw",
+    "file_offset_in_section": 18568,
+    "ciphertext": ".?AVFxyXyfyQthfqKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstStatLocalFunction@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E28B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 18616,
+    "ciphertext": ".?AVFxyYdujXnslqjytsGttq@Qzfz@@",
+    "plaintext": ".?AVAstTypeSingletonBool@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E28E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 18664,
+    "ciphertext": ".?AVFxyJcuwGnsfwd@Qzfz@@",
+    "plaintext": ".?AVAstExprBinary@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E2918",
+    "section": ".data-raw",
+    "file_offset_in_section": 18712,
+    "ciphertext": ".?AVFxyJcuwHtsxyfsyNsyjljw@Qzfz@@",
+    "plaintext": ".?AVAstExprConstantInteger@Luau@@",
+    "cls": "Luau",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E2950",
+    "section": ".data-raw",
+    "file_offset_in_section": 18768,
+    "ciphertext": ".?AVFxyJcuwYdujFxxjwynts@Qzfz@@",
+    "plaintext": ".?AVAstExprTypeAssertion@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E2980",
+    "section": ".data-raw",
+    "file_offset_in_section": 18816,
+    "ciphertext": ".?AVFxyJcuwLwtzu@Qzfz@@",
+    "plaintext": ".?AVAstExprGroup@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E29A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 18856,
+    "ciphertext": ".?AVFxyJcuwNsxyfsynfyj@Qzfz@@",
+    "plaintext": ".?AVAstExprInstantiate@Luau@@",
+    "cls": "Luau",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E29D8",
+    "section": ".data-raw",
+    "file_offset_in_section": 18904,
+    "ciphertext": ".?AVFxyXyfyIjhqfwjKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstStatDeclareFunction@Luau@@",
+    "cls": "Luau",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E2A10",
+    "section": ".data-raw",
+    "file_offset_in_section": 18960,
+    "ciphertext": ".?AVFxyJcuwZsfwd@Qzfz@@",
+    "plaintext": ".?AVAstExprUnary@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2A38",
+    "section": ".data-raw",
+    "file_offset_in_section": 19000,
+    "ciphertext": ".?AVFxyXyfyKtwNs@Qzfz@@",
+    "plaintext": ".?AVAstStatForIn@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2A60",
+    "section": ".data-raw",
+    "file_offset_in_section": 19040,
+    "ciphertext": ".?AVFxyYdujJwwtw@Qzfz@@",
+    "plaintext": ".?AVAstTypeError@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2A88",
+    "section": ".data-raw",
+    "file_offset_in_section": 19080,
+    "ciphertext": ".?AVFxyJcuwHtsxyfsySnq@Qzfz@@",
+    "plaintext": ".?AVAstExprConstantNil@Luau@@",
+    "cls": "Luau",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E2AB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 19128,
+    "ciphertext": ".?AVFxyXyfyJwwtw@Qzfz@@",
+    "plaintext": ".?AVAstStatError@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2AE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19168,
+    "ciphertext": ".?AVFxyYdujUfhpAfwnfinh@Qzfz@@",
+    "plaintext": ".?AVAstTypePackVariadic@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E2B10",
+    "section": ".data-raw",
+    "file_offset_in_section": 19216,
+    "ciphertext": ".?AVFxyXyfyIjhqfwjJcyjwsYduj@Qzfz@@",
+    "plaintext": ".?AVAstStatDeclareExternType@Luau@@",
+    "cls": "Luau",
+    "len": 35
+  },
+  {
+    "va": "0x00000001804E2B48",
+    "section": ".data-raw",
+    "file_offset_in_section": 19272,
+    "ciphertext": ".?AVFxyYdujTuyntsfq@Qzfz@@",
+    "plaintext": ".?AVAstTypeOptional@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E2B78",
+    "section": ".data-raw",
+    "file_offset_in_section": 19320,
+    "ciphertext": ".?AVFxyYdujUfhp@Qzfz@@",
+    "plaintext": ".?AVAstTypePack@Luau@@",
+    "cls": "Luau",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E2BA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19360,
+    "ciphertext": ".?AVFxyYdujWjkjwjshj@Qzfz@@",
+    "plaintext": ".?AVAstTypeReference@Luau@@",
+    "cls": "Luau",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E2BD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19408,
+    "ciphertext": ".?AVFxyJcuwHtsxyfsyXywnsl@Qzfz@@",
+    "plaintext": ".?AVAstExprConstantString@Luau@@",
+    "cls": "Luau",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E2C08",
+    "section": ".data-raw",
+    "file_offset_in_section": 19464,
+    "ciphertext": ".?AVFxyJcuwJwwtw@Qzfz@@",
+    "plaintext": ".?AVAstExprError@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2C30",
+    "section": ".data-raw",
+    "file_offset_in_section": 19504,
+    "ciphertext": ".?AVFxyStij@Qzfz@@",
+    "plaintext": ".?AVAstNode@Luau@@",
+    "cls": "Luau",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E2C58",
+    "section": ".data-raw",
+    "file_offset_in_section": 19544,
+    "ciphertext": ".?AVFxyXyfyIjhqfwjLqtgfq@Qzfz@@",
+    "plaintext": ".?AVAstStatDeclareGlobal@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E2C88",
+    "section": ".data-raw",
+    "file_offset_in_section": 19592,
+    "ciphertext": ".?AVFxyJcuwKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstExprFunction@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E2CB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 19640,
+    "ciphertext": ".?AVFxyJcuw@Qzfz@@",
+    "plaintext": ".?AVAstExpr@Luau@@",
+    "cls": "Luau",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E2CE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19680,
+    "ciphertext": ".?AVFxyXyfyGwjfp@Qzfz@@",
+    "plaintext": ".?AVAstStatBreak@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2D08",
+    "section": ".data-raw",
+    "file_offset_in_section": 19720,
+    "ciphertext": ".?AVFxyXyfyWjyzws@Qzfz@@",
+    "plaintext": ".?AVAstStatReturn@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E2D38",
+    "section": ".data-raw",
+    "file_offset_in_section": 19768,
+    "ciphertext": ".?AVFxyJcuwNsyjwuXywnsl@Qzfz@@",
+    "plaintext": ".?AVAstExprInterpString@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E2D68",
+    "section": ".data-raw",
+    "file_offset_in_section": 19816,
+    "ciphertext": ".?AVFxyJcuwLqtgfq@Qzfz@@",
+    "plaintext": ".?AVAstExprGlobal@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E2D98",
+    "section": ".data-raw",
+    "file_offset_in_section": 19864,
+    "ciphertext": ".?AVFxyYdujLwtzu@Qzfz@@",
+    "plaintext": ".?AVAstTypeGroup@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2DC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19904,
+    "ciphertext": ".?AVFxyYdujKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstTypeFunction@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E2DF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 19952,
+    "ciphertext": ".?AVFxyJcuwAfwfwlx@Qzfz@@",
+    "plaintext": ".?AVAstExprVarargs@Luau@@",
+    "cls": "Luau",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E2E20",
+    "section": ".data-raw",
+    "file_offset_in_section": 20000,
+    "ciphertext": ".?AVFxyXyfyFxxnls@Qzfz@@",
+    "plaintext": ".?AVAstStatAssign@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E2E50",
+    "section": ".data-raw",
+    "file_offset_in_section": 20048,
+    "ciphertext": ".?AVFxyXyfyYdujFqnfx@Qzfz@@",
+    "plaintext": ".?AVAstStatTypeAlias@Luau@@",
+    "cls": "Luau",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E2E80",
+    "section": ".data-raw",
+    "file_offset_in_section": 20096,
+    "ciphertext": ".?AVFxyJcuwNsijcSfrj@Qzfz@@",
+    "plaintext": ".?AVAstExprIndexName@Luau@@",
+    "cls": "Luau",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E2EB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 20144,
+    "ciphertext": ".?AVFxyXyfyKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstStatFunction@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E2EE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 20192,
+    "ciphertext": ".?AVFxyJcuwYfgqj@Qzfz@@",
+    "plaintext": ".?AVAstExprTable@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E2F08",
+    "section": ".data-raw",
+    "file_offset_in_section": 20232,
+    "ciphertext": ".?AVFxyXyfyYdujKzshynts@Qzfz@@",
+    "plaintext": ".?AVAstStatTypeFunction@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E2F38",
+    "section": ".data-raw",
+    "file_offset_in_section": 20280,
+    "ciphertext": ".?AVFxyXyfy@Qzfz@@",
+    "plaintext": ".?AVAstStat@Luau@@",
+    "cls": "Luau",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E2F60",
+    "section": ".data-raw",
+    "file_offset_in_section": 20320,
+    "ciphertext": ".?AVFxyXyfyWjujfy@Qzfz@@",
+    "plaintext": ".?AVAstStatRepeat@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E2F90",
+    "section": ".data-raw",
+    "file_offset_in_section": 20368,
+    "ciphertext": ".?AVFxyJcuwHfqq@Qzfz@@",
+    "plaintext": ".?AVAstExprCall@Luau@@",
+    "cls": "Luau",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E2FB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 20408,
+    "ciphertext": ".?AVFxyJcuwHtsxyfsyGttq@Qzfz@@",
+    "plaintext": ".?AVAstExprConstantBool@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E2FE8",
+    "section": ".data-raw",
+    "file_offset_in_section": 20456,
+    "ciphertext": ".?AVFxyXyfyHtrutzsiFxxnls@Qzfz@@",
+    "plaintext": ".?AVAstStatCompoundAssign@Luau@@",
+    "cls": "Luau",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E3020",
+    "section": ".data-raw",
+    "file_offset_in_section": 20512,
+    "ciphertext": ".?AVFxyJcuwQthfq@Qzfz@@",
+    "plaintext": ".?AVAstExprLocal@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E3048",
+    "section": ".data-raw",
+    "file_offset_in_section": 20552,
+    "ciphertext": ".?AVFxyLjsjwnhYdujUfhp@Qzfz@@",
+    "plaintext": ".?AVAstGenericTypePack@Luau@@",
+    "cls": "Luau",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E3078",
+    "section": ".data-raw",
+    "file_offset_in_section": 20600,
+    "ciphertext": ".?AVFxyYdujUfhpJcuqnhny@Qzfz@@",
+    "plaintext": ".?AVAstTypePackExplicit@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E30A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 20648,
+    "ciphertext": ".?AVFxyJcuwNsijcJcuw@Qzfz@@",
+    "plaintext": ".?AVAstExprIndexExpr@Luau@@",
+    "cls": "Luau",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E30D8",
+    "section": ".data-raw",
+    "file_offset_in_section": 20696,
+    "ciphertext": ".?AVFxyYdujNsyjwxjhynts@Qzfz@@",
+    "plaintext": ".?AVAstTypeIntersection@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E3108",
+    "section": ".data-raw",
+    "file_offset_in_section": 20744,
+    "ciphertext": ".?AVFxyYdujXnslqjytsXywnsl@Qzfz@@",
+    "plaintext": ".?AVAstTypeSingletonString@Luau@@",
+    "cls": "Luau",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E3140",
+    "section": ".data-raw",
+    "file_offset_in_section": 20800,
+    "ciphertext": ".?AVFxyXyfyNk@Qzfz@@",
+    "plaintext": ".?AVAstStatIf@Luau@@",
+    "cls": "Luau",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E3168",
+    "section": ".data-raw",
+    "file_offset_in_section": 20840,
+    "ciphertext": ".?AVFxyLjsjwnhYduj@Qzfz@@",
+    "plaintext": ".?AVAstGenericType@Luau@@",
+    "cls": "Luau",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E3198",
+    "section": ".data-raw",
+    "file_offset_in_section": 20888,
+    "ciphertext": ".?AVFxyXyfyGqthp@Qzfz@@",
+    "plaintext": ".?AVAstStatBlock@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E31C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 20928,
+    "ciphertext": ".?AVFxyXyfyBmnqj@Qzfz@@",
+    "plaintext": ".?AVAstStatWhile@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E31E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 20968,
+    "ciphertext": ".?AVFxyXyfyHqfxx@Qzfz@@",
+    "plaintext": ".?AVAstStatClass@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E3210",
+    "section": ".data-raw",
+    "file_offset_in_section": 21008,
+    "ciphertext": ".?AVFxyYdujZsnts@Qzfz@@",
+    "plaintext": ".?AVAstTypeUnion@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E3238",
+    "section": ".data-raw",
+    "file_offset_in_section": 21048,
+    "ciphertext": ".?AVFxyXyfyKtw@Qzfz@@",
+    "plaintext": ".?AVAstStatFor@Luau@@",
+    "cls": "Luau",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E3260",
+    "section": ".data-raw",
+    "file_offset_in_section": 21088,
+    "ciphertext": ".?AVFxyXyfyHtsynszj@Qzfz@@",
+    "plaintext": ".?AVAstStatContinue@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E3290",
+    "section": ".data-raw",
+    "file_offset_in_section": 21136,
+    "ciphertext": ".?AVFxyFyyw@Qzfz@@",
+    "plaintext": ".?AVAstAttr@Luau@@",
+    "cls": "Luau",
+    "len": 18
+  },
+  {
+    "va": "0x00000001804E32B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 21176,
+    "ciphertext": ".?AVFxyYdujYfgqj@Qzfz@@",
+    "plaintext": ".?AVAstTypeTable@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E32E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 21216,
+    "ciphertext": ".?AVFxyJcuwNkJqxj@Qzfz@@",
+    "plaintext": ".?AVAstExprIfElse@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E3310",
+    "section": ".data-raw",
+    "file_offset_in_section": 21264,
+    "ciphertext": ".?AVFxyYdujUfhpLjsjwnh@Qzfz@@",
+    "plaintext": ".?AVAstTypePackGeneric@Luau@@",
+    "cls": "Luau",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E3340",
+    "section": ".data-raw",
+    "file_offset_in_section": 21312,
+    "ciphertext": ".?AVFxyXyfyQthfq@Qzfz@@",
+    "plaintext": ".?AVAstStatLocal@Luau@@",
+    "cls": "Luau",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E3368",
+    "section": ".data-raw",
+    "file_offset_in_section": 21352,
+    "ciphertext": ".?AVFxyXyfyJcuw@Qzfz@@",
+    "plaintext": ".?AVAstStatExpr@Luau@@",
+    "cls": "Luau",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E3390",
+    "section": ".data-raw",
+    "file_offset_in_section": 21392,
+    "ciphertext": ".?AVFxyYdujYdujtk@Qzfz@@",
+    "plaintext": ".?AVAstTypeTypeof@Luau@@",
+    "cls": "Luau",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E33C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 21440,
+    "ciphertext": ".?AVGdyjhtijGznqijw@Qzfz@@",
+    "plaintext": ".?AVBytecodeBuilder@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E33F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 21488,
+    "ciphertext": ".?AVFxyAnxnytw@Qzfz@@",
+    "plaintext": ".?AVAstVisitor@Luau@@",
+    "cls": "Luau",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E3418",
+    "section": ".data-raw",
+    "file_offset_in_section": 21528,
+    "ciphertext": ".?AUGznqynsAnxnytw@Htrunqj@Qzfz@@",
+    "plaintext": ".?AUBuiltinVisitor@Compile@Luau@@",
+    "cls": "Luau",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E3450",
+    "section": ".data-raw",
+    "file_offset_in_section": 21584,
+    "ciphertext": ".?AUZsijknsjiQthfqAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUUndefinedLocalVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 41
+  },
+  {
+    "va": "0x00000001804E3490",
+    "section": ".data-raw",
+    "file_offset_in_section": 21648,
+    "ciphertext": ".?AUKnsiWjlnxyjwZxjGdQthfq@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUFindRegisterUseByLocal@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E34D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 21712,
+    "ciphertext": ".?AUKzshyntsAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUFunctionVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 35
+  },
+  {
+    "va": "0x00000001804E3508",
+    "section": ".data-raw",
+    "file_offset_in_section": 21768,
+    "ciphertext": ".?AUHqfxxAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUClassVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E3540",
+    "section": ".data-raw",
+    "file_offset_in_section": 21824,
+    "ciphertext": ".?AUKjsaAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUFenvVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E3570",
+    "section": ".data-raw",
+    "file_offset_in_section": 21872,
+    "ciphertext": ".?AUWjyzwsAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUReturnVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E35A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 21928,
+    "ciphertext": ".?AUHtsxyZuafqzjAnxnytw@Htrunqjw@Qzfz@@",
+    "plaintext": ".?AUConstUpvalueVisitor@Compiler@Luau@@",
+    "cls": "Luau",
+    "len": 39
+  },
+  {
+    "va": "0x00000001804E35E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 21984,
+    "ciphertext": ".?AUAnxnytw@?6??wjxtqajFxxnlsHtskqnhyx@Htrunqjw@Qzfz@@VJFFCUJFAFxyXyfy@8@FJFA?$ajhytw@ZFxxnlsrjsy@Htrunqjw@Qzfz@@A?$fqqthfytw@ZFxxnlsrjsy@Htrunqjw@Qzfz@@@xyi@@@xyi@@FJGZ?$FxyFwwfd@UJFAFxyJcuw@Qzfz@@@8@@E@",
+    "plaintext": ".?AUVisitor@?1??resolveAssignConflicts@Compiler@Luau@@QEAAXPEAVAstStat@3@AEAV?$vector@UAssignment@Compiler@Luau@@V?$allocator@UAssignment@Compiler@Luau@@@std@@@std@@AEBU?$AstArray@PEAVAstExpr@Luau@@@3@@Z@",
+    "cls": "Luau",
+    "len": 204
+  },
+  {
+    "va": "0x00000001804E36F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 22264,
+    "ciphertext": ".?AUYfgqjRzyfyntsYwfhpjw@Htrunqj@Qzfz@@",
+    "plaintext": ".?AUTableMutationTracker@Compile@Luau@@",
+    "cls": "Luau",
+    "len": 39
+  },
+  {
+    "va": "0x00000001804E3730",
+    "section": ".data-raw",
+    "file_offset_in_section": 22320,
+    "ciphertext": ".?AUHtxyAnxnytw@Htrunqj@Qzfz@@",
+    "plaintext": ".?AUCostVisitor@Compile@Luau@@",
+    "cls": "Luau",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E3760",
+    "section": ".data-raw",
+    "file_offset_in_section": 22368,
+    "ciphertext": ".?AUXmfujAnxnytw@Htrunqj@Qzfz@@",
+    "plaintext": ".?AUShapeVisitor@Compile@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E3790",
+    "section": ".data-raw",
+    "file_offset_in_section": 22416,
+    "ciphertext": ".?AUYdujRfuAnxnytw@Qzfz@@",
+    "plaintext": ".?AUTypeMapVisitor@Luau@@",
+    "cls": "Luau",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E37C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 22464,
+    "ciphertext": ".?AUAfqzjAnxnytw@Htrunqj@Qzfz@@",
+    "plaintext": ".?AUValueVisitor@Compile@Luau@@",
+    "cls": "Luau",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E37F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 22512,
+    "ciphertext": ".?AVerror_category@std@@",
+    "plaintext": ".?AVzmmjm_xvozbjmt@noy@@",
+    "cls": "unknown",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E3820",
+    "section": ".data-raw",
+    "file_offset_in_section": 22560,
+    "ciphertext": ".?AV_System_error_category@std@@",
+    "plaintext": ".?AV_Ntnozh_zmmjm_xvozbjmt@noy@@",
+    "cls": "unknown",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E3858",
+    "section": ".data-raw",
+    "file_offset_in_section": 22616,
+    "ciphertext": ".?AV_Generic_error_category@std@@",
+    "plaintext": ".?AV_Bzizmdx_zmmjm_xvozbjmt@noy@@",
+    "cls": "unknown",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E3890",
+    "section": ".data-raw",
+    "file_offset_in_section": 22672,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@$5HF@AXMF701@7@$5HF@$55@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@$0CA@VSHA256@2@$0CA@$00@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 128
+  },
+  {
+    "va": "0x00000001804E3930",
+    "section": ".data-raw",
+    "file_offset_in_section": 22832,
+    "ciphertext": ".?AV?$XtzwhjYjruqfyj@AXywnslXytwj@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$SourceTemplate@VStringStore@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 55
+  },
+  {
+    "va": "0x00000001804E3978",
+    "section": ".data-raw",
+    "file_offset_in_section": 22904,
+    "ciphertext": ".?AVHnumjwRtijGfxj@HwduytUU@@",
+    "plaintext": ".?AVCipherModeBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E39A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 22952,
+    "ciphertext": ".?AVGfxj@Wnosifjq@HwduytUU@@",
+    "plaintext": ".?AVBase@Rijndael@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E39D8",
+    "section": ".data-raw",
+    "file_offset_in_section": 23000,
+    "ciphertext": ".?AVUzgqnhPjdFqltwnymr@HwduytUU@@",
+    "plaintext": ".?AVPublicKeyAlgorithm@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E3A10",
+    "section": ".data-raw",
+    "file_offset_in_section": 23056,
+    "ciphertext": ".?AVGqthpYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AVBlockTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E3A48",
+    "section": ".data-raw",
+    "file_offset_in_section": 23112,
+    "ciphertext": ".?AV?$Gzkkjwqjxx@AKnqyjw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$Bufferless@VFilter@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 46
+  },
+  {
+    "va": "0x00000001804E3A90",
+    "section": ".data-raw",
+    "file_offset_in_section": 23184,
+    "ciphertext": ".?AV?$FzytXnlsfqnsl@A?$NsuzyWjojhynsl@AGzkkjwjiYwfsxktwrfynts@HwduytUU@@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AutoSignaling@V?$InputRejecting@VBufferedTransformation@CryptoPP@@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 94
+  },
+  {
+    "va": "0x00000001804E3B00",
+    "section": ".data-raw",
+    "file_offset_in_section": 23296,
+    "ciphertext": ".?AVUP_JshwduytwKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVPK_EncryptorFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E3B38",
+    "section": ".data-raw",
+    "file_offset_in_section": 23352,
+    "ciphertext": ".?AVXywjfrYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AVStreamTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 35
+  },
+  {
+    "va": "0x00000001804E3B70",
+    "section": ".data-raw",
+    "file_offset_in_section": 23408,
+    "ciphertext": ".?AV?$NsuzyWjojhynsl@AKnqyjw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$InputRejecting@VFilter@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E3BB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 23480,
+    "ciphertext": ".?AVXnruqjPjdnslNsyjwkfhj@HwduytUU@@",
+    "plaintext": ".?AVSimpleKeyingInterface@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 36
+  },
+  {
+    "va": "0x00000001804E3BF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 23536,
+    "ciphertext": ".?AVYwfuittwKzshyntsGtzsix@HwduytUU@@",
+    "plaintext": ".?AVTrapdoorFunctionBounds@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E3C28",
+    "section": ".data-raw",
+    "file_offset_in_section": 23592,
+    "ciphertext": ".?AVFxdrrjywnhFqltwnymr@HwduytUU@@",
+    "plaintext": ".?AVAsymmetricAlgorithm@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E3C60",
+    "section": ".data-raw",
+    "file_offset_in_section": 23648,
+    "ciphertext": ".?AVGfxj19Ijhtijw@HwduytUU@@",
+    "plaintext": ".?AVBase64Decoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E3C90",
+    "section": ".data-raw",
+    "file_offset_in_section": 23696,
+    "ciphertext": ".?AVHYW_RtijUtqnhd@HwduytUU@@",
+    "plaintext": ".?AVCTR_ModePolicy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E3CC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 23744,
+    "ciphertext": ".?AVFqltwnymr@HwduytUU@@",
+    "plaintext": ".?AVAlgorithm@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E3CF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 23792,
+    "ciphertext": ".?AVUP_HwduytXdxyjr@HwduytUU@@",
+    "plaintext": ".?AVPK_CryptoSystem@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E3D20",
+    "section": ".data-raw",
+    "file_offset_in_section": 23840,
+    "ciphertext": ".?AV?$GqthpHnumjwKnsfq@$5F@AJsh@Wnosifjq@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$BlockCipherFinal@$0A@VEnc@Rijndael@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 62
+  },
+  {
+    "va": "0x00000001804E3D70",
+    "section": ".data-raw",
+    "file_offset_in_section": 23920,
+    "ciphertext": ".?AVGzkkjwjiYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AVBufferedTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E3DA8",
+    "section": ".data-raw",
+    "file_offset_in_section": 23976,
+    "ciphertext": ".?AVUzgqnhPjd@HwduytUU@@",
+    "plaintext": ".?AVPublicKey@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E3DE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 24032,
+    "ciphertext": ".?AV?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@AHYW_RtijUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VCTR_ModePolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 133
+  },
+  {
+    "va": "0x00000001804E3E80",
+    "section": ".data-raw",
+    "file_offset_in_section": 24192,
+    "ciphertext": ".?AV?$FqltwnymrNruq@AYK_JshwduytwGfxj@HwduytUU@@A?$YK_JX@ZWXF@HwduytUU@@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@M@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@VTF_EncryptorBase@CryptoPP@@V?$TF_ES@URSA@CryptoPP@@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@H@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 130
+  },
+  {
+    "va": "0x00000001804E3F20",
+    "section": ".data-raw",
+    "file_offset_in_section": 24352,
+    "ciphertext": ".?AVtzy_tk_wfslj@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@",
+    "plaintext": ".?AVout_of_range@detail@json_abi_v3_12_0@nlohmann@@",
+    "cls": "nlohmann",
+    "len": 51
+  },
+  {
+    "va": "0x00000001804E3F70",
+    "section": ".data-raw",
+    "file_offset_in_section": 24432,
+    "ciphertext": ".?AVparse_error@detail@json_abi_v3_12_0@nlohmann@@",
+    "plaintext": ".?AVkvmnz_zmmjm@yzovdg@enji_vwd_q8_67_5@igjchvii@@",
+    "cls": "unknown",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E3FC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 24512,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF701@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA256@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 146
+  },
+  {
+    "va": "0x00000001804E4070",
+    "section": ".data-raw",
+    "file_offset_in_section": 24688,
+    "ciphertext": ".?AVUP_JshwduyntsRjxxfljJshtinslRjymti@HwduytUU@@",
+    "plaintext": ".?AVPK_EncryptionMessageEncodingMethod@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E40B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 24760,
+    "ciphertext": ".?AVWfsitrnejiYwfuittwKzshynts@HwduytUU@@",
+    "plaintext": ".?AVRandomizedTrapdoorFunction@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 41
+  },
+  {
+    "va": "0x00000001804E40F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 24824,
+    "ciphertext": ".?AVRfxpLjsjwfynslKzshynts@HwduytUU@@",
+    "plaintext": ".?AVMaskGeneratingFunction@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E4130",
+    "section": ".data-raw",
+    "file_offset_in_section": 24880,
+    "ciphertext": ".?AV?$Zskqzxmfgqj@AKnqyjw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$Unflushable@VFilter@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 47
+  },
+  {
+    "va": "0x00000001804E4170",
+    "section": ".data-raw",
+    "file_offset_in_section": 24944,
+    "ciphertext": ".?AV?$YK_JshwduytwNruq@Z?$YK_HwduytXhmjrjTuyntsx@A?$YK_JX@ZWXF@HwduytUU@@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@M@HwduytUU@@ZWXF@7@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$TF_EncryptorImpl@U?$TF_CryptoSchemeOptions@V?$TF_ES@URSA@CryptoPP@@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@H@CryptoPP@@URSA@2@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 200
+  },
+  {
+    "va": "0x00000001804E4250",
+    "section": ".data-raw",
+    "file_offset_in_section": 25168,
+    "ciphertext": ".?AVXdrrjywnhHnumjw@HwduytUU@@",
+    "plaintext": ".?AVSymmetricCipher@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 30
+  },
+  {
+    "va": "0x00000001804E4280",
+    "section": ".data-raw",
+    "file_offset_in_section": 25216,
+    "ciphertext": ".?AVLHYW@LHR_Gfxj@HwduytUU@@",
+    "plaintext": ".?AVGCTR@GCM_Base@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E42B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 25264,
+    "ciphertext": ".?AVFqltwnymrUfwfrjyjwxGfxj@HwduytUU@@",
+    "plaintext": ".?AVAlgorithmParametersBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 38
+  },
+  {
+    "va": "0x00000001804E42E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 25320,
+    "ciphertext": ".?AVLHR_Gfxj@HwduytUU@@",
+    "plaintext": ".?AVGCM_Base@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E4310",
+    "section": ".data-raw",
+    "file_offset_in_section": 25360,
+    "ciphertext": ".?AUJshwduyntsXyfsifwi@HwduytUU@@",
+    "plaintext": ".?AUEncryptionStandard@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E4350",
+    "section": ".data-raw",
+    "file_offset_in_section": 25424,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmGfxj@NAMfxmYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashBase@IVHashTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 65
+  },
+  {
+    "va": "0x00000001804E43A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 25512,
+    "ciphertext": ".?AVXnsp@HwduytUU@@",
+    "plaintext": ".?AVSink@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E43D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 25552,
+    "ciphertext": ".?AUWnosifjq_Nskt@HwduytUU@@",
+    "plaintext": ".?AURijndael_Info@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E4400",
+    "section": ".data-raw",
+    "file_offset_in_section": 25600,
+    "ciphertext": ".?AUFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@",
+    "plaintext": ".?AUAdditiveCipherAbstractPolicy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 43
+  },
+  {
+    "va": "0x00000001804E4440",
+    "section": ".data-raw",
+    "file_offset_in_section": 25664,
+    "ciphertext": ".?AVGfxj19Jshtijw@HwduytUU@@",
+    "plaintext": ".?AVBase64Encoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E4470",
+    "section": ".data-raw",
+    "file_offset_in_section": 25712,
+    "ciphertext": ".?AV?$KncjiGqthpXnej@$5GF@@HwduytUU@@",
+    "plaintext": ".?AV?$FixedBlockSize@$0BA@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 37
+  },
+  {
+    "va": "0x00000001804E44A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 25768,
+    "ciphertext": ".?AVXywnslXytwj@HwduytUU@@",
+    "plaintext": ".?AVStringStore@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E44E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 25824,
+    "ciphertext": ".?AV?$YK_TgojhyNruq@AYK_JshwduytwGfxj@HwduytUU@@Z?$YK_HwduytXhmjrjTuyntsx@A?$YK_JX@ZWXF@HwduytUU@@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@M@HwduytUU@@ZWXF@7@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@@7@AWXFKzshynts@7@@HwduytUU@@",
+    "plaintext": ".?AV?$TF_ObjectImpl@VTF_EncryptorBase@CryptoPP@@U?$TF_CryptoSchemeOptions@V?$TF_ES@URSA@CryptoPP@@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@H@CryptoPP@@URSA@2@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@@2@VRSAFunction@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 232
+  },
+  {
+    "va": "0x00000001804E45E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 26080,
+    "ciphertext": ".?AVXytwj@HwduytUU@@",
+    "plaintext": ".?AVStore@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E4608",
+    "section": ".data-raw",
+    "file_offset_in_section": 26120,
+    "ciphertext": ".?AVSfrjAfqzjUfnwx@HwduytUU@@",
+    "plaintext": ".?AVNameValuePairs@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E4640",
+    "section": ".data-raw",
+    "file_offset_in_section": 26176,
+    "ciphertext": ".?AV?$YK_HwduytXdxyjrGfxj@AUP_Jshwduytw@HwduytUU@@A?$YK_Gfxj@AWfsitrnejiYwfuittwKzshynts@HwduytUU@@AUP_JshwduyntsRjxxfljJshtinslRjymti@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$TF_CryptoSystemBase@VPK_Encryptor@CryptoPP@@V?$TF_Base@VRandomizedTrapdoorFunction@CryptoPP@@VPK_EncryptionMessageEncodingMethod@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 151
+  },
+  {
+    "va": "0x00000001804E46F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 26352,
+    "ciphertext": ".?AV?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 108
+  },
+  {
+    "va": "0x00000001804E4770",
+    "section": ".data-raw",
+    "file_offset_in_section": 26480,
+    "ciphertext": ".?AV?$YbtGfxjx@AGqthpHnumjw@HwduytUU@@ZWnosifjq_Nskt@7@@HwduytUU@@",
+    "plaintext": ".?AV?$TwoBases@VBlockCipher@CryptoPP@@URijndael_Info@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 66
+  },
+  {
+    "va": "0x00000001804E47C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 26568,
+    "ciphertext": ".?AVMfxmYwfsxktwrfynts@HwduytUU@@",
+    "plaintext": ".?AVHashTransformation@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E4800",
+    "section": ".data-raw",
+    "file_offset_in_section": 26624,
+    "ciphertext": ".?AVYK_JshwduytwGfxj@HwduytUU@@",
+    "plaintext": ".?AVTF_EncryptorBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E4830",
+    "section": ".data-raw",
+    "file_offset_in_section": 26672,
+    "ciphertext": ".?AVKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E4860",
+    "section": ".data-raw",
+    "file_offset_in_section": 26720,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@A?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@AHYW_RtijUtqnhd@7@@HwduytUU@@@7@ZFiinynajHnumjwFgxywfhyUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@V?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VCTR_ModePolicy@2@@CryptoPP@@@2@UAdditiveCipherAbstractPolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 262
+  },
+  {
+    "va": "0x00000001804E4978",
+    "section": ".data-raw",
+    "file_offset_in_section": 27000,
+    "ciphertext": ".?AVXMF701@HwduytUU@@",
+    "plaintext": ".?AVSHA256@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E49A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 27040,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@A?$YbtGfxjx@AGqthpHnumjw@HwduytUU@@ZWnosifjq_Nskt@7@@HwduytUU@@A67@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@V?$TwoBases@VBlockCipher@CryptoPP@@URijndael_Info@2@@CryptoPP@@V12@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 110
+  },
+  {
+    "va": "0x00000001804E4A20",
+    "section": ".data-raw",
+    "file_offset_in_section": 27168,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@A?$GqthpHnumjwKnsfq@$5F@AJsh@Wnosifjq@HwduytUU@@@HwduytUU@@AJsh@Wnosifjq@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@V?$BlockCipherFinal@$0A@VEnc@Rijndael@CryptoPP@@@CryptoPP@@VEnc@Rijndael@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 105
+  },
+  {
+    "va": "0x00000001804E4AA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 27296,
+    "ciphertext": ".?AV?$NsuzyWjojhynsl@AGzkkjwjiYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$InputRejecting@VBufferedTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 66
+  },
+  {
+    "va": "0x00000001804E4AF8",
+    "section": ".data-raw",
+    "file_offset_in_section": 27384,
+    "ciphertext": ".?AVHwduytRfyjwnfq@HwduytUU@@",
+    "plaintext": ".?AVCryptoMaterial@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E4B28",
+    "section": ".data-raw",
+    "file_offset_in_section": 27432,
+    "ciphertext": ".?AVWfsitrSzrgjwLjsjwfytw@HwduytUU@@",
+    "plaintext": ".?AVRandomNumberGenerator@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 36
+  },
+  {
+    "va": "0x00000001804E4B60",
+    "section": ".data-raw",
+    "file_offset_in_section": 27488,
+    "ciphertext": ".?AV?$UP_KncjiQjslymHwduytXdxyjrNruq@AUP_Jshwduytw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$PK_FixedLengthCryptoSystemImpl@VPK_Encryptor@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 72
+  },
+  {
+    "va": "0x00000001804E4BC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 27584,
+    "ciphertext": ".?AU?$tzyuzy_fifuyjw_uwtythtq@I@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@",
+    "plaintext": ".?AU?$output_adapter_protocol@D@detail@json_abi_v3_12_0@nlohmann@@",
+    "cls": "nlohmann",
+    "len": 66
+  },
+  {
+    "va": "0x00000001804E4C18",
+    "section": ".data-raw",
+    "file_offset_in_section": 27672,
+    "ciphertext": ".?AVGqthpHnumjw@HwduytUU@@",
+    "plaintext": ".?AVBlockCipher@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E4C48",
+    "section": ".data-raw",
+    "file_offset_in_section": 27720,
+    "ciphertext": ".?AVHqtsfgqj@HwduytUU@@",
+    "plaintext": ".?AVClonable@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E4C70",
+    "section": ".data-raw",
+    "file_offset_in_section": 27760,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@_S@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@_N@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 47
+  },
+  {
+    "va": "0x00000001804E4CB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 27824,
+    "ciphertext": ".?AV?$LHR_Knsfq@AWnosifjq@HwduytUU@@$5F@$55@HwduytUU@@",
+    "plaintext": ".?AV?$GCM_Final@VRijndael@CryptoPP@@$0A@$00@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 54
+  },
+  {
+    "va": "0x00000001804E4D00",
+    "section": ".data-raw",
+    "file_offset_in_section": 27904,
+    "ciphertext": ".?AV?$XywnslXnspYjruqfyj@A?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@HwduytUU@@",
+    "plaintext": ".?AV?$StringSinkTemplate@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 98
+  },
+  {
+    "va": "0x00000001804E4D78",
+    "section": ".data-raw",
+    "file_offset_in_section": 28024,
+    "ciphertext": ".?AVFzymjsynhfyjiXdrrjywnhHnumjw@HwduytUU@@",
+    "plaintext": ".?AVAuthenticatedSymmetricCipher@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 43
+  },
+  {
+    "va": "0x00000001804E4DB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 28088,
+    "ciphertext": ".?AVGfxjS_Jshtijw@HwduytUU@@",
+    "plaintext": ".?AVBaseN_Encoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E4DF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 28144,
+    "ciphertext": ".?AV?$tzyuzy_xywnsl_fifuyjw@IA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@",
+    "plaintext": ".?AV?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@",
+    "cls": "nlohmann",
+    "len": 126
+  },
+  {
+    "va": "0x00000001804E4E80",
+    "section": ".data-raw",
+    "file_offset_in_section": 28288,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@AHtsxyGdyjFwwfdUfwfrjyjw@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@VConstByteArrayParameter@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 80
+  },
+  {
+    "va": "0x00000001804E4EE8",
+    "section": ".data-raw",
+    "file_offset_in_section": 28392,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@M@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@H@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 46
+  },
+  {
+    "va": "0x00000001804E4F30",
+    "section": ".data-raw",
+    "file_offset_in_section": 28464,
+    "ciphertext": ".?AVexception@detail@json_abi_v3_12_0@nlohmann@@",
+    "plaintext": ".?AVzsxzkodji@yzovdg@enji_vwd_q8_67_5@igjchvii@@",
+    "cls": "unknown",
+    "len": 48
+  },
+  {
+    "va": "0x00000001804E4F78",
+    "section": ".data-raw",
+    "file_offset_in_section": 28536,
+    "ciphertext": ".?AVJruyd@HwduytUU@@",
+    "plaintext": ".?AVEmpty@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 20
+  },
+  {
+    "va": "0x00000001804E4FA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 28576,
+    "ciphertext": ".?AVStyHtudfgqj@HwduytUU@@",
+    "plaintext": ".?AVNotCopyable@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E4FD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 28624,
+    "ciphertext": ".?AVTFJU_Gfxj@HwduytUU@@",
+    "plaintext": ".?AVOAEP_Base@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E5000",
+    "section": ".data-raw",
+    "file_offset_in_section": 28672,
+    "ciphertext": ".?AVFzymjsynhfyjiXdrrjywnhHnumjwGfxj@HwduytUU@@",
+    "plaintext": ".?AVAuthenticatedSymmetricCipherBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 47
+  },
+  {
+    "va": "0x00000001804E5040",
+    "section": ".data-raw",
+    "file_offset_in_section": 28736,
+    "ciphertext": ".?AV?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@AHYW_RtijUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VCTR_ModePolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 96
+  },
+  {
+    "va": "0x00000001804E50C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 28864,
+    "ciphertext": ".?AV?$YK_Gfxj@AWfsitrnejiYwfuittwKzshynts@HwduytUU@@AUP_JshwduyntsRjxxfljJshtinslRjymti@7@@HwduytUU@@",
+    "plaintext": ".?AV?$TF_Base@VRandomizedTrapdoorFunction@CryptoPP@@VPK_EncryptionMessageEncodingMethod@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 101
+  },
+  {
+    "va": "0x00000001804E5138",
+    "section": ".data-raw",
+    "file_offset_in_section": 28984,
+    "ciphertext": ".?AVXyiWfsitrIjanhjWSL@@",
+    "plaintext": ".?AVStdRandomDeviceRNG@@",
+    "cls": "unknown",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E5168",
+    "section": ".data-raw",
+    "file_offset_in_section": 29032,
+    "ciphertext": ".?AVUP_Jshwduytw@HwduytUU@@",
+    "plaintext": ".?AVPK_Encryptor@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E5198",
+    "section": ".data-raw",
+    "file_offset_in_section": 29080,
+    "ciphertext": ".?AVJsh@Wnosifjq@HwduytUU@@",
+    "plaintext": ".?AVEnc@Rijndael@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E51C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 29128,
+    "ciphertext": ".?AVU6818_RLK6@HwduytUU@@",
+    "plaintext": ".?AVP1363_MGF1@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E5200",
+    "section": ".data-raw",
+    "file_offset_in_section": 29184,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@AXMF701@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF701@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VSHA256@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA256@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 183
+  },
+  {
+    "va": "0x00000001804E52C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 29384,
+    "ciphertext": ".?AVLwtzujw@HwduytUU@@",
+    "plaintext": ".?AVGrouper@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 22
+  },
+  {
+    "va": "0x00000001804E52F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 29424,
+    "ciphertext": ".?AVWXFKzshynts@HwduytUU@@",
+    "plaintext": ".?AVRSAFunction@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E5320",
+    "section": ".data-raw",
+    "file_offset_in_section": 29472,
+    "ciphertext": ".?AV?$AfwnfgqjPjdQjslym@$5GF@$5GF@$5HF@$52$58$5F@@HwduytUU@@",
+    "plaintext": ".?AV?$VariableKeyLength@$0BA@$0BA@$0CA@$07$03$0A@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 60
+  },
+  {
+    "va": "0x00000001804E5370",
+    "section": ".data-raw",
+    "file_offset_in_section": 29552,
+    "ciphertext": ".?AV?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@AHYW_RtijUtqnhd@7@@HwduytUU@@@7@ZFiinynajHnumjwFgxywfhyUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VCTR_ModePolicy@2@@CryptoPP@@@2@UAdditiveCipherAbstractPolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 209
+  },
+  {
+    "va": "0x00000001804E5460",
+    "section": ".data-raw",
+    "file_offset_in_section": 29792,
+    "ciphertext": ".?AV?$LHR_Knsfq@AWnosifjq@HwduytUU@@$5F@$5F@@HwduytUU@@",
+    "plaintext": ".?AV?$GCM_Final@VRijndael@CryptoPP@@$0A@$0A@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 55
+  },
+  {
+    "va": "0x00000001804E54B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 29872,
+    "ciphertext": ".?AV?$GqthpHnumjwNruq@ZWnosifjq_Nskt@HwduytUU@@AGqthpHnumjw@7@@HwduytUU@@",
+    "plaintext": ".?AV?$BlockCipherImpl@URijndael_Info@CryptoPP@@VBlockCipher@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 73
+  },
+  {
+    "va": "0x00000001804E5510",
+    "section": ".data-raw",
+    "file_offset_in_section": 29968,
+    "ciphertext": ".?AVBfnyfgqj@HwduytUU@@",
+    "plaintext": ".?AVWaitable@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E5540",
+    "section": ".data-raw",
+    "file_offset_in_section": 30016,
+    "ciphertext": ".?AV?$FqltwnymrUfwfrjyjwxYjruqfyj@UJGM@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmParametersTemplate@PEBH@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 49
+  },
+  {
+    "va": "0x00000001804E5588",
+    "section": ".data-raw",
+    "file_offset_in_section": 30088,
+    "ciphertext": ".?AVGfxjS_Ijhtijw@HwduytUU@@",
+    "plaintext": ".?AVBaseN_Decoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E55B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 30136,
+    "ciphertext": ".?AVXtzwhj@HwduytUU@@",
+    "plaintext": ".?AVSource@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E55E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 30176,
+    "ciphertext": ".?AVUwtcdKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVProxyFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E5610",
+    "section": ".data-raw",
+    "file_offset_in_section": 30224,
+    "ciphertext": ".?AV?$Gzkkjwqjxx@AXnsp@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$Bufferless@VSink@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 44
+  },
+  {
+    "va": "0x00000001804E5650",
+    "section": ".data-raw",
+    "file_offset_in_section": 30288,
+    "ciphertext": ".?AV?$_Wjk_htzsy_tgo7@A?$tzyuzy_xywnsl_fifuyjw@IA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_obj2@V?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3_12_0@nlohmann@@@std@@",
+    "cls": "nlohmann",
+    "len": 151
+  },
+  {
+    "va": "0x00000001804E56F8",
+    "section": ".data-raw",
+    "file_offset_in_section": 30456,
+    "ciphertext": ".?AVYwfuittwKzshynts@HwduytUU@@",
+    "plaintext": ".?AVTrapdoorFunction@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 31
+  },
+  {
+    "va": "0x00000001804E5730",
+    "section": ".data-raw",
+    "file_offset_in_section": 30512,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@U1FCFJGA?$zsnvzj_uyw@ZBjgXthpjyRjxxflj@nc@@Z?$ijkfzqy_ijqjyj@ZBjgXthpjyRjxxflj@nc@@@xyi@@@xyi@@@ECFJGA67@@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@P6AXAEBV?$unique_ptr@UWebSocketMessage@ix@@U?$default_delete@UWebSocketMessage@ix@@@std@@@std@@@ZXAEBV12@@std@@",
+    "cls": "IXWebSocket",
+    "len": 137
+  },
+  {
+    "va": "0x00000001804E57D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 30672,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@A?$YbtGfxjx@AGqthpHnumjw@HwduytUU@@ZWnosifjq_Nskt@7@@HwduytUU@@A67@@HwduytUU@@A67@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@V?$TwoBases@VBlockCipher@CryptoPP@@URijndael_Info@2@@CryptoPP@@V12@@CryptoPP@@V12@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 142
+  },
+  {
+    "va": "0x00000001804E5870",
+    "section": ".data-raw",
+    "file_offset_in_section": 30832,
+    "ciphertext": ".?AVFXS6Tgojhy@HwduytUU@@",
+    "plaintext": ".?AVASN1Object@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E58A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 30880,
+    "ciphertext": ".?AV?$RtijUtqnhdHtrrtsYjruqfyj@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$ModePolicyCommonTemplate@UAdditiveCipherAbstractPolicy@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 82
+  },
+  {
+    "va": "0x00000001804E5908",
+    "section": ".data-raw",
+    "file_offset_in_section": 30984,
+    "ciphertext": ".?AVC054UzgqnhPjd@HwduytUU@@",
+    "plaintext": ".?AVX509PublicKey@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 28
+  },
+  {
+    "va": "0x00000001804E5940",
+    "section": ".data-raw",
+    "file_offset_in_section": 31040,
+    "ciphertext": ".?AV?$FXS6HwduytRfyjwnfq@AUzgqnhPjd@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$ASN1CryptoMaterial@VPublicKey@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 57
+  },
+  {
+    "va": "0x00000001804E5990",
+    "section": ".data-raw",
+    "file_offset_in_section": 31120,
+    "ciphertext": ".?AV?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@HwduytUU@@",
+    "plaintext": ".?AV?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 54
+  },
+  {
+    "va": "0x00000001804E59E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 31200,
+    "ciphertext": ".?AV?$YK_TgojhyNruqGfxj@AYK_JshwduytwGfxj@HwduytUU@@Z?$YK_HwduytXhmjrjTuyntsx@A?$YK_JX@ZWXF@HwduytUU@@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@M@HwduytUU@@ZWXF@7@A?$TFJU@AXMF701@HwduytUU@@AU6818_RLK6@7@@7@@7@AWXFKzshynts@7@@HwduytUU@@",
+    "plaintext": ".?AV?$TF_ObjectImplBase@VTF_EncryptorBase@CryptoPP@@U?$TF_CryptoSchemeOptions@V?$TF_ES@URSA@CryptoPP@@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@H@CryptoPP@@URSA@2@V?$OAEP@VSHA256@CryptoPP@@VP1363_MGF1@2@@2@@2@VRSAFunction@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 236
+  },
+  {
+    "va": "0x00000001804E5AE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 31456,
+    "ciphertext": ".?AVKnqyjwBnymGzkkjwjiNsuzy@HwduytUU@@",
+    "plaintext": ".?AVFilterWithBufferedInput@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 38
+  },
+  {
+    "va": "0x00000001804E5B18",
+    "section": ".data-raw",
+    "file_offset_in_section": 31512,
+    "ciphertext": ".?AVXywnslXtzwhj@HwduytUU@@",
+    "plaintext": ".?AVStringSource@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E5B48",
+    "section": ".data-raw",
+    "file_offset_in_section": 31560,
+    "ciphertext": ".?AVXnruqjUwtcdKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVSimpleProxyFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 32
+  },
+  {
+    "va": "0x00000001804E5B80",
+    "section": ".data-raw",
+    "file_offset_in_section": 31616,
+    "ciphertext": ".?AVRjxxfljFzymjsynhfyntsHtij@HwduytUU@@",
+    "plaintext": ".?AVMessageAuthenticationCode@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 40
+  },
+  {
+    "va": "0x00000001804E5BC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 31680,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@AXMF839@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF839@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VSHA384@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@VHashTransformation@2@@CryptoPP@@VSHA384@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 184
+  },
+  {
+    "va": "0x00000001804E5C90",
+    "section": ".data-raw",
+    "file_offset_in_section": 31888,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF839@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@VHashTransformation@2@@CryptoPP@@VSHA384@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 147
+  },
+  {
+    "va": "0x00000001804E5D40",
+    "section": ".data-raw",
+    "file_offset_in_section": 32064,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@$5JF@AXMF839@7@$5IF@$55@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@$0EA@VSHA384@2@$0DA@$00@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 129
+  },
+  {
+    "va": "0x00000001804E5DE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 32224,
+    "ciphertext": ".?AV?$NyjwfyjiMfxm@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHash@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@VHashTransformation@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 109
+  },
+  {
+    "va": "0x00000001804E5E60",
+    "section": ".data-raw",
+    "file_offset_in_section": 32352,
+    "ciphertext": ".?AVMjcJshtijw@HwduytUU@@",
+    "plaintext": ".?AVHexEncoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E5E90",
+    "section": ".data-raw",
+    "file_offset_in_section": 32400,
+    "ciphertext": ".?AVXMF839@HwduytUU@@",
+    "plaintext": ".?AVSHA384@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E5EC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 32448,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmGfxj@_PAMfxmYwfsxktwrfynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashBase@_KVHashTransformation@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 66
+  },
+  {
+    "va": "0x00000001804E5F20",
+    "section": ".data-raw",
+    "file_offset_in_section": 32544,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_9>@?6???W<qfrgif_6>@?6??whtsxtqjnsuzy@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@MUJFZ9@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_4>@?1???R<lambda_1>@?1??rconsoleinput@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cls": "STL",
+    "len": 120
+  },
+  {
+    "va": "0x00000001804E5FB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 32688,
+    "ciphertext": ".?AV?$_Kzsh_gfxj@MUJFZqzf_Xyfyj@@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_base@HPEAUlua_State@@PEAH@std@@",
+    "cls": "STL",
+    "len": 43
+  },
+  {
+    "va": "0x00000001804E5FF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 32752,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_779@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF8_779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_224@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA3_224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 154
+  },
+  {
+    "va": "0x00000001804E60A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 32928,
+    "ciphertext": ".?AV?$HKG_JshwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CFB_EncryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 129
+  },
+  {
+    "va": "0x00000001804E6138",
+    "section": ".data-raw",
+    "file_offset_in_section": 33080,
+    "ciphertext": ".?AVHGH_Ijhwduynts@HwduytUU@@",
+    "plaintext": ".?AVCBC_Decryption@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E6170",
+    "section": ".data-raw",
+    "file_offset_in_section": 33136,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 97
+  },
+  {
+    "va": "0x00000001804E61F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 33264,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF701@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA256@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 150
+  },
+  {
+    "va": "0x00000001804E62A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 33440,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 93
+  },
+  {
+    "va": "0x00000001804E6310",
+    "section": ".data-raw",
+    "file_offset_in_section": 33552,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 99
+  },
+  {
+    "va": "0x00000001804E6390",
+    "section": ".data-raw",
+    "file_offset_in_section": 33680,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@AXMF779@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF779@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VSHA224@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA224@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 183
+  },
+  {
+    "va": "0x00000001804E6460",
+    "section": ".data-raw",
+    "file_offset_in_section": 33888,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@AXMF067@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF067@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VSHA512@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@VHashTransformation@2@@CryptoPP@@VSHA512@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 184
+  },
+  {
+    "va": "0x00000001804E6530",
+    "section": ".data-raw",
+    "file_offset_in_section": 34096,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E65A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 34208,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_067@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF8_067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_512@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA3_512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 154
+  },
+  {
+    "va": "0x00000001804E6650",
+    "section": ".data-raw",
+    "file_offset_in_section": 34384,
+    "ciphertext": ".?AVGqthpTwnjsyjiHnumjwRtijGfxj@HwduytUU@@",
+    "plaintext": ".?AVBlockOrientedCipherModeBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E6690",
+    "section": ".data-raw",
+    "file_offset_in_section": 34448,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@AJHG_TsjBfd@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@VECB_OneWay@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 78
+  },
+  {
+    "va": "0x00000001804E66F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 34544,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_701@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF8_701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_256@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA3_256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 154
+  },
+  {
+    "va": "0x00000001804E67A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 34720,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@AHGH_Ijhwduynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@VCBC_Decryption@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 82
+  },
+  {
+    "va": "0x00000001804E6810",
+    "section": ".data-raw",
+    "file_offset_in_section": 34832,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 99
+  },
+  {
+    "va": "0x00000001804E6888",
+    "section": ".data-raw",
+    "file_offset_in_section": 34952,
+    "ciphertext": ".?AVTKG_RtijUtqnhd@HwduytUU@@",
+    "plaintext": ".?AVOFB_ModePolicy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E68B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 35000,
+    "ciphertext": ".?AVHGH_Jshwduynts@HwduytUU@@",
+    "plaintext": ".?AVCBC_Encryption@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E68F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 35056,
+    "ciphertext": ".?AV?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@ATKG_RtijUtqnhd@7@@HwduytUU@@@7@ZFiinynajHnumjwFgxywfhyUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VOFB_ModePolicy@2@@CryptoPP@@@2@UAdditiveCipherAbstractPolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 209
+  },
+  {
+    "va": "0x00000001804E69E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 35296,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$5F@@HwduytUU@@$5JF@$5GF@ARI0@Bjfp6@7@$5F@$5F@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@IU?$EnumToType@W4ByteOrder@CryptoPP@@$0A@@CryptoPP@@$0EA@$0BA@VMD5@Weak1@2@$0A@$0A@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 132
+  },
+  {
+    "va": "0x00000001804E6A78",
+    "section": ".data-raw",
+    "file_offset_in_section": 35448,
+    "ciphertext": ".?AUGqthpUfiinslXhmjrjIjk@HwduytUU@@",
+    "plaintext": ".?AUBlockPaddingSchemeDef@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 36
+  },
+  {
+    "va": "0x00000001804E6AB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 35504,
+    "ciphertext": ".?AVXMF8_067@HwduytUU@@",
+    "plaintext": ".?AVSHA3_512@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E6AE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 35552,
+    "ciphertext": ".?AV?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@ATKG_RtijUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VOFB_ModePolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 133
+  },
+  {
+    "va": "0x00000001804E6B78",
+    "section": ".data-raw",
+    "file_offset_in_section": 35704,
+    "ciphertext": ".?AVMjcIjhtijw@HwduytUU@@",
+    "plaintext": ".?AVHexDecoder@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E6BA8",
+    "section": ".data-raw",
+    "file_offset_in_section": 35752,
+    "ciphertext": ".?AV?$MRFH@AXMF6@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA1@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 38
+  },
+  {
+    "va": "0x00000001804E6BE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 35808,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@ARI0@Bjfp6@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$5F@@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@ARI0@Bjfp6@7@@8@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VMD5@Weak1@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$0A@@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VMD5@Weak1@2@@3@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 190
+  },
+  {
+    "va": "0x00000001804E6CB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 36016,
+    "ciphertext": ".?AV?$MRFH@AXMF8_701@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA3_256@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E6CF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 36080,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF067@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA512@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 150
+  },
+  {
+    "va": "0x00000001804E6DA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 36256,
+    "ciphertext": ".?AV?$HKG_IjhwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CFB_DecryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 129
+  },
+  {
+    "va": "0x00000001804E6E40",
+    "section": ".data-raw",
+    "file_offset_in_section": 36416,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF6@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA1@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 144
+  },
+  {
+    "va": "0x00000001804E6EF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 36592,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@ARI0@Bjfp6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VMD5@Weak1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 96
+  },
+  {
+    "va": "0x00000001804E6F70",
+    "section": ".data-raw",
+    "file_offset_in_section": 36720,
+    "ciphertext": ".?AV?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@ATKG_RtijUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VOFB_ModePolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 96
+  },
+  {
+    "va": "0x00000001804E6FE8",
+    "section": ".data-raw",
+    "file_offset_in_section": 36840,
+    "ciphertext": ".?AV?$MRFH@AXMF839@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA384@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 40
+  },
+  {
+    "va": "0x00000001804E7028",
+    "section": ".data-raw",
+    "file_offset_in_section": 36904,
+    "ciphertext": ".?AVHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@",
+    "plaintext": ".?AVCFB_CipherAbstractPolicy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 39
+  },
+  {
+    "va": "0x00000001804E7060",
+    "section": ".data-raw",
+    "file_offset_in_section": 36960,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$5F@@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@ARI0@Bjfp6@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$0A@@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VMD5@Weak1@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 150
+  },
+  {
+    "va": "0x00000001804E7108",
+    "section": ".data-raw",
+    "file_offset_in_section": 37128,
+    "ciphertext": ".?AVXMF067@HwduytUU@@",
+    "plaintext": ".?AVSHA512@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E7130",
+    "section": ".data-raw",
+    "file_offset_in_section": 37168,
+    "ciphertext": ".?AV?$MRFH@AXMF701@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA256@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 40
+  },
+  {
+    "va": "0x00000001804E7170",
+    "section": ".data-raw",
+    "file_offset_in_section": 37232,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 93
+  },
+  {
+    "va": "0x00000001804E71E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 37344,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 97
+  },
+  {
+    "va": "0x00000001804E7258",
+    "section": ".data-raw",
+    "file_offset_in_section": 37464,
+    "ciphertext": ".?AV?$MRFH@AXMF067@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA512@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 40
+  },
+  {
+    "va": "0x00000001804E7298",
+    "section": ".data-raw",
+    "file_offset_in_section": 37528,
+    "ciphertext": ".?AVJHG_TsjBfd@HwduytUU@@",
+    "plaintext": ".?AVECB_OneWay@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E72C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 37576,
+    "ciphertext": ".?AV?$MRFH@ARI0@Bjfp6@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VMD5@Weak1@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 43
+  },
+  {
+    "va": "0x00000001804E7310",
+    "section": ".data-raw",
+    "file_offset_in_section": 37648,
+    "ciphertext": ".?AV?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$HKG_IjhwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@7@AHKG_HnumjwFgxywfhyUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$CFB_DecryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@2@VCFB_CipherAbstractPolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 201
+  },
+  {
+    "va": "0x00000001804E73F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 37872,
+    "ciphertext": ".?AV?$GqthpHnumjwKnsfq@$55AIjh@Wnosifjq@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$BlockCipherFinal@$00VDec@Rijndael@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 61
+  },
+  {
+    "va": "0x00000001804E7440",
+    "section": ".data-raw",
+    "file_offset_in_section": 37952,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 99
+  },
+  {
+    "va": "0x00000001804E74C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 38080,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@$5JF@AXMF067@7@$5JF@$55@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@$0EA@VSHA512@2@$0EA@$00@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 129
+  },
+  {
+    "va": "0x00000001804E7558",
+    "section": ".data-raw",
+    "file_offset_in_section": 38232,
+    "ciphertext": ".?AV?$XMF8_Knsfq@$5GR@@HwduytUU@@",
+    "plaintext": ".?AV?$SHA3_Final@$0BM@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E7590",
+    "section": ".data-raw",
+    "file_offset_in_section": 38288,
+    "ciphertext": ".?AV?$XMF8_Knsfq@$5JF@@HwduytUU@@",
+    "plaintext": ".?AV?$SHA3_Final@$0EA@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E75D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 38352,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E7640",
+    "section": ".data-raw",
+    "file_offset_in_section": 38464,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@ARI0@Bjfp6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VMD5@Weak1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 100
+  },
+  {
+    "va": "0x00000001804E76B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 38584,
+    "ciphertext": ".?AVRI0@Bjfp6@HwduytUU@@",
+    "plaintext": ".?AVMD5@Weak1@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E76F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 38640,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 97
+  },
+  {
+    "va": "0x00000001804E7770",
+    "section": ".data-raw",
+    "file_offset_in_section": 38768,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_839@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF8_839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_384@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA3_384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 154
+  },
+  {
+    "va": "0x00000001804E7820",
+    "section": ".data-raw",
+    "file_offset_in_section": 38944,
+    "ciphertext": ".?AV?$AfwnfgqjPjdQjslym@$5GF@$5F@$5MUUUUUUU@$55$58$5F@@HwduytUU@@",
+    "plaintext": ".?AV?$VariableKeyLength@$0BA@$0A@$0HPPPPPPP@$00$03$0A@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 65
+  },
+  {
+    "va": "0x00000001804E7878",
+    "section": ".data-raw",
+    "file_offset_in_section": 39032,
+    "ciphertext": ".?AV?$MRFH@AXMF779@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA224@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 40
+  },
+  {
+    "va": "0x00000001804E78C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 39104,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF779@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA224@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 150
+  },
+  {
+    "va": "0x00000001804E7968",
+    "section": ".data-raw",
+    "file_offset_in_section": 39272,
+    "ciphertext": ".?AVXMF8_779@HwduytUU@@",
+    "plaintext": ".?AVSHA3_224@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E7990",
+    "section": ".data-raw",
+    "file_offset_in_section": 39312,
+    "ciphertext": ".?AUKnqyjwUzyXufhjMjqujw@HwduytUU@@",
+    "plaintext": ".?AUFilterPutSpaceHelper@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 35
+  },
+  {
+    "va": "0x00000001804E79C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 39368,
+    "ciphertext": ".?AV?$XMF8_Knsfq@$5IF@@HwduytUU@@",
+    "plaintext": ".?AV?$SHA3_Final@$0DA@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E7A00",
+    "section": ".data-raw",
+    "file_offset_in_section": 39424,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@AXMF6@HwduytUU@@A?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF6@7@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@VSHA1@CryptoPP@@V?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA1@2@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 179
+  },
+  {
+    "va": "0x00000001804E7AD0",
+    "section": ".data-raw",
+    "file_offset_in_section": 39632,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 93
+  },
+  {
+    "va": "0x00000001804E7B40",
+    "section": ".data-raw",
+    "file_offset_in_section": 39744,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 91
+  },
+  {
+    "va": "0x00000001804E7BB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 39856,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E7C20",
+    "section": ".data-raw",
+    "file_offset_in_section": 39968,
+    "ciphertext": ".?AVXywjfrYwfsxktwrfyntsKnqyjw@HwduytUU@@",
+    "plaintext": ".?AVStreamTransformationFilter@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 41
+  },
+  {
+    "va": "0x00000001804E7C60",
+    "section": ".data-raw",
+    "file_offset_in_section": 40032,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@A?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$HKG_JshwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@7@AHKG_HnumjwFgxywfhyUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@V?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$CFB_EncryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@2@VCFB_CipherAbstractPolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 254
+  },
+  {
+    "va": "0x00000001804E7D70",
+    "section": ".data-raw",
+    "file_offset_in_section": 40304,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_779@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_224@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E7DE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 40416,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 97
+  },
+  {
+    "va": "0x00000001804E7E58",
+    "section": ".data-raw",
+    "file_offset_in_section": 40536,
+    "ciphertext": ".?AV?$XMF8_Knsfq@$5HF@@HwduytUU@@",
+    "plaintext": ".?AV?$SHA3_Final@$0CA@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 33
+  },
+  {
+    "va": "0x00000001804E7E90",
+    "section": ".data-raw",
+    "file_offset_in_section": 40592,
+    "ciphertext": ".?AVIjh@Wnosifjq@HwduytUU@@",
+    "plaintext": ".?AVDec@Rijndael@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E7EC0",
+    "section": ".data-raw",
+    "file_offset_in_section": 40640,
+    "ciphertext": ".?AVXMF8_839@HwduytUU@@",
+    "plaintext": ".?AVSHA3_384@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E7EF0",
+    "section": ".data-raw",
+    "file_offset_in_section": 40688,
+    "ciphertext": ".?AV?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$5F@@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$0A@@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 109
+  },
+  {
+    "va": "0x00000001804E7F70",
+    "section": ".data-raw",
+    "file_offset_in_section": 40816,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@AHGH_Jshwduynts@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@VCBC_Encryption@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 82
+  },
+  {
+    "va": "0x00000001804E7FE0",
+    "section": ".data-raw",
+    "file_offset_in_section": 40928,
+    "ciphertext": ".?AV?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 92
+  },
+  {
+    "va": "0x00000001804E8050",
+    "section": ".data-raw",
+    "file_offset_in_section": 41040,
+    "ciphertext": ".?AVXMF6@HwduytUU@@",
+    "plaintext": ".?AVSHA1@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E8078",
+    "section": ".data-raw",
+    "file_offset_in_section": 41080,
+    "ciphertext": ".?AV?$MRFH@AXMF8_067@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA3_512@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E80C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 41152,
+    "ciphertext": ".?AV?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$HKG_JshwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@7@AHKG_HnumjwFgxywfhyUtqnhd@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$CFB_EncryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@2@VCFB_CipherAbstractPolicy@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 201
+  },
+  {
+    "va": "0x00000001804E81A0",
+    "section": ".data-raw",
+    "file_offset_in_section": 41376,
+    "ciphertext": ".?AVHKG_RtijUtqnhd@HwduytUU@@",
+    "plaintext": ".?AVCFB_ModePolicy@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E81D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 41424,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@A?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$FiinynajHnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@ZFiinynajHnumjwFgxywfhyUtqnhd@HwduytUU@@ATKG_RtijUtqnhd@7@@HwduytUU@@@7@ZFiinynajHnumjwFgxywfhyUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@V?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$AdditiveCipherTemplate@V?$AbstractPolicyHolder@UAdditiveCipherAbstractPolicy@CryptoPP@@VOFB_ModePolicy@2@@CryptoPP@@@2@UAdditiveCipherAbstractPolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 262
+  },
+  {
+    "va": "0x00000001804E82E8",
+    "section": ".data-raw",
+    "file_offset_in_section": 41704,
+    "ciphertext": ".?AVMRFH_Gfxj@HwduytUU@@",
+    "plaintext": ".?AVHMAC_Base@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 24
+  },
+  {
+    "va": "0x00000001804E8320",
+    "section": ".data-raw",
+    "file_offset_in_section": 41760,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF6@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA1@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 146
+  },
+  {
+    "va": "0x00000001804E83C8",
+    "section": ".data-raw",
+    "file_offset_in_section": 41928,
+    "ciphertext": ".?AVXMF779@HwduytUU@@",
+    "plaintext": ".?AVSHA224@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 21
+  },
+  {
+    "va": "0x00000001804E83F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 41968,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF067@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA512@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 93
+  },
+  {
+    "va": "0x00000001804E8460",
+    "section": ".data-raw",
+    "file_offset_in_section": 42080,
+    "ciphertext": ".?AV?$HqtsfgqjNruq@A?$GqthpHnumjwKnsfq@$55AIjh@Wnosifjq@HwduytUU@@@HwduytUU@@AIjh@Wnosifjq@7@@HwduytUU@@",
+    "plaintext": ".?AV?$ClonableImpl@V?$BlockCipherFinal@$00VDec@Rijndael@CryptoPP@@@CryptoPP@@VDec@Rijndael@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 104
+  },
+  {
+    "va": "0x00000001804E84E0",
+    "section": ".data-raw",
+    "file_offset_in_section": 42208,
+    "ciphertext": ".?AV?$HnumjwRtijKnsfqYjruqfyj_JcyjwsfqHnumjw@A?$HtshwjyjUtqnhdMtqijw@AJruyd@HwduytUU@@A?$HKG_IjhwduyntsYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@7@AHKG_HnumjwFgxywfhyUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CipherModeFinalTemplate_ExternalCipher@V?$ConcretePolicyHolder@VEmpty@CryptoPP@@V?$CFB_DecryptionTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@2@VCFB_CipherAbstractPolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 254
+  },
+  {
+    "va": "0x00000001804E85F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 42480,
+    "ciphertext": ".?AV?$RjxxfljFzymjsynhfyntsHtijNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$MessageAuthenticationCodeImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 99
+  },
+  {
+    "va": "0x00000001804E8668",
+    "section": ".data-raw",
+    "file_offset_in_section": 42600,
+    "ciphertext": ".?AV?$MRFH@AXMF8_839@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA3_384@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E86A8",
+    "section": ".data-raw",
+    "file_offset_in_section": 42664,
+    "ciphertext": ".?AV?$MRFH@AXMF8_779@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$HMAC@VSHA3_224@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 42
+  },
+  {
+    "va": "0x00000001804E86F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 42736,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@$5GJ@AXMF6@7@$5F@$5F@@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@$0BE@VSHA1@2@$0A@$0A@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 126
+  },
+  {
+    "va": "0x00000001804E8780",
+    "section": ".data-raw",
+    "file_offset_in_section": 42880,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@ARI0@Bjfp6@HwduytUU@@@7@@HwduytUU@@A?$MRFH@ARI0@Bjfp6@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VMD5@Weak1@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VMD5@Weak1@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 156
+  },
+  {
+    "va": "0x00000001804E8830",
+    "section": ".data-raw",
+    "file_offset_in_section": 43056,
+    "ciphertext": ".?AV?$HKG_HnumjwYjruqfyj@A?$FgxywfhyUtqnhdMtqijw@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@AHKG_RtijUtqnhd@7@@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$CFB_CipherTemplate@V?$AbstractPolicyHolder@VCFB_CipherAbstractPolicy@CryptoPP@@VCFB_ModePolicy@2@@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 125
+  },
+  {
+    "va": "0x00000001804E88C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 43200,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF779@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@VHashTransformation@2@@CryptoPP@@VSHA224@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 146
+  },
+  {
+    "va": "0x00000001804E8968",
+    "section": ".data-raw",
+    "file_offset_in_section": 43368,
+    "ciphertext": ".?AVXMF8@HwduytUU@@",
+    "plaintext": ".?AVSHA3@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E8990",
+    "section": ".data-raw",
+    "file_offset_in_section": 43408,
+    "ciphertext": ".?AV?$RtijUtqnhdHtrrtsYjruqfyj@AHKG_HnumjwFgxywfhyUtqnhd@HwduytUU@@@HwduytUU@@",
+    "plaintext": ".?AV?$ModePolicyCommonTemplate@VCFB_CipherAbstractPolicy@CryptoPP@@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 78
+  },
+  {
+    "va": "0x00000001804E89F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 43504,
+    "ciphertext": ".?AV?$NyjwfyjiMfxmBnymXyfynhYwfsxktwr@NZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5JF@$5HF@AXMF779@7@$5GR@$55@HwduytUU@@",
+    "plaintext": ".?AV?$IteratedHashWithStaticTransform@IU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0EA@$0CA@VSHA224@2@$0BM@$00@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 128
+  },
+  {
+    "va": "0x00000001804E8A90",
+    "section": ".data-raw",
+    "file_offset_in_section": 43664,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$NyjwfyjiMfxm@_PZ?$JszrYtYduj@B9GdyjTwijw@HwduytUU@@$55@HwduytUU@@$5NF@AMfxmYwfsxktwrfynts@7@@HwduytUU@@AXMF067@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$IteratedHash@_KU?$EnumToType@W4ByteOrder@CryptoPP@@$00@CryptoPP@@$0IA@VHashTransformation@2@@CryptoPP@@VSHA512@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 147
+  },
+  {
+    "va": "0x00000001804E8B38",
+    "section": ".data-raw",
+    "file_offset_in_section": 43832,
+    "ciphertext": ".?AVHGH_RtijGfxj@HwduytUU@@",
+    "plaintext": ".?AVCBC_ModeBase@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E8B68",
+    "section": ".data-raw",
+    "file_offset_in_section": 43880,
+    "ciphertext": ".?AVXMF8_701@HwduytUU@@",
+    "plaintext": ".?AVSHA3_256@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 23
+  },
+  {
+    "va": "0x00000001804E8B90",
+    "section": ".data-raw",
+    "file_offset_in_section": 43920,
+    "ciphertext": ".?AV?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF8_701@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA3_256@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E8C00",
+    "section": ".data-raw",
+    "file_offset_in_section": 44032,
+    "ciphertext": ".?AV?$FqltwnymrNruq@A?$XnruqjPjdnslNsyjwkfhjNruq@AMRFH_Gfxj@HwduytUU@@A?$MRFH@AXMF839@HwduytUU@@@7@@HwduytUU@@A?$MRFH@AXMF839@HwduytUU@@@7@@HwduytUU@@",
+    "plaintext": ".?AV?$AlgorithmImpl@V?$SimpleKeyingInterfaceImpl@VHMAC_Base@CryptoPP@@V?$HMAC@VSHA384@CryptoPP@@@2@@CryptoPP@@V?$HMAC@VSHA384@CryptoPP@@@2@@CryptoPP@@",
+    "cls": "CryptoPP",
+    "len": 150
+  },
+  {
+    "va": "0x00000001804E8CB0",
+    "section": ".data-raw",
+    "file_offset_in_section": 44208,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_0>@?6???W<qfrgif_7>@?6??ijhtrunqj@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@MUJFZ9@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_5>@?1???R<lambda_2>@?1??decompile@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cls": "STL",
+    "len": 116
+  },
+  {
+    "va": "0x00000001804E8D40",
+    "section": ".data-raw",
+    "file_offset_in_section": 44352,
+    "ciphertext": ".?AV?$gfxnh_tkxywjfr@IZ?$hmfw_ywfnyx@I@xyi@@@xyi@@",
+    "plaintext": ".?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@",
+    "cls": "STL",
+    "len": 50
+  },
+  {
+    "va": "0x00000001804E8D88",
+    "section": ".data-raw",
+    "file_offset_in_section": 44424,
+    "ciphertext": ".?AVGfxjYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVBaseType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E8DB8",
+    "section": ".data-raw",
+    "file_offset_in_section": 44472,
+    "ciphertext": ".?AVVzfiYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVQuadType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E8DE8",
+    "section": ".data-raw",
+    "file_offset_in_section": 44520,
+    "ciphertext": ".?AVYwnfslqjYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVTriangleType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 29
+  },
+  {
+    "va": "0x00000001804E8E18",
+    "section": ".data-raw",
+    "file_offset_in_section": 44568,
+    "ciphertext": ".?AVHnwhqjYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVCircleType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E8E48",
+    "section": ".data-raw",
+    "file_offset_in_section": 44616,
+    "ciphertext": ".?AVXvzfwjYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVSquareType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E8E78",
+    "section": ".data-raw",
+    "file_offset_in_section": 44664,
+    "ciphertext": ".?AVKtsyYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVFontType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E8EA8",
+    "section": ".data-raw",
+    "file_offset_in_section": 44712,
+    "ciphertext": ".?AVQnsjYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVLineType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E8ED8",
+    "section": ".data-raw",
+    "file_offset_in_section": 44760,
+    "ciphertext": ".?AVYjcyYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVTextType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 25
+  },
+  {
+    "va": "0x00000001804E8F08",
+    "section": ".data-raw",
+    "file_offset_in_section": 44808,
+    "ciphertext": ".?AVXmfijwYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVShaderType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 27
+  },
+  {
+    "va": "0x00000001804E8F38",
+    "section": ".data-raw",
+    "file_offset_in_section": 44856,
+    "ciphertext": ".?AVNrfljYduj@IwfbnslFUN@@",
+    "plaintext": ".?AVImageType@DrawingAPI@@",
+    "cls": "unknown",
+    "len": 26
+  },
+  {
+    "va": "0x00000001804E8F68",
+    "section": ".data-raw",
+    "file_offset_in_section": 44904,
+    "ciphertext": ".?AVQnsjYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVLineType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E8FA0",
+    "section": ".data-raw",
+    "file_offset_in_section": 44960,
+    "ciphertext": ".?AVWjhyfslqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVRectangleType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 39
+  },
+  {
+    "va": "0x00000001804E8FD8",
+    "section": ".data-raw",
+    "file_offset_in_section": 45016,
+    "ciphertext": ".?AVGfxjYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVBaseType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E9010",
+    "section": ".data-raw",
+    "file_offset_in_section": 45072,
+    "ciphertext": ".?AVVzfiYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVQuadType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E9048",
+    "section": ".data-raw",
+    "file_offset_in_section": 45128,
+    "ciphertext": ".?AVYjcyYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVTextType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 34
+  },
+  {
+    "va": "0x00000001804E9080",
+    "section": ".data-raw",
+    "file_offset_in_section": 45184,
+    "ciphertext": ".?AVYwnfslqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVTriangleType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 38
+  },
+  {
+    "va": "0x00000001804E90B8",
+    "section": ".data-raw",
+    "file_offset_in_section": 45240,
+    "ciphertext": ".?AVHnwhqjYduj@NrrjinfyjIwfbnslFUN@@",
+    "plaintext": ".?AVCircleType@ImmediateDrawingAPI@@",
+    "cls": "unknown",
+    "len": 36
+  },
+  {
+    "va": "0x00000001804E90F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 45296,
+    "ciphertext": ".?AV?$_Wjk_htzsy_tgo7@Z_Inw_jszr_nruq@knqjxdxyjr@xyi@@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@",
+    "cls": "STL",
+    "len": 60
+  },
+  {
+    "va": "0x00000001804E9140",
+    "section": ".data-raw",
+    "file_offset_in_section": 45376,
+    "ciphertext": ".?AV?$_Wjk_htzsy_tgo7@A?$ajhytw@ZAfwnfsy@WGC@@A?$fqqthfytw@ZAfwnfsy@WGC@@@xyi@@@xyi@@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_obj2@V?$vector@UVariant@RBX@@V?$allocator@UVariant@RBX@@@std@@@std@@@std@@",
+    "cls": "STL",
+    "len": 91
+  },
+  {
+    "va": "0x00000001804E91B0",
+    "section": ".data-raw",
+    "file_offset_in_section": 45488,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_1>@?6???W<qfrgif_73>@?6??wjvzjxy@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@MUJFZ9@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_6>@?1???R<lambda_28>@?1??request@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cls": "STL",
+    "len": 115
+  },
+  {
+    "va": "0x00000001804E9240",
+    "section": ".data-raw",
+    "file_offset_in_section": 45632,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_7>@?6???W<qfrgif_66>@?6??MyyuLjy@RnxhKzshx@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@MUJFZ0@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_2>@?1???R<lambda_11>@?1??HttpGet@MiscFuncs@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU5@PEAH@std@@",
+    "cls": "STL",
+    "len": 125
+  },
+  {
+    "va": "0x00000001804E92D0",
+    "section": ".data-raw",
+    "file_offset_in_section": 45776,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6???W6?6??rjxxfljgtc@@DFMUJFZqzf_Xyfyj@@@E@VJGF@CE@MUJFZ8@UJFM@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???R1?1??messagebox@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU3@PEAH@std@@",
+    "cls": "STL",
+    "len": 107
+  },
+  {
+    "va": "0x00000001804E9350",
+    "section": ".data-raw",
+    "file_offset_in_section": 45904,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?2???W6?6??Htssjhy@BwfuujiBjgXthpjy@@VJFF_SA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@E@VJGF@FJGA?$zsnvzj_uyw@ZBjgXthpjyRjxxflj@nc@@Z?$ijkfzqy_ijqjyj@ZBjgXthpjyRjxxflj@nc@@@xyi@@@0@@E@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?7???R1?1??Connect@WrappedWebSocket@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@QEBA@AEBV?$unique_ptr@UWebSocketMessage@ix@@U?$default_delete@UWebSocketMessage@ix@@@std@@@5@@Z@X$$V@std@@",
+    "cls": "IXWebSocket",
+    "len": 252
+  },
+  {
+    "va": "0x00000001804E9460",
+    "section": ".data-raw",
+    "file_offset_in_section": 46176,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_7>@?U@???W<qfrgif_6>@?6??Htssjhy@BwfuujiBjgXthpjy@@VJFF_SA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@E@VJGF@FJGA?$zsnvzj_uyw@ZBjgXthpjyRjxxflj@nc@@Z?$ijkfzqy_ijqjyj@ZBjgXthpjyRjxxflj@nc@@@xyi@@@1@@E@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_2>@?P@???R<lambda_1>@?1??Connect@WrappedWebSocket@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@QEBA@AEBV?$unique_ptr@UWebSocketMessage@ix@@U?$default_delete@UWebSocketMessage@ix@@@std@@@6@@Z@X$$V@std@@",
+    "cls": "IXWebSocket",
+    "len": 263
+  },
+  {
+    "va": "0x00000001804E9580",
+    "section": ".data-raw",
+    "file_offset_in_section": 46464,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6??Htssjhy@BwfuujiBjgXthpjy@@VJFF_SA?$gfxnh_xywnsl@IZ?$hmfw_ywfnyx@I@xyi@@A?$fqqthfytw@I@7@@xyi@@@E@CFJGA?$zsnvzj_uyw@ZBjgXthpjyRjxxflj@nc@@Z?$ijkfzqy_ijqjyj@ZBjgXthpjyRjxxflj@nc@@@xyi@@@0@@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??Connect@WrappedWebSocket@@QEAA_NV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z@XAEBV?$unique_ptr@UWebSocketMessage@ix@@U?$default_delete@UWebSocketMessage@ix@@@std@@@5@@std@@",
+    "cls": "IXWebSocket",
+    "len": 234
+  },
+  {
+    "va": "0x00000001804E9680",
+    "section": ".data-raw",
+    "file_offset_in_section": 46720,
+    "ciphertext": ".?AV?$_Wjk_htzsy_wjxtzwhj@UJFANsxyfshj@WGC@@A<qfrgif_85>@?LU@??Wjsijw@HJcuqtwjw@@VJFFCCE@@xyi@@",
+    "plaintext": ".?AV?$_Ref_count_resource@PEAVInstance@RBX@@V<lambda_30>@?GP@??Render@CExplorer@@QEAAXXZ@@std@@",
+    "cls": "STL",
+    "len": 95
+  },
+  {
+    "va": "0x00000001804E96F0",
+    "section": ".data-raw",
+    "file_offset_in_section": 46832,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6??XjyLfrjRjszTujs@@DFC_S@E@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??SetGameMenuOpen@@YAX_N@Z@X$$V@std@@",
+    "cls": "STL",
+    "len": 77
+  },
+  {
+    "va": "0x00000001804E9750",
+    "section": ".data-raw",
+    "file_offset_in_section": 46928,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6??KtwhjIjkfzqyHzwxtw@@DFC_S@E@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??ForceDefaultCursor@@YAX_N@Z@X$$V@std@@",
+    "cls": "STL",
+    "len": 80
+  },
+  {
+    "va": "0x00000001804E97C0",
+    "section": ".data-raw",
+    "file_offset_in_section": 47040,
+    "ciphertext": ".?AV?$_Kzsh_nruq_st_fqqth@A<qfrgif_6>@?6??TsYjqjutwy@@DFCUJFANsxyfshj@WGC@@@E@C$$A@xyi@@",
+    "plaintext": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??OnTeleport@@YAXPEAVInstance@RBX@@@Z@X$$V@std@@",
+    "cls": "STL",
+    "len": 88
+  },
+  {
+    "va": "0x00000001804E9830",
+    "section": ".data-raw",
+    "file_offset_in_section": 47152,
+    "ciphertext": ".?AVWtgqtcJshtijw@@",
+    "plaintext": ".?AVRobloxEncoder@@",
+    "cls": "unknown",
+    "len": 19
+  },
+  {
+    "va": "0x00000001804E9858",
+    "section": ".data-raw",
+    "file_offset_in_section": 47192,
+    "ciphertext": ".?AVGdyjhtijJshtijw@Qzfz@@",
+    "plaintext": ".?AVBytecodeEncoder@Luau@@",
+    "cls": "Luau",
+    "len": 26
+  }
+]

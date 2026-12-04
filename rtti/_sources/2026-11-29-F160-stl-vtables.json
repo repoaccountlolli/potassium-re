@@ -1,0 +1,937 @@
+[
+  {
+    "name_va": "0x1804E0170",
+    "td_va": "0x1804E0160",
+    "name": ".?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cols": [],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E0548",
+    "td_va": "0x1804E0538",
+    "name": ".?AV?$collate@D@std@@",
+    "cols": [
+      [
+        "0x1804910D4",
+        "xor-c4"
+      ],
+      [
+        "0x180491178",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F100",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E0598",
+    "td_va": "0x1804E0588",
+    "name": ".?AV?$collate_byname@D@std@@",
+    "cols": [],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1BD8",
+    "td_va": "0x1804E1BC8",
+    "name": ".?AV_Node_if@std@@",
+    "cols": [
+      [
+        "0x180490DC4",
+        "xor-c4"
+      ],
+      [
+        "0x1804914B0",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F2E8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1C00",
+    "td_va": "0x1804E1BF0",
+    "name": ".?AV?$_Node_str@D@std@@",
+    "cols": [
+      [
+        "0x180490D2C",
+        "xor-c4"
+      ],
+      [
+        "0x180490F08",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F438",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1C28",
+    "td_va": "0x1804E1C18",
+    "name": ".?AV_Node_end_rep@std@@",
+    "cols": [
+      [
+        "0x180490D54",
+        "xor-c4"
+      ],
+      [
+        "0x180490F60",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F468",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1C50",
+    "td_va": "0x1804E1C40",
+    "name": ".?AV_Node_end_group@std@@",
+    "cols": [
+      [
+        "0x180491108",
+        "xor-c4"
+      ],
+      [
+        "0x18049127C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F3F8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1C80",
+    "td_va": "0x1804E1C70",
+    "name": ".?AV_Node_back@std@@",
+    "cols": [
+      [
+        "0x180490E14",
+        "xor-c4"
+      ],
+      [
+        "0x180490FE0",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F2C8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1CA8",
+    "td_va": "0x1804E1C98",
+    "name": ".?AV_Facet_base@std@@",
+    "cols": [
+      [
+        "0x180490FAC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1CD0",
+    "td_va": "0x1804E1CC0",
+    "name": ".?AU_Crt_new_delete@std@@",
+    "cols": [
+      [
+        "0x180491044",
+        "xor-c4"
+      ],
+      [
+        "0x180491364",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1D00",
+    "td_va": "0x1804E1CF0",
+    "name": ".?AV_Node_base@std@@",
+    "cols": [
+      [
+        "0x180491214",
+        "xor-c4"
+      ],
+      [
+        "0x180491260",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F428",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1D28",
+    "td_va": "0x1804E1D18",
+    "name": ".?AV_Root_node@std@@",
+    "cols": [
+      [
+        "0x180490E70",
+        "xor-c4"
+      ],
+      [
+        "0x18049140C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F408",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1D50",
+    "td_va": "0x1804E1D40",
+    "name": ".?AVfacet@locale@std@@",
+    "cols": [
+      [
+        "0x1804911AC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1D78",
+    "td_va": "0x1804E1D68",
+    "name": ".?AV_Node_assert@std@@",
+    "cols": [
+      [
+        "0x180490CF8",
+        "xor-c4"
+      ],
+      [
+        "0x1804914DC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F0E0",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1DA0",
+    "td_va": "0x1804E1D90",
+    "name": ".?AV_Node_rep@std@@",
+    "cols": [
+      [
+        "0x180490E8C",
+        "xor-c4"
+      ],
+      [
+        "0x1804910B8",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F0F0",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1DD0",
+    "td_va": "0x1804E1DC0",
+    "name": ".?AV?$_Node_class@DV?$regex_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x1804913C0",
+        "xor-c4"
+      ],
+      [
+        "0x180491434",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F2D8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1E18",
+    "td_va": "0x1804E1E08",
+    "name": ".?AV_Node_capture@std@@",
+    "cols": [
+      [
+        "0x1804912BC",
+        "xor-c4"
+      ],
+      [
+        "0x1804912F0",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F418",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1E40",
+    "td_va": "0x1804E1E30",
+    "name": ".?AV_Node_endif@std@@",
+    "cols": [
+      [
+        "0x180490DEC",
+        "xor-c4"
+      ],
+      [
+        "0x180491090",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F2B8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1F18",
+    "td_va": "0x1804E1F08",
+    "name": ".?AV?$_Func_base@_N$$V@std@@",
+    "cols": [
+      [
+        "0x180491504",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1F48",
+    "td_va": "0x1804E1F38",
+    "name": ".?AV_Ref_count_base@std@@",
+    "cols": [
+      [
+        "0x1804915D4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E1F78",
+    "td_va": "0x1804E1F68",
+    "name": ".?AV?$_Ref_count_obj2@Vthread@std@@@std@@",
+    "cols": [
+      [
+        "0x1804916B0",
+        "xor-c4"
+      ],
+      [
+        "0x18049177C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F7D0",
+        4
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E1FC0",
+    "td_va": "0x1804E1FB0",
+    "name": ".?AV?$_Ref_count_resource@PEAUaddrinfo@@P6AXPEAU1@@Z@std@@",
+    "cols": [
+      [
+        "0x180491670",
+        "xor-c4"
+      ],
+      [
+        "0x1804916E4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F7F8",
+        4
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E2010",
+    "td_va": "0x1804E2000",
+    "name": ".?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cols": [
+      [
+        "0x18049183C",
+        "xor-c4"
+      ],
+      [
+        "0x180491AC0",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047F850",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E2070",
+    "td_va": "0x1804E2060",
+    "name": ".?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cols": [
+      [
+        "0x1804919BC",
+        "xor-c4"
+      ],
+      [
+        "0x180491A98",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x1803F3D18",
+        15
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E20C8",
+    "td_va": "0x1804E20B8",
+    "name": ".?AVios_base@std@@",
+    "cols": [
+      [
+        "0x180491934",
+        "xor-c4"
+      ],
+      [
+        "0x180491BDC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E20F0",
+    "td_va": "0x1804E20E0",
+    "name": ".?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x180491B34",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E2138",
+    "td_va": "0x1804E2128",
+    "name": ".?AV?$_Iosb@H@std@@",
+    "cols": [
+      [
+        "0x180491814",
+        "xor-c4"
+      ],
+      [
+        "0x180491994",
+        "xor-c4"
+      ],
+      [
+        "0x180491C1C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E2160",
+    "td_va": "0x1804E2150",
+    "name": ".?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x180491864",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E21B0",
+    "td_va": "0x1804E21A0",
+    "name": ".?AV?$basic_istream@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x1804917D4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E21F8",
+    "td_va": "0x1804E21E8",
+    "name": ".?AV?$basic_ios@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x180491ADC",
+        "xor-c4"
+      ],
+      [
+        "0x180491BB4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E2240",
+    "td_va": "0x1804E2230",
+    "name": ".?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x18049190C",
+        "xor-c4"
+      ],
+      [
+        "0x18049195C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E2290",
+    "td_va": "0x1804E2280",
+    "name": ".?AV?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@",
+    "cols": [
+      [
+        "0x180491C70",
+        "xor-c4"
+      ],
+      [
+        "0x180491CA4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x1803F3D98",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E22F0",
+    "td_va": "0x1804E22E0",
+    "name": ".?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x180491D70",
+        "xor-c4"
+      ],
+      [
+        "0x180491D8C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047FA40",
+        15
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E2340",
+    "td_va": "0x1804E2330",
+    "name": ".?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x180491D14",
+        "xor-c4"
+      ],
+      [
+        "0x180491D48",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047FAC8",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E2470",
+    "td_va": "0x1804E2460",
+    "name": ".?AV?$_Func_base@X$$V@std@@",
+    "cols": [
+      [
+        "0x1804920AC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E24A0",
+    "td_va": "0x1804E2490",
+    "name": ".?AV?$ctype@E@std@@",
+    "cols": [
+      [
+        "0x180492130",
+        "xor-c4"
+      ],
+      [
+        "0x1804921B4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18047FE08",
+        15
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E24C8",
+    "td_va": "0x1804E24B8",
+    "name": ".?AUctype_base@std@@",
+    "cols": [
+      [
+        "0x1804921DC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E24F0",
+    "td_va": "0x1804E24E0",
+    "name": ".?AU_Ctype_constants_base@std@@",
+    "cols": [
+      [
+        "0x18049214C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E2660",
+    "td_va": "0x1804E2650",
+    "name": ".?AV?$_Func_base@XGAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@_K_N@std@@",
+    "cols": [
+      [
+        "0x1804922E4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E5F20",
+    "td_va": "0x1804E5F10",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_4>@?1???R<lambda_1>@?1??rconsoleinput@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049A2A8",
+        "xor-c4"
+      ],
+      [
+        "0x18049A2C4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x1804877B0",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E5FB0",
+    "td_va": "0x1804E5FA0",
+    "name": ".?AV?$_Func_base@HPEAUlua_State@@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049A25C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": []
+  },
+  {
+    "name_va": "0x1804E8CB0",
+    "td_va": "0x1804E8CA0",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_5>@?1???R<lambda_2>@?1??decompile@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049E6E8",
+        "xor-c4"
+      ],
+      [
+        "0x18049E71C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180488D08",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E8D40",
+    "td_va": "0x1804E8D30",
+    "name": ".?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@",
+    "cols": [
+      [
+        "0x18049E768",
+        "xor-c4"
+      ],
+      [
+        "0x18049E7CC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180488D40",
+        1
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E90F0",
+    "td_va": "0x1804E90E0",
+    "name": ".?AV?$_Ref_count_obj2@U_Dir_enum_impl@filesystem@std@@@std@@",
+    "cols": [
+      [
+        "0x18049F038",
+        "xor-c4"
+      ],
+      [
+        "0x18049F054",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180488F70",
+        4
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E9140",
+    "td_va": "0x1804E9130",
+    "name": ".?AV?$_Ref_count_obj2@V?$vector@UVariant@RBX@@V?$allocator@UVariant@RBX@@@std@@@std@@@std@@",
+    "cols": [
+      [
+        "0x18049F094",
+        "xor-c4"
+      ],
+      [
+        "0x18049F0E0",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180488FB8",
+        4
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E91B0",
+    "td_va": "0x1804E91A0",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_6>@?1???R<lambda_28>@?1??request@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU4@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049F148",
+        "xor-c4"
+      ],
+      [
+        "0x18049F1BC",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x1804890B8",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E9240",
+    "td_va": "0x1804E9230",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_2>@?1???R<lambda_11>@?1??HttpGet@MiscFuncs@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU5@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049F1FC",
+        "xor-c4"
+      ],
+      [
+        "0x18049F270",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180489158",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E92D0",
+    "td_va": "0x1804E92C0",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1???R1?1??messagebox@@YAHPEAUlua_State@@@Z@QEBA@XZ@HPEAU3@PEAH@std@@",
+    "cols": [
+      [
+        "0x18049F2F8",
+        "xor-c4"
+      ],
+      [
+        "0x18049F33C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180489108",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E9680",
+    "td_va": "0x1804E9670",
+    "name": ".?AV?$_Ref_count_resource@PEAVInstance@RBX@@V<lambda_30>@?GP@??Render@CExplorer@@QEAAXXZ@@std@@",
+    "cols": [
+      [
+        "0x18049F530",
+        "xor-c4"
+      ],
+      [
+        "0x18049F57C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180489B78",
+        4
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E96F0",
+    "td_va": "0x1804E96E0",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??SetGameMenuOpen@@YAX_N@Z@X$$V@std@@",
+    "cols": [
+      [
+        "0x18049F5D8",
+        "xor-c4"
+      ],
+      [
+        "0x18049F624",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180489BB0",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E9750",
+    "td_va": "0x1804E9740",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??ForceDefaultCursor@@YAX_N@Z@X$$V@std@@",
+    "cols": [
+      [
+        "0x18049F5B0",
+        "xor-c4"
+      ],
+      [
+        "0x18049F67C",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x180489BE8",
+        6
+      ]
+    ]
+  },
+  {
+    "name_va": "0x1804E97C0",
+    "td_va": "0x1804E97B0",
+    "name": ".?AV?$_Func_impl_no_alloc@V<lambda_1>@?1??OnTeleport@@YAXPEAVInstance@RBX@@@Z@X$$V@std@@",
+    "cols": [
+      [
+        "0x18049F6C8",
+        "xor-c4"
+      ],
+      [
+        "0x18049F6E4",
+        "xor-c4"
+      ]
+    ],
+    "vtables": [
+      [
+        "0x18048E040",
+        6
+      ]
+    ]
+  }
+]

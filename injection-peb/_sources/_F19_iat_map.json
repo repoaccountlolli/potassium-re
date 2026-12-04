@@ -1,0 +1,4358 @@
+[
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@17",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EB9B8",
+  "raw_q": "0x44C4C4C4C4C4C4D5",
+  "raw_q_dec": "0x8000000000000011"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@20",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EB9C0",
+  "raw_q": "0x44C4C4C4C4C4C4D0",
+  "raw_q_dec": "0x8000000000000014"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@1",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EB9C8",
+  "raw_q": "0x44C4C4C4C4C4C4C5",
+  "raw_q_dec": "0x8000000000000001"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSAEventSelect",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB9D0",
+  "raw_q": "0xC4C4C4C4C4896E4E",
+  "raw_q_dec": "0x4DAA8A"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@115",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EB9D8",
+  "raw_q": "0x44C4C4C4C4C4C4B7",
+  "raw_q_dec": "0x8000000000000073"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "inet_pton",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB9E0",
+  "raw_q": "0xC4C4C4C4C4896E58",
+  "raw_q_dec": "0x4DAA9C"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@112",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EB9E8",
+  "raw_q": "0x44C4C4C4C4C4C4B4",
+  "raw_q_dec": "0x8000000000000070"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSACreateEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB9F0",
+  "raw_q": "0xC4C4C4C4C4896E6C",
+  "raw_q_dec": "0x4DAAA8"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSACloseEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB9F8",
+  "raw_q": "0xC4C4C4C4C4896E7E",
+  "raw_q_dec": "0x4DAABA"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@18",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA00",
+  "raw_q": "0x44C4C4C4C4C4C4D6",
+  "raw_q_dec": "0x8000000000000012"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@151",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA08",
+  "raw_q": "0x44C4C4C4C4C4C453",
+  "raw_q_dec": "0x8000000000000097"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@116",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA10",
+  "raw_q": "0x44C4C4C4C4C4C4B0",
+  "raw_q_dec": "0x8000000000000074"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@13",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA18",
+  "raw_q": "0x44C4C4C4C4C4C4C9",
+  "raw_q_dec": "0x800000000000000D"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@111",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA20",
+  "raw_q": "0x44C4C4C4C4C4C4AB",
+  "raw_q_dec": "0x800000000000006F"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@16",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA28",
+  "raw_q": "0x44C4C4C4C4C4C4D4",
+  "raw_q_dec": "0x8000000000000010"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@19",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA30",
+  "raw_q": "0x44C4C4C4C4C4C4D7",
+  "raw_q_dec": "0x8000000000000013"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "freeaddrinfo",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBA38",
+  "raw_q": "0xC4C4C4C4C4896EFC",
+  "raw_q_dec": "0x4DAA38"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@4",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA40",
+  "raw_q": "0x44C4C4C4C4C4C4C0",
+  "raw_q_dec": "0x8000000000000004"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@10",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA48",
+  "raw_q": "0x44C4C4C4C4C4C4CE",
+  "raw_q_dec": "0x800000000000000A"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSAWaitForMultipleEvents",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBA50",
+  "raw_q": "0xC4C4C4C4C4896EAA",
+  "raw_q_dec": "0x4DAA6E"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSAEnumNetworkEvents",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBA58",
+  "raw_q": "0xC4C4C4C4C4896E92",
+  "raw_q_dec": "0x4DAA56"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@2",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA60",
+  "raw_q": "0x44C4C4C4C4C4C4C6",
+  "raw_q_dec": "0x8000000000000002"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@6",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA68",
+  "raw_q": "0x44C4C4C4C4C4C4C2",
+  "raw_q_dec": "0x8000000000000006"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@23",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA70",
+  "raw_q": "0x44C4C4C4C4C4C4D3",
+  "raw_q_dec": "0x8000000000000017"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@15",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA78",
+  "raw_q": "0x44C4C4C4C4C4C4CB",
+  "raw_q_dec": "0x800000000000000F"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@9",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA80",
+  "raw_q": "0x44C4C4C4C4C4C4CD",
+  "raw_q_dec": "0x8000000000000009"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@21",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA88",
+  "raw_q": "0x44C4C4C4C4C4C4D1",
+  "raw_q_dec": "0x8000000000000015"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "getaddrinfo",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBA90",
+  "raw_q": "0xC4C4C4C4C4896E8C",
+  "raw_q_dec": "0x4DAA48"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@3",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBA98",
+  "raw_q": "0x44C4C4C4C4C4C4C7",
+  "raw_q_dec": "0x8000000000000003"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@57",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBAA0",
+  "raw_q": "0x44C4C4C4C4C4C4FD",
+  "raw_q_dec": "0x8000000000000039"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@8",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBAA8",
+  "raw_q": "0x44C4C4C4C4C4C4CC",
+  "raw_q_dec": "0x8000000000000008"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSAIoctl",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAB0",
+  "raw_q": "0xC4C4C4C4C4891456",
+  "raw_q_dec": "0x4DD092"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@5",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBAB8",
+  "raw_q": "0x44C4C4C4C4C4C4C1",
+  "raw_q_dec": "0x8000000000000005"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "WSAResetEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAC0",
+  "raw_q": "0xC4C4C4C4C4891446",
+  "raw_q_dec": "0x4DD082"
+ },
+ {
+  "idx": 0,
+  "dll": "WS2_32.dll",
+  "api": "ord@7",
+  "how": "XOR-decoded-ordinal",
+  "iat_va": "0x00000001803EBAC8",
+  "raw_q": "0x44C4C4C4C4C4C4C3",
+  "raw_q_dec": "0x8000000000000007"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertFreeCertificateChainEngine",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB078",
+  "raw_q": "0xC4C4C4C4C4891542",
+  "raw_q_dec": "0x4DD186"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertCreateCertificateChainEngine",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB080",
+  "raw_q": "0xC4C4C4C4C48915A6",
+  "raw_q_dec": "0x4DD162"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertFindCertificateInStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB088",
+  "raw_q": "0xC4C4C4C4C489145A",
+  "raw_q_dec": "0x4DD09E"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertGetCertificateChain",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB090",
+  "raw_q": "0xC4C4C4C4C489156C",
+  "raw_q_dec": "0x4DD1A8"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertOpenStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB098",
+  "raw_q": "0xC4C4C4C4C4896FE0",
+  "raw_q_dec": "0x4DAB24"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertCloseStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0A0",
+  "raw_q": "0xC4C4C4C4C4896FD6",
+  "raw_q_dec": "0x4DAB12"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertEnumCertificatesInStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0A8",
+  "raw_q": "0xC4C4C4C4C4896E30",
+  "raw_q_dec": "0x4DAAF4"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertGetNameStringW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0B0",
+  "raw_q": "0xC4C4C4C4C48915FC",
+  "raw_q_dec": "0x4DD138"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CryptQueryObject",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0B8",
+  "raw_q": "0xC4C4C4C4C489158A",
+  "raw_q_dec": "0x4DD14E"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertFindExtension",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0C0",
+  "raw_q": "0xC4C4C4C4C48915E0",
+  "raw_q_dec": "0x4DD124"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertAddCertificateContextToStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0C8",
+  "raw_q": "0xC4C4C4C4C48915C4",
+  "raw_q_dec": "0x4DD100"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CryptDecodeObjectEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0D0",
+  "raw_q": "0xC4C4C4C4C489142E",
+  "raw_q_dec": "0x4DD0EA"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "PFXImportCertStore",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0D8",
+  "raw_q": "0xC4C4C4C4C4891410",
+  "raw_q_dec": "0x4DD0D4"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CryptStringToBinaryW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0E0",
+  "raw_q": "0xC4C4C4C4C4891478",
+  "raw_q_dec": "0x4DD0BC"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertFreeCertificateChain",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0E8",
+  "raw_q": "0xC4C4C4C4C4891506",
+  "raw_q_dec": "0x4DD1C2"
+ },
+ {
+  "idx": 1,
+  "dll": "CRYPT32.dll",
+  "api": "CertFreeCertificateContext",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB0F0",
+  "raw_q": "0xC4C4C4C4C4896E12",
+  "raw_q_dec": "0x4DAAD6"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "LoadLibraryA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB148",
+  "raw_q": "0xC4C4C4C4C4896F08",
+  "raw_q_dec": "0x4DABCC"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "QueryPerformanceFrequency",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB150",
+  "raw_q": "0xC4C4C4C4C4896F18",
+  "raw_q_dec": "0x4DABDC"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetProcAddress",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB158",
+  "raw_q": "0xC4C4C4C4C4896F3C",
+  "raw_q_dec": "0x4DABF8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "VerSetConditionMask",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB160",
+  "raw_q": "0xC4C4C4C4C48968CE",
+  "raw_q_dec": "0x4DAC0A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetModuleHandleW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB168",
+  "raw_q": "0xC4C4C4C4C48968E4",
+  "raw_q_dec": "0x4DAC20"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FreeLibrary",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB170",
+  "raw_q": "0xC4C4C4C4C48968F0",
+  "raw_q_dec": "0x4DAC34"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "QueryPerformanceCounter",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB178",
+  "raw_q": "0xC4C4C4C4C4896886",
+  "raw_q_dec": "0x4DAC42"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FormatMessageA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB180",
+  "raw_q": "0xC4C4C4C4C4896898",
+  "raw_q_dec": "0x4DAC5C"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateEventW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB188",
+  "raw_q": "0xC4C4C4C4C48968AA",
+  "raw_q_dec": "0x4DAC6E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "SetEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB190",
+  "raw_q": "0xC4C4C4C4C48968BA",
+  "raw_q_dec": "0x4DAC7E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CloseHandle",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB198",
+  "raw_q": "0xC4C4C4C4C489684E",
+  "raw_q_dec": "0x4DAC8A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "ResetEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1A0",
+  "raw_q": "0xC4C4C4C4C489685C",
+  "raw_q_dec": "0x4DAC98"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "RaiseException",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1A8",
+  "raw_q": "0xC4C4C4C4C4896862",
+  "raw_q_dec": "0x4DACA6"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetLastError",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1B0",
+  "raw_q": "0xC4C4C4C4C489687C",
+  "raw_q_dec": "0x4DACB8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "AddVectoredExceptionHandler",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1B8",
+  "raw_q": "0xC4C4C4C4C489680C",
+  "raw_q_dec": "0x4DACC8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetVolumeInformationW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1C0",
+  "raw_q": "0xC4C4C4C4C4896822",
+  "raw_q_dec": "0x4DACE6"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "DeviceIoControl",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1C8",
+  "raw_q": "0xC4C4C4C4C489683A",
+  "raw_q_dec": "0x4DACFE"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "Sleep",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1D0",
+  "raw_q": "0xC4C4C4C4C48969D4",
+  "raw_q_dec": "0x4DAD10"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateFileA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1D8",
+  "raw_q": "0xC4C4C4C4C48969DC",
+  "raw_q_dec": "0x4DAD18"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateThread",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1E0",
+  "raw_q": "0xC4C4C4C4C48969E2",
+  "raw_q_dec": "0x4DAD26"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetComputerNameA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1E8",
+  "raw_q": "0xC4C4C4C4C48969F2",
+  "raw_q_dec": "0x4DAD36"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetCurrentProcess",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1F0",
+  "raw_q": "0xC4C4C4C4C489698E",
+  "raw_q_dec": "0x4DAD4A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "K32GetModuleInformation",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB1F8",
+  "raw_q": "0xC4C4C4C4C489699A",
+  "raw_q_dec": "0x4DAD5E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "SetLastError",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB200",
+  "raw_q": "0xC4C4C4C4C48969BC",
+  "raw_q_dec": "0x4DAD78"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "ReleaseSRWLockExclusive",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB208",
+  "raw_q": "0xC4C4C4C4C489151A",
+  "raw_q_dec": "0x4DD1DE"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "AcquireSRWLockExclusive",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB210",
+  "raw_q": "0xC4C4C4C4C489153C",
+  "raw_q_dec": "0x4DD1F8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FormatMessageW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB218",
+  "raw_q": "0xC4C4C4C4C48916D6",
+  "raw_q_dec": "0x4DD212"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "EnterCriticalSection",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB220",
+  "raw_q": "0xC4C4C4C4C48916E0",
+  "raw_q_dec": "0x4DD224"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "LeaveCriticalSection",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB228",
+  "raw_q": "0xC4C4C4C4C48916F8",
+  "raw_q_dec": "0x4DD23C"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "InitializeCriticalSectionEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB230",
+  "raw_q": "0xC4C4C4C4C4891690",
+  "raw_q_dec": "0x4DD254"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "DeleteCriticalSection",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB238",
+  "raw_q": "0xC4C4C4C4C48916B6",
+  "raw_q_dec": "0x4DD272"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetSystemDirectoryW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB240",
+  "raw_q": "0xC4C4C4C4C489164E",
+  "raw_q_dec": "0x4DD28A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "LoadLibraryW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB248",
+  "raw_q": "0xC4C4C4C4C4891664",
+  "raw_q_dec": "0x4DD2A0"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "SleepEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB250",
+  "raw_q": "0xC4C4C4C4C4891674",
+  "raw_q_dec": "0x4DD2B0"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetTickCount",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB258",
+  "raw_q": "0xC4C4C4C4C489167E",
+  "raw_q_dec": "0x4DD2BA"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFullPathNameW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB260",
+  "raw_q": "0xC4C4C4C4C489160E",
+  "raw_q_dec": "0x4DD2CA"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "MoveFileExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB268",
+  "raw_q": "0xC4C4C4C4C489161A",
+  "raw_q_dec": "0x4DD2DE"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "WaitForSingleObjectEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB270",
+  "raw_q": "0xC4C4C4C4C4891628",
+  "raw_q_dec": "0x4DD2EC"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetEnvironmentVariableA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB278",
+  "raw_q": "0xC4C4C4C4C48917C0",
+  "raw_q_dec": "0x4DD304"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetStdHandle",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB280",
+  "raw_q": "0xC4C4C4C4C48917DA",
+  "raw_q_dec": "0x4DD31E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFileType",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB288",
+  "raw_q": "0xC4C4C4C4C48917EA",
+  "raw_q_dec": "0x4DD32E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "ReadFile",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB290",
+  "raw_q": "0xC4C4C4C4C48917F8",
+  "raw_q_dec": "0x4DD33C"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "PeekNamedPipe",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB298",
+  "raw_q": "0xC4C4C4C4C489178C",
+  "raw_q_dec": "0x4DD348"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "WaitForMultipleObjects",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2A0",
+  "raw_q": "0xC4C4C4C4C489179C",
+  "raw_q_dec": "0x4DD358"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetCurrentProcessId",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2A8",
+  "raw_q": "0xC4C4C4C4C48917B6",
+  "raw_q_dec": "0x4DD372"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "VerifyVersionInfoW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2B0",
+  "raw_q": "0xC4C4C4C4C489174C",
+  "raw_q_dec": "0x4DD388"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateFileW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2B8",
+  "raw_q": "0xC4C4C4C4C489175A",
+  "raw_q_dec": "0x4DD39E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFileSizeEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2C0",
+  "raw_q": "0xC4C4C4C4C4891768",
+  "raw_q_dec": "0x4DD3AC"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetSystemTimeAsFileTime",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2C8",
+  "raw_q": "0xC4C4C4C4C4891778",
+  "raw_q_dec": "0x4DD3BC"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "MoveFileExA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2D0",
+  "raw_q": "0xC4C4C4C4C4891712",
+  "raw_q_dec": "0x4DD3D6"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FindClose",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2D8",
+  "raw_q": "0xC4C4C4C4C4891720",
+  "raw_q_dec": "0x4DD3E4"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FindFirstFileW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2E0",
+  "raw_q": "0xC4C4C4C4C4891734",
+  "raw_q_dec": "0x4DD3F0"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FindNextFileW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2E8",
+  "raw_q": "0xC4C4C4C4C48910C6",
+  "raw_q_dec": "0x4DD402"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "SleepConditionVariableSRW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2F0",
+  "raw_q": "0xC4C4C4C4C48910D6",
+  "raw_q_dec": "0x4DD412"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetCurrentThreadId",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB2F8",
+  "raw_q": "0xC4C4C4C4C48910EA",
+  "raw_q_dec": "0x4DD42E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "LocalFree",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB300",
+  "raw_q": "0xC4C4C4C4C4891080",
+  "raw_q_dec": "0x4DD444"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetLocaleInfoEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB308",
+  "raw_q": "0xC4C4C4C4C4891094",
+  "raw_q_dec": "0x4DD450"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetCurrentDirectoryW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB310",
+  "raw_q": "0xC4C4C4C4C48910A6",
+  "raw_q_dec": "0x4DD462"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateDirectoryW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB318",
+  "raw_q": "0xC4C4C4C4C48910BE",
+  "raw_q_dec": "0x4DD47A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "FindFirstFileExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB320",
+  "raw_q": "0xC4C4C4C4C489104A",
+  "raw_q_dec": "0x4DD48E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFileAttributesExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB328",
+  "raw_q": "0xC4C4C4C4C4891066",
+  "raw_q_dec": "0x4DD4A2"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFileInformationByHandle",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB330",
+  "raw_q": "0xC4C4C4C4C489107E",
+  "raw_q_dec": "0x4DD4BA"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFinalPathNameByHandleW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB338",
+  "raw_q": "0xC4C4C4C4C489101C",
+  "raw_q_dec": "0x4DD4D8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "SetFileInformationByHandle",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB340",
+  "raw_q": "0xC4C4C4C4C4891030",
+  "raw_q_dec": "0x4DD4F4"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CreateFile2",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB348",
+  "raw_q": "0xC4C4C4C4C48911D6",
+  "raw_q_dec": "0x4DD512"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "AreFileApisANSI",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB350",
+  "raw_q": "0xC4C4C4C4C48911E4",
+  "raw_q_dec": "0x4DD520"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "CopyFile2",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB358",
+  "raw_q": "0xC4C4C4C4C48911F6",
+  "raw_q_dec": "0x4DD532"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetFileInformationByHandleEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB360",
+  "raw_q": "0xC4C4C4C4C48911FA",
+  "raw_q_dec": "0x4DD53E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "InitOnceComplete",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB368",
+  "raw_q": "0xC4C4C4C4C489119A",
+  "raw_q_dec": "0x4DD55E"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "InitOnceBeginInitialize",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB370",
+  "raw_q": "0xC4C4C4C4C48911B6",
+  "raw_q_dec": "0x4DD572"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "WakeAllConditionVariable",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB378",
+  "raw_q": "0xC4C4C4C4C4891148",
+  "raw_q_dec": "0x4DD58C"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GlobalUnlock",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB380",
+  "raw_q": "0xC4C4C4C4C4896F6E",
+  "raw_q_dec": "0x4DABAA"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "WideCharToMultiByte",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB388",
+  "raw_q": "0xC4C4C4C4C4896F50",
+  "raw_q_dec": "0x4DAB94"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GlobalLock",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB390",
+  "raw_q": "0xC4C4C4C4C4896F42",
+  "raw_q_dec": "0x4DAB86"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GlobalFree",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB398",
+  "raw_q": "0xC4C4C4C4C4896FBC",
+  "raw_q_dec": "0x4DAB78"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GlobalAlloc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3A0",
+  "raw_q": "0xC4C4C4C4C4896FAE",
+  "raw_q_dec": "0x4DAB6A"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "MultiByteToWideChar",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3A8",
+  "raw_q": "0xC4C4C4C4C4896F90",
+  "raw_q_dec": "0x4DAB54"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetModuleHandleA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3B0",
+  "raw_q": "0xC4C4C4C4C4896F84",
+  "raw_q_dec": "0x4DAB40"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "InitializeSListHead",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3B8",
+  "raw_q": "0xC4C4C4C4C489116C",
+  "raw_q_dec": "0x4DD5A8"
+ },
+ {
+  "idx": 2,
+  "dll": "KERNEL32.dll",
+  "api": "GetLocaleInfoA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3C0",
+  "raw_q": "0xC4C4C4C4C4896F7E",
+  "raw_q_dec": "0x4DABBA"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetClipboardData",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB720",
+  "raw_q": "0xC4C4C4C4C489696E",
+  "raw_q_dec": "0x4DADAA"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetClipboardData",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB728",
+  "raw_q": "0xC4C4C4C4C4896952",
+  "raw_q_dec": "0x4DAD96"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "EmptyClipboard",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB730",
+  "raw_q": "0xC4C4C4C4C489697A",
+  "raw_q_dec": "0x4DADBE"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "CloseClipboard",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB738",
+  "raw_q": "0xC4C4C4C4C4896914",
+  "raw_q_dec": "0x4DADD0"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "OpenClipboard",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB740",
+  "raw_q": "0xC4C4C4C4C4896926",
+  "raw_q_dec": "0x4DADE2"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetCursorPos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB748",
+  "raw_q": "0xC4C4C4C4C4896936",
+  "raw_q_dec": "0x4DADF2"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "ReleaseDC",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB750",
+  "raw_q": "0xC4C4C4C4C4896AC6",
+  "raw_q_dec": "0x4DAE02"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetCursorPos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB758",
+  "raw_q": "0xC4C4C4C4C4896ACA",
+  "raw_q_dec": "0x4DAE0E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "IsIconic",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB760",
+  "raw_q": "0xC4C4C4C4C4896ADA",
+  "raw_q_dec": "0x4DAE1E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetForegroundWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB768",
+  "raw_q": "0xC4C4C4C4C4896AEE",
+  "raw_q_dec": "0x4DAE2A"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "ReleaseCapture",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB770",
+  "raw_q": "0xC4C4C4C4C4896A84",
+  "raw_q_dec": "0x4DAE40"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "IsWindowUnicode",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB778",
+  "raw_q": "0xC4C4C4C4C4896A96",
+  "raw_q_dec": "0x4DAE52"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetClientRect",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB780",
+  "raw_q": "0xC4C4C4C4C4896AA0",
+  "raw_q_dec": "0x4DAE64"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetWindowLongW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB788",
+  "raw_q": "0xC4C4C4C4C4896AB0",
+  "raw_q_dec": "0x4DAE74"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetCursor",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB790",
+  "raw_q": "0xC4C4C4C4C4896A42",
+  "raw_q_dec": "0x4DAE86"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetCapture",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB798",
+  "raw_q": "0xC4C4C4C4C4896A56",
+  "raw_q_dec": "0x4DAE92"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "LoadCursorW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7A0",
+  "raw_q": "0xC4C4C4C4C4896A64",
+  "raw_q_dec": "0x4DAEA0"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "BringWindowToTop",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7A8",
+  "raw_q": "0xC4C4C4C4C4896A6A",
+  "raw_q_dec": "0x4DAEAE"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetFocus",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7B0",
+  "raw_q": "0xC4C4C4C4C4896A06",
+  "raw_q_dec": "0x4DAEC2"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetLayeredWindowAttributes",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7B8",
+  "raw_q": "0xC4C4C4C4C4896A0A",
+  "raw_q_dec": "0x4DAECE"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetPropA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7C0",
+  "raw_q": "0xC4C4C4C4C4896A28",
+  "raw_q_dec": "0x4DAEEC"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetForegroundWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7C8",
+  "raw_q": "0xC4C4C4C4C4896A3C",
+  "raw_q_dec": "0x4DAEF8"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetKeyboardLayout",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7D0",
+  "raw_q": "0xC4C4C4C4C4896BCA",
+  "raw_q_dec": "0x4DAF0E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "TrackMouseEvent",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7D8",
+  "raw_q": "0xC4C4C4C4C4896BE6",
+  "raw_q_dec": "0x4DAF22"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "IsChild",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7E0",
+  "raw_q": "0xC4C4C4C4C4896BF0",
+  "raw_q_dec": "0x4DAF34"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "ClientToScreen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7E8",
+  "raw_q": "0xC4C4C4C4C4896BFA",
+  "raw_q_dec": "0x4DAF3E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetMonitorInfoW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7F0",
+  "raw_q": "0xC4C4C4C4C4896B94",
+  "raw_q_dec": "0x4DAF50"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetCapture",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB7F8",
+  "raw_q": "0xC4C4C4C4C4896BA6",
+  "raw_q_dec": "0x4DAF62"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "ShowWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB800",
+  "raw_q": "0xC4C4C4C4C4896BB4",
+  "raw_q_dec": "0x4DAF70"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "WindowFromPoint",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB808",
+  "raw_q": "0xC4C4C4C4C4896BBA",
+  "raw_q_dec": "0x4DAF7E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "RegisterClassExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB810",
+  "raw_q": "0xC4C4C4C4C4896B54",
+  "raw_q_dec": "0x4DAF90"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetWindowTextW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB818",
+  "raw_q": "0xC4C4C4C4C4896B60",
+  "raw_q_dec": "0x4DAFA4"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "ScreenToClient",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB820",
+  "raw_q": "0xC4C4C4C4C4896B72",
+  "raw_q_dec": "0x4DAFB6"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "CreateWindowExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB828",
+  "raw_q": "0xC4C4C4C4C4896B0C",
+  "raw_q_dec": "0x4DAFC8"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "EnumDisplayMonitors",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB830",
+  "raw_q": "0xC4C4C4C4C4896B1E",
+  "raw_q_dec": "0x4DAFDA"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetWindowLongPtrW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB838",
+  "raw_q": "0xC4C4C4C4C4896B34",
+  "raw_q_dec": "0x4DAFF0"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "MonitorFromWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB840",
+  "raw_q": "0xC4C4C4C4C48974C0",
+  "raw_q_dec": "0x4DB004"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetWindowPos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB848",
+  "raw_q": "0xC4C4C4C4C48974DC",
+  "raw_q_dec": "0x4DB018"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetDC",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB850",
+  "raw_q": "0xC4C4C4C4C48974EC",
+  "raw_q_dec": "0x4DB028"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "DestroyWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB858",
+  "raw_q": "0xC4C4C4C4C48974F4",
+  "raw_q_dec": "0x4DB030"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "SetPropA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB860",
+  "raw_q": "0xC4C4C4C4C4897484",
+  "raw_q_dec": "0x4DB040"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetMessageExtraInfo",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB868",
+  "raw_q": "0xC4C4C4C4C4897488",
+  "raw_q_dec": "0x4DB04C"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetKeyState",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB870",
+  "raw_q": "0xC4C4C4C4C48974A6",
+  "raw_q_dec": "0x4DB062"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "CallWindowProcW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB878",
+  "raw_q": "0xC4C4C4C4C48975B2",
+  "raw_q_dec": "0x4DB176"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetRegisteredRawInputDevices",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB880",
+  "raw_q": "0xC4C4C4C4C4897592",
+  "raw_q_dec": "0x4DB156"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "RegisterRawInputDevices",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB888",
+  "raw_q": "0xC4C4C4C4C48975F8",
+  "raw_q_dec": "0x4DB13C"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "MessageBoxA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB890",
+  "raw_q": "0xC4C4C4C4C48975EA",
+  "raw_q_dec": "0x4DB12E"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "RegisterClipboardFormatA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB898",
+  "raw_q": "0xC4C4C4C4C48975D6",
+  "raw_q_dec": "0x4DB112"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "keybd_event",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8A0",
+  "raw_q": "0xC4C4C4C4C48975C0",
+  "raw_q_dec": "0x4DB104"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetSystemMetrics",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8A8",
+  "raw_q": "0xC4C4C4C4C4897434",
+  "raw_q_dec": "0x4DB0F0"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "mouse_event",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8B0",
+  "raw_q": "0xC4C4C4C4C4897426",
+  "raw_q_dec": "0x4DB0E2"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetKeyNameTextA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8B8",
+  "raw_q": "0xC4C4C4C4C4897414",
+  "raw_q_dec": "0x4DB0D0"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetAsyncKeyState",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8C0",
+  "raw_q": "0xC4C4C4C4C4897478",
+  "raw_q_dec": "0x4DB0BC"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "MapVirtualKeyA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8C8",
+  "raw_q": "0xC4C4C4C4C489746E",
+  "raw_q_dec": "0x4DB0AA"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "GetWindowLongW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8D0",
+  "raw_q": "0xC4C4C4C4C489745C",
+  "raw_q_dec": "0x4DB098"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "DefWindowProcW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8D8",
+  "raw_q": "0xC4C4C4C4C4897442",
+  "raw_q_dec": "0x4DB086"
+ },
+ {
+  "idx": 3,
+  "dll": "USER32.dll",
+  "api": "AdjustWindowRectEx",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8E0",
+  "raw_q": "0xC4C4C4C4C48974B4",
+  "raw_q_dec": "0x4DB070"
+ },
+ {
+  "idx": 4,
+  "dll": "GDI32.dll",
+  "api": "GetDeviceCaps",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB110",
+  "raw_q": "0xC4C4C4C4C4897550",
+  "raw_q_dec": "0x4DB194"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "RegCreateKeyExW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB000",
+  "raw_q": "0xC4C4C4C4C489757A",
+  "raw_q_dec": "0x4DB1BE"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "RegOpenKeyExA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB008",
+  "raw_q": "0xC4C4C4C4C489751A",
+  "raw_q_dec": "0x4DB1DE"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "RegQueryValueExA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB010",
+  "raw_q": "0xC4C4C4C4C489752A",
+  "raw_q_dec": "0x4DB1EE"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptReleaseContext",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB018",
+  "raw_q": "0xC4C4C4C4C48976C6",
+  "raw_q_dec": "0x4DB202"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "RegGetValueW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB020",
+  "raw_q": "0xC4C4C4C4C489756A",
+  "raw_q_dec": "0x4DB1AE"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "RegCloseKey",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB028",
+  "raw_q": "0xC4C4C4C4C4897514",
+  "raw_q_dec": "0x4DB1D0"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptImportKey",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB030",
+  "raw_q": "0xC4C4C4C4C48912F6",
+  "raw_q_dec": "0x4DD632"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptDestroyKey",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB038",
+  "raw_q": "0xC4C4C4C4C48912E4",
+  "raw_q_dec": "0x4DD620"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptDestroyHash",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB040",
+  "raw_q": "0xC4C4C4C4C48912C8",
+  "raw_q_dec": "0x4DD60C"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptHashData",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB048",
+  "raw_q": "0xC4C4C4C4C4891138",
+  "raw_q_dec": "0x4DD5FC"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptAcquireContextW",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB050",
+  "raw_q": "0xC4C4C4C4C489117A",
+  "raw_q_dec": "0x4DD5BE"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptGetHashParam",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB058",
+  "raw_q": "0xC4C4C4C4C4891112",
+  "raw_q_dec": "0x4DD5D6"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptCreateHash",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB060",
+  "raw_q": "0xC4C4C4C4C489112E",
+  "raw_q_dec": "0x4DD5EA"
+ },
+ {
+  "idx": 5,
+  "dll": "ADVAPI32.dll",
+  "api": "CryptEncrypt",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB068",
+  "raw_q": "0xC4C4C4C4C4891280",
+  "raw_q_dec": "0x4DD644"
+ },
+ {
+  "idx": 6,
+  "dll": "SHELL32.dll",
+  "api": "ShellExecuteA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB710",
+  "raw_q": "0xC4C4C4C4C48976E2",
+  "raw_q_dec": "0x4DB226"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "__crtLCMapStringA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3D0",
+  "raw_q": "0xC4C4C4C4C489024E",
+  "raw_q_dec": "0x4DC68A"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?set_new_handler@std@@YAP6AXXZP6AXXZ@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3D8",
+  "raw_q": "0xC4C4C4C4C4890296",
+  "raw_q_dec": "0x4DC652"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xout_of_range@std@@YAXPEBD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3E0",
+  "raw_q": "0xC4C4C4C4C4897686",
+  "raw_q_dec": "0x4DB242"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xlength_error@std@@YAXPEBD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3E8",
+  "raw_q": "0xC4C4C4C4C48976A0",
+  "raw_q_dec": "0x4DB264"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xbad_alloc@std@@YAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3F0",
+  "raw_q": "0xC4C4C4C4C4897642",
+  "raw_q_dec": "0x4DB286"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getcvt@_Locinfo@std@@QEBA?AU_Cvtvec@@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB3F8",
+  "raw_q": "0xC4C4C4C4C4897664",
+  "raw_q_dec": "0x4DB2A0"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Strxfrm",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB400",
+  "raw_q": "0xC4C4C4C4C4897608",
+  "raw_q_dec": "0x4DB2CC"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1_Lockit@std@@QEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB408",
+  "raw_q": "0xC4C4C4C4C489761C",
+  "raw_q_dec": "0x4DB2D8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0_Lockit@std@@QEAA@H@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB410",
+  "raw_q": "0xC4C4C4C4C4897636",
+  "raw_q_dec": "0x4DB2F2"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB418",
+  "raw_q": "0xC4C4C4C4C48977CA",
+  "raw_q_dec": "0x4DB30E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB420",
+  "raw_q": "0xC4C4C4C4C4897786",
+  "raw_q_dec": "0x4DB342"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Id_cnt@id@locale@std@@0HA",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB428",
+  "raw_q": "0xC4C4C4C4C48977AA",
+  "raw_q_dec": "0x4DB36E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xregex_error@std@@YAXW4error_type@regex_constants@1@@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB430",
+  "raw_q": "0xC4C4C4C4C4897748",
+  "raw_q_dec": "0x4DB38C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?id@?$ctype@D@std@@2V0locale@2@A",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB438",
+  "raw_q": "0xC4C4C4C4C489770C",
+  "raw_q_dec": "0x4DB3C8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?id@?$collate@D@std@@2V0locale@2@A",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB440",
+  "raw_q": "0xC4C4C4C4C4897728",
+  "raw_q_dec": "0x4DB3EC"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Strcoll",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB448",
+  "raw_q": "0xC4C4C4C4C48970D6",
+  "raw_q_dec": "0x4DB412"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Xtime_get_ticks",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB450",
+  "raw_q": "0xC4C4C4C4C48970DA",
+  "raw_q_dec": "0x4DB41E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB458",
+  "raw_q": "0xC4C4C4C4C48970F6",
+  "raw_q_dec": "0x4DB432"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?tolower@?$ctype@D@std@@QEBADD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB460",
+  "raw_q": "0xC4C4C4C4C48970B4",
+  "raw_q_dec": "0x4DB470"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1facet@locale@std@@MEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB468",
+  "raw_q": "0xC4C4C4C4C4897050",
+  "raw_q_dec": "0x4DB494"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0facet@locale@std@@IEAA@_K@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB470",
+  "raw_q": "0xC4C4C4C4C4897070",
+  "raw_q_dec": "0x4DB4B4"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB478",
+  "raw_q": "0xC4C4C4C4C4897012",
+  "raw_q_dec": "0x4DB4D6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Incref@facet@locale@std@@UEAAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB480",
+  "raw_q": "0xC4C4C4C4C48971C8",
+  "raw_q_dec": "0x4DB50C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getcoll@_Locinfo@std@@QEBA?AU_Collvec@@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB488",
+  "raw_q": "0xC4C4C4C4C48971F6",
+  "raw_q_dec": "0x4DB532"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1_Locinfo@std@@QEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB490",
+  "raw_q": "0xC4C4C4C4C48971A4",
+  "raw_q_dec": "0x4DB560"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0_Locinfo@std@@QEAA@PEBD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB498",
+  "raw_q": "0xC4C4C4C4C48971B8",
+  "raw_q_dec": "0x4DB57C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Query_perf_frequency",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4A0",
+  "raw_q": "0xC4C4C4C4C4897158",
+  "raw_q_dec": "0x4DB59C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?uncaught_exceptions@std@@YAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4A8",
+  "raw_q": "0xC4C4C4C4C4897170",
+  "raw_q_dec": "0x4DB5B4"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Query_perf_counter",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4B0",
+  "raw_q": "0xC4C4C4C4C4897112",
+  "raw_q_dec": "0x4DB5D6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4B8",
+  "raw_q": "0xC4C4C4C4C4897128",
+  "raw_q_dec": "0x4DB5EC"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4C0",
+  "raw_q": "0xC4C4C4C4C48972EE",
+  "raw_q_dec": "0x4DB62A"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?widen@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4C8",
+  "raw_q": "0xC4C4C4C4C48972AE",
+  "raw_q_dec": "0x4DB66A"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4D0",
+  "raw_q": "0xC4C4C4C4C4897262",
+  "raw_q_dec": "0x4DB6A6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4D8",
+  "raw_q": "0xC4C4C4C4C489722C",
+  "raw_q_dec": "0x4DB6E8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4E0",
+  "raw_q": "0xC4C4C4C4C48973F4",
+  "raw_q_dec": "0x4DB730"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@_K@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4E8",
+  "raw_q": "0xC4C4C4C4C48973B0",
+  "raw_q_dec": "0x4DB774"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?good@ios_base@std@@QEBA_NXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4F0",
+  "raw_q": "0xC4C4C4C4C4897372",
+  "raw_q_dec": "0x4DB7B6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xbad_function_call@std@@YAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB4F8",
+  "raw_q": "0xC4C4C4C4C4897312",
+  "raw_q_dec": "0x4DB7D6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Throw_Cpp_error@std@@YAXH@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB500",
+  "raw_q": "0xC4C4C4C4C489733C",
+  "raw_q_dec": "0x4DB7F8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Mtx_lock",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB508",
+  "raw_q": "0xC4C4C4C4C4897CDC",
+  "raw_q_dec": "0x4DB818"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Cnd_do_broadcast_at_thread_exit",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB510",
+  "raw_q": "0xC4C4C4C4C4897CE0",
+  "raw_q_dec": "0x4DB824"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Thrd_detach",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB518",
+  "raw_q": "0xC4C4C4C4C4897C8C",
+  "raw_q_dec": "0x4DB848"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Mtx_unlock",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB520",
+  "raw_q": "0xC4C4C4C4C4897C9C",
+  "raw_q_dec": "0x4DB858"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Random_device@std@@YAIXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB528",
+  "raw_q": "0xC4C4C4C4C4897CA2",
+  "raw_q_dec": "0x4DB866"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB530",
+  "raw_q": "0xC4C4C4C4C4897C40",
+  "raw_q_dec": "0x4DB884"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB538",
+  "raw_q": "0xC4C4C4C4C4897C0C",
+  "raw_q_dec": "0x4DB8C8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB540",
+  "raw_q": "0xC4C4C4C4C4897DCE",
+  "raw_q_dec": "0x4DB90A"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB548",
+  "raw_q": "0xC4C4C4C4C4897D82",
+  "raw_q_dec": "0x4DB946"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB550",
+  "raw_q": "0xC4C4C4C4C4897D0C",
+  "raw_q_dec": "0x4DB9C8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB558",
+  "raw_q": "0xC4C4C4C4C4897ECE",
+  "raw_q_dec": "0x4DBA0A"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB560",
+  "raw_q": "0xC4C4C4C4C4897E84",
+  "raw_q_dec": "0x4DBA40"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB568",
+  "raw_q": "0xC4C4C4C4C4897E40",
+  "raw_q_dec": "0x4DBA84"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB570",
+  "raw_q": "0xC4C4C4C4C4897E02",
+  "raw_q_dec": "0x4DBAC6"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB578",
+  "raw_q": "0xC4C4C4C4C4897FCC",
+  "raw_q_dec": "0x4DBB08"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB580",
+  "raw_q": "0xC4C4C4C4C4897F88",
+  "raw_q_dec": "0x4DBB4C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB588",
+  "raw_q": "0xC4C4C4C4C4897F54",
+  "raw_q_dec": "0x4DBB90"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB590",
+  "raw_q": "0xC4C4C4C4C4897F38",
+  "raw_q_dec": "0x4DBBFC"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB598",
+  "raw_q": "0xC4C4C4C4C48978F6",
+  "raw_q_dec": "0x4DBC32"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5A0",
+  "raw_q": "0xC4C4C4C4C48978AA",
+  "raw_q_dec": "0x4DBC6E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5A8",
+  "raw_q": "0xC4C4C4C4C489786A",
+  "raw_q_dec": "0x4DBCAE"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5B0",
+  "raw_q": "0xC4C4C4C4C4897834",
+  "raw_q_dec": "0x4DBCF0"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5B8",
+  "raw_q": "0xC4C4C4C4C48979F2",
+  "raw_q_dec": "0x4DBD36"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5C0",
+  "raw_q": "0xC4C4C4C4C48979B2",
+  "raw_q_dec": "0x4DBD76"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5C8",
+  "raw_q": "0xC4C4C4C4C489797A",
+  "raw_q_dec": "0x4DBDBE"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5D0",
+  "raw_q": "0xC4C4C4C4C4897AC2",
+  "raw_q_dec": "0x4DBE06"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5D8",
+  "raw_q": "0xC4C4C4C4C4897A90",
+  "raw_q_dec": "0x4DBE54"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5E0",
+  "raw_q": "0xC4C4C4C4C4897A50",
+  "raw_q_dec": "0x4DBE94"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??5?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@AEAH@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5E8",
+  "raw_q": "0xC4C4C4C4C4897A26",
+  "raw_q_dec": "0x4DBEE2"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@H@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5F0",
+  "raw_q": "0xC4C4C4C4C4897BE2",
+  "raw_q_dec": "0x4DBF26"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB5F8",
+  "raw_q": "0xC4C4C4C4C4897BAC",
+  "raw_q_dec": "0x4DBF68"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??Bios_base@std@@QEBA_NXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB600",
+  "raw_q": "0xC4C4C4C4C4897B60",
+  "raw_q_dec": "0x4DBFA4"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Cnd_signal",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB608",
+  "raw_q": "0xC4C4C4C4C4897B04",
+  "raw_q_dec": "0x4DBFC0"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Thrd_id",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB610",
+  "raw_q": "0xC4C4C4C4C4897B0A",
+  "raw_q_dec": "0x4DBFCE"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Thrd_join",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB618",
+  "raw_q": "0xC4C4C4C4C4897B1E",
+  "raw_q_dec": "0x4DBFDA"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB620",
+  "raw_q": "0xC4C4C4C4C4897B2C",
+  "raw_q_dec": "0x4DBFE8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB628",
+  "raw_q": "0xC4C4C4C4C4890490",
+  "raw_q_dec": "0x4DC054"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@P6AAEAVios_base@1@AEAV21@@Z@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB630",
+  "raw_q": "0xC4C4C4C4C489044A",
+  "raw_q_dec": "0x4DC08E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB638",
+  "raw_q": "0xC4C4C4C4C489042E",
+  "raw_q_dec": "0x4DC0EA"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEBA?AVlocale@2@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB640",
+  "raw_q": "0xC4C4C4C4C48905D8",
+  "raw_q_dec": "0x4DC11C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB648",
+  "raw_q": "0xC4C4C4C4C48905AC",
+  "raw_q_dec": "0x4DC168"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB650",
+  "raw_q": "0xC4C4C4C4C489056C",
+  "raw_q_dec": "0x4DC1A8"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?unshift@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEAD1AEAPEAD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB658",
+  "raw_q": "0xC4C4C4C4C48906D0",
+  "raw_q_dec": "0x4DC214"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB660",
+  "raw_q": "0xC4C4C4C4C48906A4",
+  "raw_q_dec": "0x4DC260"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?in@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB668",
+  "raw_q": "0xC4C4C4C4C489066A",
+  "raw_q_dec": "0x4DC2AE"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?out@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB670",
+  "raw_q": "0xC4C4C4C4C48907C6",
+  "raw_q_dec": "0x4DC302"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1?$basic_istream@DU?$char_traits@D@std@@@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB678",
+  "raw_q": "0xC4C4C4C4C4890792",
+  "raw_q_dec": "0x4DC356"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?read@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEAD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB680",
+  "raw_q": "0xC4C4C4C4C4890754",
+  "raw_q_dec": "0x4DC390"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?always_noconv@codecvt_base@std@@QEBA_NXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB688",
+  "raw_q": "0xC4C4C4C4C489071E",
+  "raw_q_dec": "0x4DC3DA"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Tolower",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB690",
+  "raw_q": "0xC4C4C4C4C48900C2",
+  "raw_q_dec": "0x4DC406"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "_Toupper",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB698",
+  "raw_q": "0xC4C4C4C4C48900D6",
+  "raw_q_dec": "0x4DC412"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??1ctype_base@std@@UEAA@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6A0",
+  "raw_q": "0xC4C4C4C4C48900DA",
+  "raw_q_dec": "0x4DC41E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??0ctype_base@std@@QEAA@_K@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6A8",
+  "raw_q": "0xC4C4C4C4C48900F8",
+  "raw_q_dec": "0x4DC43C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Getctype@_Locinfo@std@@QEBA?AU_Ctypevec@@XZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6B0",
+  "raw_q": "0xC4C4C4C4C4890098",
+  "raw_q_dec": "0x4DC45C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@G@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6B8",
+  "raw_q": "0xC4C4C4C4C4890048",
+  "raw_q_dec": "0x4DC48C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Winerror_map@std@@YAHH@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6C0",
+  "raw_q": "0xC4C4C4C4C489000A",
+  "raw_q_dec": "0x4DC4CE"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Syserror_map@std@@YAPEBDH@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6C8",
+  "raw_q": "0xC4C4C4C4C4890028",
+  "raw_q_dec": "0x4DC4EC"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEBD_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6D0",
+  "raw_q": "0xC4C4C4C4C48901C8",
+  "raw_q_dec": "0x4DC50C"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Fiopen@std@@YAPEAU_iobuf@@PEB_WHH@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6D8",
+  "raw_q": "0xC4C4C4C4C4890192",
+  "raw_q_dec": "0x4DC556"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?_Xinvalid_argument@std@@YAXPEBD@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6E0",
+  "raw_q": "0xC4C4C4C4C48901BA",
+  "raw_q_dec": "0x4DC57E"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?setprecision@std@@YA?AU?$_Smanip@_J@1@_J@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6E8",
+  "raw_q": "0xC4C4C4C4C4890160",
+  "raw_q_dec": "0x4DC5A4"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6F0",
+  "raw_q": "0xC4C4C4C4C4890116",
+  "raw_q_dec": "0x4DC5D2"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB6F8",
+  "raw_q": "0xC4C4C4C4C48902D0",
+  "raw_q_dec": "0x4DC614"
+ },
+ {
+  "idx": 7,
+  "dll": "MSVCP140.dll",
+  "api": "?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB700",
+  "raw_q": "0xC4C4C4C4C4897D4C",
+  "raw_q_dec": "0x4DB988"
+ },
+ {
+  "idx": 8,
+  "dll": "IMM32.dll",
+  "api": "ImmSetCompositionWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB120",
+  "raw_q": "0xC4C4C4C4C4890272",
+  "raw_q_dec": "0x4DC6B6"
+ },
+ {
+  "idx": 8,
+  "dll": "IMM32.dll",
+  "api": "ImmGetContext",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB128",
+  "raw_q": "0xC4C4C4C4C4890220",
+  "raw_q_dec": "0x4DC6E4"
+ },
+ {
+  "idx": 8,
+  "dll": "IMM32.dll",
+  "api": "ImmReleaseContext",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB130",
+  "raw_q": "0xC4C4C4C4C4890214",
+  "raw_q_dec": "0x4DC6D0"
+ },
+ {
+  "idx": 8,
+  "dll": "IMM32.dll",
+  "api": "ImmSetCandidateWindow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB138",
+  "raw_q": "0xC4C4C4C4C489025A",
+  "raw_q_dec": "0x4DC69E"
+ },
+ {
+  "idx": 9,
+  "dll": "D3DCOMPILER_47.dll",
+  "api": "D3DCompile",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB100",
+  "raw_q": "0xC4C4C4C4C489023A",
+  "raw_q_dec": "0x4DC6FE"
+ },
+ {
+  "idx": 10,
+  "dll": "bcrypt.dll",
+  "api": "BCryptGenRandom",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFD0",
+  "raw_q": "0xC4C4C4C4C48903E4",
+  "raw_q_dec": "0x4DC720"
+ },
+ {
+  "idx": 11,
+  "dll": "ntdll.dll",
+  "api": "RtlInitUnicodeString",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFE0",
+  "raw_q": "0xC4C4C4C4C48903FA",
+  "raw_q_dec": "0x4DC73E"
+ },
+ {
+  "idx": 12,
+  "dll": "VCRUNTIME140_1.dll",
+  "api": "__CxxFrameHandler4",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB9A8",
+  "raw_q": "0xC4C4C4C4C48903A4",
+  "raw_q_dec": "0x4DC760"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_exception_destroy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8F0",
+  "raw_q": "0xC4C4C4C4C48903B2",
+  "raw_q_dec": "0x4DC776"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_exception_copy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB8F8",
+  "raw_q": "0xC4C4C4C4C4890354",
+  "raw_q_dec": "0x4DC790"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_terminate",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB900",
+  "raw_q": "0xC4C4C4C4C489036C",
+  "raw_q_dec": "0x4DC7A8"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "strstr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB908",
+  "raw_q": "0xC4C4C4C4C489037E",
+  "raw_q_dec": "0x4DC7BA"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_type_info_destroy_list",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB910",
+  "raw_q": "0xC4C4C4C4C4890C10",
+  "raw_q_dec": "0x4DC8D4"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__current_exception_context",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB918",
+  "raw_q": "0xC4C4C4C4C4890C72",
+  "raw_q_dec": "0x4DC8B6"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__current_exception",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB920",
+  "raw_q": "0xC4C4C4C4C4890C64",
+  "raw_q_dec": "0x4DC8A0"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "wcschr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB928",
+  "raw_q": "0xC4C4C4C4C4890C52",
+  "raw_q_dec": "0x4DC896"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "memchr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB930",
+  "raw_q": "0xC4C4C4C4C4890C48",
+  "raw_q_dec": "0x4DC88C"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "strrchr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB938",
+  "raw_q": "0xC4C4C4C4C4890C46",
+  "raw_q_dec": "0x4DC882"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__RTDynamicCast",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB940",
+  "raw_q": "0xC4C4C4C4C4890CB4",
+  "raw_q_dec": "0x4DC870"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "memset",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB948",
+  "raw_q": "0xC4C4C4C4C4890CA2",
+  "raw_q_dec": "0x4DC866"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "memmove",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB950",
+  "raw_q": "0xC4C4C4C4C4890C98",
+  "raw_q_dec": "0x4DC85C"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "memcpy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB958",
+  "raw_q": "0xC4C4C4C4C4890C96",
+  "raw_q_dec": "0x4DC852"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "memcmp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB960",
+  "raw_q": "0xC4C4C4C4C4890C8C",
+  "raw_q_dec": "0x4DC848"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "_CxxThrowException",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB968",
+  "raw_q": "0xC4C4C4C4C4890CF6",
+  "raw_q_dec": "0x4DC832"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_type_info_name",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB970",
+  "raw_q": "0xC4C4C4C4C4890CDE",
+  "raw_q_dec": "0x4DC81A"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "_purecall",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB978",
+  "raw_q": "0xC4C4C4C4C4890CCA",
+  "raw_q_dec": "0x4DC80E"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__C_specific_handler",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB980",
+  "raw_q": "0xC4C4C4C4C4890332",
+  "raw_q_dec": "0x4DC7F6"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__RTtypeid",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB988",
+  "raw_q": "0xC4C4C4C4C489032C",
+  "raw_q_dec": "0x4DC7E8"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "__std_type_info_compare",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB990",
+  "raw_q": "0xC4C4C4C4C489030A",
+  "raw_q_dec": "0x4DC7CE"
+ },
+ {
+  "idx": 13,
+  "dll": "VCRUNTIME140.dll",
+  "api": "strchr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EB998",
+  "raw_q": "0xC4C4C4C4C4890300",
+  "raw_q_dec": "0x4DC7C4"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_get_stream_buffer_pointers",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDC0",
+  "raw_q": "0xC4C4C4C4C4890E7E",
+  "raw_q_dec": "0x4DCABA"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_fseeki64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDC8",
+  "raw_q": "0xC4C4C4C4C4890E6A",
+  "raw_q_dec": "0x4DCAAE"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fsetpos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDD0",
+  "raw_q": "0xC4C4C4C4C4890E60",
+  "raw_q_dec": "0x4DCAA4"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "ungetc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDD8",
+  "raw_q": "0xC4C4C4C4C4890E5E",
+  "raw_q_dec": "0x4DCA9A"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "setvbuf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDE0",
+  "raw_q": "0xC4C4C4C4C4890E54",
+  "raw_q_dec": "0x4DCA90"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fgetpos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDE8",
+  "raw_q": "0xC4C4C4C4C4890E42",
+  "raw_q_dec": "0x4DCA86"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_write",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDF0",
+  "raw_q": "0xC4C4C4C4C4890A00",
+  "raw_q_dec": "0x4DCEC4"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_fileno",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDF8",
+  "raw_q": "0xC4C4C4C4C4890A1C",
+  "raw_q_dec": "0x4DCED8"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fgetc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE00",
+  "raw_q": "0xC4C4C4C4C4890EA4",
+  "raw_q_dec": "0x4DCA60"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fputc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE08",
+  "raw_q": "0xC4C4C4C4C4890E9C",
+  "raw_q_dec": "0x4DCA58"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_close",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE10",
+  "raw_q": "0xC4C4C4C4C4890A26",
+  "raw_q_dec": "0x4DCEE2"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "setbuf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE18",
+  "raw_q": "0xC4C4C4C4C48909A6",
+  "raw_q_dec": "0x4DCD62"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "__stdio_common_vfprintf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE20",
+  "raw_q": "0xC4C4C4C4C4890E20",
+  "raw_q_dec": "0x4DCAE4"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fputs",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE28",
+  "raw_q": "0xC4C4C4C4C4890814",
+  "raw_q_dec": "0x4DCCD0"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fopen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE30",
+  "raw_q": "0xC4C4C4C4C489099E",
+  "raw_q_dec": "0x4DCD5A"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_lseeki64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE38",
+  "raw_q": "0xC4C4C4C4C4890986",
+  "raw_q_dec": "0x4DCD42"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "feof",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE40",
+  "raw_q": "0xC4C4C4C4C48908CA",
+  "raw_q_dec": "0x4DCC0E"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "freopen_s",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE48",
+  "raw_q": "0xC4C4C4C4C4890F14",
+  "raw_q_dec": "0x4DCBD0"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fgets",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE50",
+  "raw_q": "0xC4C4C4C4C48909DC",
+  "raw_q_dec": "0x4DCD18"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_wopen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE58",
+  "raw_q": "0xC4C4C4C4C48909C6",
+  "raw_q_dec": "0x4DCD02"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "ftell",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE60",
+  "raw_q": "0xC4C4C4C4C4890DDE",
+  "raw_q_dec": "0x4DC91A"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "__stdio_common_vsprintf_s",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE68",
+  "raw_q": "0xC4C4C4C4C4890D00",
+  "raw_q_dec": "0x4DC9C4"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_kbhit",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE70",
+  "raw_q": "0xC4C4C4C4C4890F2A",
+  "raw_q_dec": "0x4DCBEE"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "__stdio_common_vsscanf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE78",
+  "raw_q": "0xC4C4C4C4C4890D64",
+  "raw_q_dec": "0x4DC9A0"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fread",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE80",
+  "raw_q": "0xC4C4C4C4C4890D5C",
+  "raw_q_dec": "0x4DC998"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "__stdio_common_vsprintf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE88",
+  "raw_q": "0xC4C4C4C4C4890DB2",
+  "raw_q_dec": "0x4DC976"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_wfopen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE90",
+  "raw_q": "0xC4C4C4C4C4890DA8",
+  "raw_q_dec": "0x4DC96C"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fwrite",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBE98",
+  "raw_q": "0xC4C4C4C4C4890DA6",
+  "raw_q_dec": "0x4DC962"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "_read",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEA0",
+  "raw_q": "0xC4C4C4C4C4890A78",
+  "raw_q_dec": "0x4DCEBC"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fseek",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEA8",
+  "raw_q": "0xC4C4C4C4C4890D96",
+  "raw_q_dec": "0x4DC952"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fclose",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEB0",
+  "raw_q": "0xC4C4C4C4C4890D8C",
+  "raw_q_dec": "0x4DC948"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "fflush",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEB8",
+  "raw_q": "0xC4C4C4C4C4890DFA",
+  "raw_q_dec": "0x4DC93E"
+ },
+ {
+  "idx": 14,
+  "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+  "api": "__acrt_iob_func",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEC0",
+  "raw_q": "0xC4C4C4C4C4890DE8",
+  "raw_q_dec": "0x4DC92C"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "_callnewh",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB90",
+  "raw_q": "0xC4C4C4C4C4890908",
+  "raw_q_dec": "0x4DCDCC"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "free",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB98",
+  "raw_q": "0xC4C4C4C4C4890D54",
+  "raw_q_dec": "0x4DC990"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "realloc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBA0",
+  "raw_q": "0xC4C4C4C4C4890D3A",
+  "raw_q_dec": "0x4DC9FE"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "calloc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBA8",
+  "raw_q": "0xC4C4C4C4C4890DE6",
+  "raw_q_dec": "0x4DC922"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "_aligned_free",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBB0",
+  "raw_q": "0xC4C4C4C4C48908A0",
+  "raw_q_dec": "0x4DCC64"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "_aligned_malloc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBB8",
+  "raw_q": "0xC4C4C4C4C48908B0",
+  "raw_q_dec": "0x4DCC74"
+ },
+ {
+  "idx": 15,
+  "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+  "api": "malloc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBC0",
+  "raw_q": "0xC4C4C4C4C4890D7E",
+  "raw_q_dec": "0x4DC9BA"
+ },
+ {
+  "idx": 16,
+  "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+  "api": "rand",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFB8",
+  "raw_q": "0xC4C4C4C4C4890F18",
+  "raw_q_dec": "0x4DCBDC"
+ },
+ {
+  "idx": 16,
+  "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+  "api": "qsort",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFC0",
+  "raw_q": "0xC4C4C4C4C4890D9E",
+  "raw_q_dec": "0x4DC95A"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strlen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBED0",
+  "raw_q": "0xC4C4C4C4C48913D8",
+  "raw_q_dec": "0x4DD71C"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strcpy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBED8",
+  "raw_q": "0xC4C4C4C4C48913D6",
+  "raw_q_dec": "0x4DD712"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "wcslen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEE0",
+  "raw_q": "0xC4C4C4C4C48913FA",
+  "raw_q_dec": "0x4DD73E"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "wcsncmp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEE8",
+  "raw_q": "0xC4C4C4C4C489082A",
+  "raw_q_dec": "0x4DCCEE"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "wcsncpy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEF0",
+  "raw_q": "0xC4C4C4C4C489083C",
+  "raw_q_dec": "0x4DCCF8"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "wcspbrk",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBEF8",
+  "raw_q": "0xC4C4C4C4C489081C",
+  "raw_q_dec": "0x4DCCD8"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "toupper",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF00",
+  "raw_q": "0xC4C4C4C4C4890D30",
+  "raw_q_dec": "0x4DC9F4"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strpbrk",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF08",
+  "raw_q": "0xC4C4C4C4C48909FC",
+  "raw_q_dec": "0x4DCD38"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "isalnum",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF10",
+  "raw_q": "0xC4C4C4C4C4890ECC",
+  "raw_q_dec": "0x4DCA08"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "islower",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF18",
+  "raw_q": "0xC4C4C4C4C48908E4",
+  "raw_q_dec": "0x4DCC20"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strncmp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF20",
+  "raw_q": "0xC4C4C4C4C4890894",
+  "raw_q_dec": "0x4DCC50"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strcmp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF28",
+  "raw_q": "0xC4C4C4C4C489089E",
+  "raw_q_dec": "0x4DCC5A"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "isblank",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF30",
+  "raw_q": "0xC4C4C4C4C4890ED6",
+  "raw_q_dec": "0x4DCA12"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "_wcsdup",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF38",
+  "raw_q": "0xC4C4C4C4C4890858",
+  "raw_q_dec": "0x4DCC9C"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "isspace",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF40",
+  "raw_q": "0xC4C4C4C4C4890ED8",
+  "raw_q_dec": "0x4DCA1C"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strncat",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF48",
+  "raw_q": "0xC4C4C4C4C4890F46",
+  "raw_q_dec": "0x4DCB82"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strcspn",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF50",
+  "raw_q": "0xC4C4C4C4C4890FBC",
+  "raw_q_dec": "0x4DCB78"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "_strdup",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF58",
+  "raw_q": "0xC4C4C4C4C4890A6C",
+  "raw_q_dec": "0x4DCEA8"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strcpy_s",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF60",
+  "raw_q": "0xC4C4C4C4C4890D24",
+  "raw_q_dec": "0x4DC9E0"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strspn",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF68",
+  "raw_q": "0xC4C4C4C4C4890FFE",
+  "raw_q_dec": "0x4DCB3A"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "isalpha",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF70",
+  "raw_q": "0xC4C4C4C4C4890FCC",
+  "raw_q_dec": "0x4DCB08"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "tolower",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF78",
+  "raw_q": "0xC4C4C4C4C4890E3A",
+  "raw_q_dec": "0x4DCAFE"
+ },
+ {
+  "idx": 17,
+  "dll": "api-ms-win-crt-string-l1-1-0.dll",
+  "api": "strncpy",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF80",
+  "raw_q": "0xC4C4C4C4C48913E2",
+  "raw_q_dec": "0x4DD726"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "atof",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAE8",
+  "raw_q": "0xC4C4C4C4C4890D28",
+  "raw_q_dec": "0x4DC9EC"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "wcstombs",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAF0",
+  "raw_q": "0xC4C4C4C4C4890800",
+  "raw_q_dec": "0x4DCCC4"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtoull",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAF8",
+  "raw_q": "0xC4C4C4C4C4890FEA",
+  "raw_q_dec": "0x4DCB2E"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtol",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB00",
+  "raw_q": "0xC4C4C4C4C4890E8A",
+  "raw_q_dec": "0x4DCA4E"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "mbrtowc",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB08",
+  "raw_q": "0xC4C4C4C4C48908C0",
+  "raw_q_dec": "0x4DCC04"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtod",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB10",
+  "raw_q": "0xC4C4C4C4C4890FDE",
+  "raw_q_dec": "0x4DCB1A"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "atoi",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB18",
+  "raw_q": "0xC4C4C4C4C4890FD6",
+  "raw_q_dec": "0x4DCB12"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtoll",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB20",
+  "raw_q": "0xC4C4C4C4C4890FE0",
+  "raw_q_dec": "0x4DCB24"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtof",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB28",
+  "raw_q": "0xC4C4C4C4C48908D2",
+  "raw_q_dec": "0x4DCC16"
+ },
+ {
+  "idx": 18,
+  "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+  "api": "strtoul",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB30",
+  "raw_q": "0xC4C4C4C4C4890FAA",
+  "raw_q_dec": "0x4DCB6E"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_invalid_parameter_noinfo",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD18",
+  "raw_q": "0xC4C4C4C4C4890F62",
+  "raw_q_dec": "0x4DCBA6"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "exit",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD20",
+  "raw_q": "0xC4C4C4C4C4890F5A",
+  "raw_q_dec": "0x4DCB9E"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_initterm_e",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD28",
+  "raw_q": "0xC4C4C4C4C4890A5E",
+  "raw_q_dec": "0x4DCE9A"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "abort",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD30",
+  "raw_q": "0xC4C4C4C4C4890F48",
+  "raw_q_dec": "0x4DCB8C"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_beginthreadex",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD38",
+  "raw_q": "0xC4C4C4C4C4890EE2",
+  "raw_q_dec": "0x4DCA26"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "terminate",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD40",
+  "raw_q": "0xC4C4C4C4C4890EFC",
+  "raw_q_dec": "0x4DCA38"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_errno",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD48",
+  "raw_q": "0xC4C4C4C4C4890E80",
+  "raw_q_dec": "0x4DCA44"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_initterm",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD50",
+  "raw_q": "0xC4C4C4C4C4890A4A",
+  "raw_q_dec": "0x4DCE8E"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_cexit",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD58",
+  "raw_q": "0xC4C4C4C4C4890A40",
+  "raw_q_dec": "0x4DCE84"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "__sys_errlist",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD60",
+  "raw_q": "0xC4C4C4C4C4890862",
+  "raw_q_dec": "0x4DCCA6"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_crt_atexit",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD68",
+  "raw_q": "0xC4C4C4C4C4890AB2",
+  "raw_q_dec": "0x4DCE76"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_execute_onexit_table",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD70",
+  "raw_q": "0xC4C4C4C4C4890A9A",
+  "raw_q_dec": "0x4DCE5E"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_register_onexit_function",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD78",
+  "raw_q": "0xC4C4C4C4C4890A86",
+  "raw_q_dec": "0x4DCE42"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_initialize_onexit_table",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD80",
+  "raw_q": "0xC4C4C4C4C4890AE2",
+  "raw_q_dec": "0x4DCE26"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_initialize_narrow_environment",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD88",
+  "raw_q": "0xC4C4C4C4C4890AC0",
+  "raw_q_dec": "0x4DCE04"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_configure_narrow_argv",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD90",
+  "raw_q": "0xC4C4C4C4C489092E",
+  "raw_q_dec": "0x4DCDEA"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_seh_filter_dll",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD98",
+  "raw_q": "0xC4C4C4C4C489091C",
+  "raw_q_dec": "0x4DCDD8"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "__sys_nerr",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDA0",
+  "raw_q": "0xC4C4C4C4C4890872",
+  "raw_q_dec": "0x4DCCB6"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "_invalid_parameter_noinfo_noreturn",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDA8",
+  "raw_q": "0xC4C4C4C4C48908EE",
+  "raw_q_dec": "0x4DCC2A"
+ },
+ {
+  "idx": 19,
+  "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+  "api": "strerror",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBDB0",
+  "raw_q": "0xC4C4C4C4C4890E1C",
+  "raw_q_dec": "0x4DCAD8"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_unlink",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB50",
+  "raw_q": "0xC4C4C4C4C4890A76",
+  "raw_q_dec": "0x4DCEB2"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "remove",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB58",
+  "raw_q": "0xC4C4C4C4C48909BE",
+  "raw_q_dec": "0x4DCD7A"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_fstat64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB60",
+  "raw_q": "0xC4C4C4C4C48909E8",
+  "raw_q_dec": "0x4DCD2C"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_wstat64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB68",
+  "raw_q": "0xC4C4C4C4C48909C8",
+  "raw_q_dec": "0x4DCD0C"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_unlock_file",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB70",
+  "raw_q": "0xC4C4C4C4C4890EAC",
+  "raw_q_dec": "0x4DCA68"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_fullpath",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB78",
+  "raw_q": "0xC4C4C4C4C4890826",
+  "raw_q_dec": "0x4DCCE2"
+ },
+ {
+  "idx": 20,
+  "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+  "api": "_lock_file",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB80",
+  "raw_q": "0xC4C4C4C4C4890EBC",
+  "raw_q_dec": "0x4DCA78"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "cosf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC00",
+  "raw_q": "0xC4C4C4C4C4891258",
+  "raw_q_dec": "0x4DD69C"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "cos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC08",
+  "raw_q": "0xC4C4C4C4C4891252",
+  "raw_q_dec": "0x4DD696"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "ldexp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC10",
+  "raw_q": "0xC4C4C4C4C4890F8A",
+  "raw_q_dec": "0x4DCB4E"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "ceilf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC18",
+  "raw_q": "0xC4C4C4C4C489124A",
+  "raw_q_dec": "0x4DD68E"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "ceil",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC20",
+  "raw_q": "0xC4C4C4C4C4891242",
+  "raw_q_dec": "0x4DD686"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "_dsign",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC28",
+  "raw_q": "0xC4C4C4C4C4890F80",
+  "raw_q_dec": "0x4DCB44"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "atan2f",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC30",
+  "raw_q": "0xC4C4C4C4C48912B8",
+  "raw_q_dec": "0x4DD67C"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "exp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC38",
+  "raw_q": "0xC4C4C4C4C4891268",
+  "raw_q_dec": "0x4DD6AC"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "round",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC40",
+  "raw_q": "0xC4C4C4C4C4890F92",
+  "raw_q_dec": "0x4DCB56"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "atan2",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC48",
+  "raw_q": "0xC4C4C4C4C48912B0",
+  "raw_q_dec": "0x4DD674"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "floor",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC50",
+  "raw_q": "0xC4C4C4C4C4891276",
+  "raw_q_dec": "0x4DD6B2"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "cosh",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC58",
+  "raw_q": "0xC4C4C4C4C4891260",
+  "raw_q_dec": "0x4DD6A4"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "modf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC60",
+  "raw_q": "0xC4C4C4C4C4890F9A",
+  "raw_q_dec": "0x4DCB5E"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "atan",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC68",
+  "raw_q": "0xC4C4C4C4C48912A8",
+  "raw_q_dec": "0x4DD66C"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "asin",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC70",
+  "raw_q": "0xC4C4C4C4C48912A0",
+  "raw_q_dec": "0x4DD664"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "pow",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC78",
+  "raw_q": "0xC4C4C4C4C4890848",
+  "raw_q_dec": "0x4DCC8C"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "log",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC80",
+  "raw_q": "0xC4C4C4C4C4890842",
+  "raw_q_dec": "0x4DCC86"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "fmod",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC88",
+  "raw_q": "0xC4C4C4C4C4891200",
+  "raw_q_dec": "0x4DD6C4"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "fmodf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC90",
+  "raw_q": "0xC4C4C4C4C4891208",
+  "raw_q_dec": "0x4DD6CC"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "log10",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBC98",
+  "raw_q": "0xC4C4C4C4C4891210",
+  "raw_q_dec": "0x4DD6D4"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "log2",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCA0",
+  "raw_q": "0xC4C4C4C4C4891218",
+  "raw_q_dec": "0x4DD6DC"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "acosf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCA8",
+  "raw_q": "0xC4C4C4C4C4891298",
+  "raw_q_dec": "0x4DD65C"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "acos",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCB0",
+  "raw_q": "0xC4C4C4C4C4891290",
+  "raw_q_dec": "0x4DD654"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "floorf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCB8",
+  "raw_q": "0xC4C4C4C4C489127E",
+  "raw_q_dec": "0x4DD6BA"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "powf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCC0",
+  "raw_q": "0xC4C4C4C4C4891220",
+  "raw_q_dec": "0x4DD6E4"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "sin",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCC8",
+  "raw_q": "0xC4C4C4C4C4891228",
+  "raw_q_dec": "0x4DD6EC"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "sinf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCD0",
+  "raw_q": "0xC4C4C4C4C4891236",
+  "raw_q_dec": "0x4DD6F2"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "sinh",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCD8",
+  "raw_q": "0xC4C4C4C4C489123E",
+  "raw_q_dec": "0x4DD6FA"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "sqrt",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCE0",
+  "raw_q": "0xC4C4C4C4C48913C6",
+  "raw_q_dec": "0x4DD702"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "frexp",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCE8",
+  "raw_q": "0xC4C4C4C4C4890FA2",
+  "raw_q_dec": "0x4DCB66"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "sqrtf",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCF0",
+  "raw_q": "0xC4C4C4C4C48913CE",
+  "raw_q_dec": "0x4DD70A"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "tan",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBCF8",
+  "raw_q": "0xC4C4C4C4C48913F4",
+  "raw_q_dec": "0x4DD730"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "tanh",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD00",
+  "raw_q": "0xC4C4C4C4C48913F2",
+  "raw_q_dec": "0x4DD736"
+ },
+ {
+  "idx": 21,
+  "dll": "api-ms-win-crt-math-l1-1-0.dll",
+  "api": "_fdopen",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBD08",
+  "raw_q": "0xC4C4C4C4C4890A0A",
+  "raw_q_dec": "0x4DCECE"
+ },
+ {
+  "idx": 22,
+  "dll": "api-ms-win-crt-time-l1-1-0.dll",
+  "api": "_gmtime64_s",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF90",
+  "raw_q": "0xC4C4C4C4C48909A8",
+  "raw_q_dec": "0x4DCD6C"
+ },
+ {
+  "idx": 22,
+  "dll": "api-ms-win-crt-time-l1-1-0.dll",
+  "api": "_gmtime64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBF98",
+  "raw_q": "0xC4C4C4C4C48909E4",
+  "raw_q_dec": "0x4DCD20"
+ },
+ {
+  "idx": 22,
+  "dll": "api-ms-win-crt-time-l1-1-0.dll",
+  "api": "strftime",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFA0",
+  "raw_q": "0xC4C4C4C4C489098A",
+  "raw_q_dec": "0x4DCD4E"
+ },
+ {
+  "idx": 22,
+  "dll": "api-ms-win-crt-time-l1-1-0.dll",
+  "api": "_time64",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBFA8",
+  "raw_q": "0xC4C4C4C4C4890856",
+  "raw_q_dec": "0x4DCC92"
+ },
+ {
+  "idx": 23,
+  "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+  "api": "getenv",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBB40",
+  "raw_q": "0xC4C4C4C4C4890F50",
+  "raw_q_dec": "0x4DCB94"
+ },
+ {
+  "idx": 24,
+  "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+  "api": "setlocale",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBD0",
+  "raw_q": "0xC4C4C4C4C4890F3C",
+  "raw_q_dec": "0x4DCBF8"
+ },
+ {
+  "idx": 24,
+  "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+  "api": "___lc_collate_cp_func",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBD8",
+  "raw_q": "0xC4C4C4C4C489095A",
+  "raw_q_dec": "0x4DCD9E"
+ },
+ {
+  "idx": 24,
+  "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+  "api": "___lc_codepage_func",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBE0",
+  "raw_q": "0xC4C4C4C4C4890972",
+  "raw_q_dec": "0x4DCDB6"
+ },
+ {
+  "idx": 24,
+  "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+  "api": "localeconv",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBE8",
+  "raw_q": "0xC4C4C4C4C4890F06",
+  "raw_q_dec": "0x4DCBC2"
+ },
+ {
+  "idx": 24,
+  "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+  "api": "___lc_locale_name_func",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBBF0",
+  "raw_q": "0xC4C4C4C4C4890940",
+  "raw_q_dec": "0x4DCD84"
+ },
+ {
+  "idx": 25,
+  "dll": "api-ms-win-crt-conio-l1-1-0.dll",
+  "api": "_getch",
+  "how": "name-XOR-C4(via XOR-decoded-thunk)",
+  "iat_va": "0x00000001803EBAD8",
+  "raw_q": "0xC4C4C4C4C4890F20",
+  "raw_q_dec": "0x4DCBE4"
+ }
+]

@@ -1,0 +1,5 @@
+off=0x4df078 va=0x1804df078 RAW=.?FAgfi_bjfp_uyw@xyi@@ DEC=.?AVbad_weak_ptr@std@@
+off=0x4df120 va=0x1804df120 RAW=.?FAUfwxjJwwtw@Qzfz@@ DEC=.?AVParseError@Luau@@
+off=0x4df730 va=0x1804df730 RAW=.?FAyduj_jwwtw@ijyfnq@oxts_fgn_a8_67_5@sqtmrfss@@ DEC=.?AVtype_error@detail@json_abi_v3_12_0@nlohmann@@
+off=0x4dfca0 va=0x1804dfca0 RAW=.?FABfqpjw@GdyjVzjzj@HwduytUU@@ DEC=.?AVWalker@ByteQueue@CryptoPP@@
+off=0x4e20c0 va=0x1804e20c0 RAW=.?FZHtsxyfsyAnxnytw@Htrunqj@Qzfz@@ DEC=.?AUConstantVisitor@Compile@Luau@@

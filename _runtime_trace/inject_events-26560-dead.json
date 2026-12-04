@@ -1,0 +1,80 @@
+[
+  {
+    "ts": "17:39:22",
+    "ts_epoch": 1796056762.948268,
+    "base": "0x7ff938c20000",
+    "size": "0x480000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\D3DCompiler_47.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056762.948_0x7ff938c20000.bin"
+  },
+  {
+    "ts": "17:39:22",
+    "ts_epoch": 1796056762.9540367,
+    "base": "0x7ff90d480000",
+    "size": "0x2c000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\vcruntime140.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056762.954_0x7ff90d480000.bin"
+  },
+  {
+    "ts": "17:39:22",
+    "ts_epoch": 1796056762.9593344,
+    "base": "0x7ff90cef0000",
+    "size": "0x9d000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\msvcp140.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056762.959_0x7ff90cef0000.bin"
+  },
+  {
+    "ts": "17:40:37",
+    "ts_epoch": 1796056837.4420583,
+    "base": "0x7ff92a8a0000",
+    "size": "0x2c6000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\iertutil.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056837.442_0x7ff92a8a0000.bin"
+  },
+  {
+    "ts": "17:40:37",
+    "ts_epoch": 1796056837.4490254,
+    "base": "0x7ff92f930000",
+    "size": "0x2a000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\srvcli.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056837.449_0x7ff92f930000.bin"
+  },
+  {
+    "ts": "17:40:37",
+    "ts_epoch": 1796056837.4589162,
+    "base": "0x7ff936d80000",
+    "size": "0x124000",
+    "type": "IMAGE",
+    "has_rwx": false,
+    "has_exec": true,
+    "mapped_name": "\\Device\\HarddiskVolume3\\Windows\\System32\\winhttp.dll",
+    "first32": "4d5a90000300000004000000ffff0000b8000000000000004000000000000000",
+    "hits": [],
+    "dump_path": "C:\\Users\\dasti\\Desktop\\Potassium-RE\\_runtime_trace\\polled_dumps\\1796056837.459_0x7ff936d80000.bin"
+  }
+]

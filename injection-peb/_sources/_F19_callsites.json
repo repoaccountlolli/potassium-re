@@ -1,0 +1,6946 @@
+{
+ "slot_coverage": {
+  "total_slots": 484,
+  "with_call": 395,
+  "with_jmp": 123,
+  "dead_at_rest": 5
+ },
+ "call_sites_total": 4153,
+ "on_iat_calls": 3002,
+ "off_iat_calls": 1151,
+ "slot_detail": [
+  {
+   "iat_va": "0x00000001803EB000",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@30074 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FA11B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30074 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB008",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@29978 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180271B13",
+    "0x180272415"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29978 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB010",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@29994 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180271BA5",
+    "0x1802724A7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29994 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB018",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@30406 [plain]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180337B72",
+    "0x18035C167",
+    "0x18035C216",
+    "0x18035C2A7",
+    "0x18035C347",
+    "0x1803623D7",
+    "0x180362476",
+    "0x1803629D4",
+    "0x180362A1B",
+    "0x18036492D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30406 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB020",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@30058 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FA37B",
+    "0x1801FA434",
+    "0x1801FB72C",
+    "0x1801FBC88",
+    "0x1801FBFD3",
+    "0x1801FC36F",
+    "0x1801FC760"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30058 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB028",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@29972 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FA158",
+    "0x1801FA2DA",
+    "0x1801FD0E2",
+    "0x1801FD120",
+    "0x1801FD15E",
+    "0x180271BD2",
+    "0x1802724D4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29972 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB030",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4854 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803629BC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4854 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB038",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4836 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180362A0F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4836 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB040",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4808 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180337B60",
+    "0x18035C206",
+    "0x18035C335",
+    "0x180362466",
+    "0x1803649BE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4808 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB048",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4408 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x180337AFD",
+    "0x18035C2D6",
+    "0x18036496B"
+   ],
+   "ff25_sites": [
+    "0x18035C198"
+   ],
+   "api_resolved": "ord@4408 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB050",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4474 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180337ABD",
+    "0x18035C12C",
+    "0x18035C268",
+    "0x18036239C",
+    "0x1803628E7",
+    "0x1803648F8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4474 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB058",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4370 [plain]",
+   "ff15_count": 10,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180337B23",
+    "0x180337B50",
+    "0x18035C1D1",
+    "0x18035C1F7",
+    "0x18035C2FE",
+    "0x18035C325",
+    "0x180362431",
+    "0x180362457",
+    "0x18036498B",
+    "0x1803649AE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4370 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB060",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4398 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180337AE5",
+    "0x18035C158",
+    "0x18035C296",
+    "0x1803623C8",
+    "0x18036491C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4398 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB068",
+   "dll": "ADVAPI32.dll",
+   "api": "ord@4736 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180362A05"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4736 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB078",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5442 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C735"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5442 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB080",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5542 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C579"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5542 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB088",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5210 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033840F",
+    "0x18033870A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5210 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB090",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5484 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C60C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5484 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB098",
+   "dll": "CRYPT32.dll",
+   "api": "ord@28640 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011F820",
+    "0x18033831A",
+    "0x18035C4A1"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28640 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0A0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@28630 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011F8E2",
+    "0x18011F939",
+    "0x18033792F",
+    "0x180337DF3",
+    "0x180338485",
+    "0x18033873E",
+    "0x180338A64",
+    "0x180339852",
+    "0x18035C745"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28630 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0A8",
+   "dll": "CRYPT32.dll",
+   "api": "ord@28208 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011F887",
+    "0x18011F8C6",
+    "0x180339A67"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28208 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0B0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5628 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035CA5B",
+    "0x18035CB22"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5628 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0B8",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5514 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035CF50"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5514 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0C0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5600 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C94B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5600 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0C8",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5572 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035CF7D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5572 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0D0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5166 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C9A3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5166 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0D8",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5136 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180338681"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5136 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0E0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5240 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803383CF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5240 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0E8",
+   "dll": "CRYPT32.dll",
+   "api": "ord@5382 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035C755"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5382 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB0F0",
+   "dll": "CRYPT32.dll",
+   "api": "ord@28178 [plain]",
+   "ff15_count": 10,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011F8D7",
+    "0x18011F92E",
+    "0x180338475",
+    "0x180338912",
+    "0x180339406",
+    "0x1803397D1",
+    "0x180339AA1",
+    "0x18035C765",
+    "0x18035CDB4",
+    "0x18035CF8A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28178 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB100",
+   "dll": "D3DCOMPILER_47.dll",
+   "api": "ord@570 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D49F5",
+    "0x1800D4BDC",
+    "0x18025C5BF",
+    "0x18025C6B8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@570 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB110",
+   "dll": "GDI32.dll",
+   "api": "ord@30032 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7D74",
+    "0x1800D7D86"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30032 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB120",
+   "dll": "IMM32.dll",
+   "api": "ord@626 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0DA7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@626 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB128",
+   "dll": "IMM32.dll",
+   "api": "ord@544 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0D65"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@544 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB130",
+   "dll": "IMM32.dll",
+   "api": "ord@532 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0DF1"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@532 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB138",
+   "dll": "IMM32.dll",
+   "api": "ord@602 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0DE5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@602 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB148",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28424 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D58A7",
+    "0x1800D7D04"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28424 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB150",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28440 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D524E",
+    "0x18031DD03"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28440 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB158",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28476 [plain]",
+   "ff15_count": 13,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5982",
+    "0x1800D59E3",
+    "0x1800D7BCF",
+    "0x1800D7D3C",
+    "0x1801FEA27",
+    "0x18031D929",
+    "0x18031D98B",
+    "0x18031DB60",
+    "0x18031DBBC",
+    "0x18031DCC4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28476 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB160",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26830 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7C36",
+    "0x1800D7C47",
+    "0x180357101",
+    "0x180357113",
+    "0x180357125",
+    "0x180357137",
+    "0x18035714C",
+    "0x1803571C7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26830 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB168",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26852 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5489",
+    "0x1800D7EE5",
+    "0x1801FEA1B",
+    "0x18031D904",
+    "0x18031DB2C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26852 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB170",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26864 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180357430"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26864 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB178",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26758 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5260",
+    "0x1800D67B8",
+    "0x180325DD3",
+    "0x1803D7549"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26758 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB180",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26776 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118C9C",
+    "0x1803D50E8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26776 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB188",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26794 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E07A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26794 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB190",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26810 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011DB90"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26810 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB198",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26702 [plain]",
+   "ff15_count": 35,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x18011DA05",
+    "0x1801FAFEE",
+    "0x18033457E",
+    "0x18035D289",
+    "0x1803D527A",
+    "0x1803D5649",
+    "0x1803D56B0",
+    "0x1803D56C7",
+    "0x1803D5731",
+    "0x1803D5748"
+   ],
+   "ff25_sites": [
+    "0x1801FB021",
+    "0x180334546"
+   ],
+   "api_resolved": "ord@26702 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1A0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26716 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011DC3F",
+    "0x18011DCC3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26716 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1A8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26722 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E0E2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26722 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1B0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26748 [plain]",
+   "ff15_count": 48,
+   "ff25_count": 3,
+   "ff15_sites": [
+    "0x18011F843",
+    "0x1802FD279",
+    "0x1802FD7A7",
+    "0x1802FD9F3",
+    "0x1802FDACF",
+    "0x1802FE152",
+    "0x1802FE1AB",
+    "0x180338333",
+    "0x1803386B2",
+    "0x18033871E"
+   ],
+   "ff25_sites": [
+    "0x1803D597A",
+    "0x1803D5A1C",
+    "0x1803D60B5"
+   ],
+   "api_resolved": "ord@26748 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1B8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26636 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F57EF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26636 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1C0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26658 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FB1CC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26658 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1C8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@26682 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FAD78",
+    "0x1801FAE56"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26682 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1D0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27092 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1801FF639",
+    "0x18023C90B",
+    "0x180330DC1",
+    "0x180330F0F",
+    "0x180331286",
+    "0x180333474"
+   ],
+   "ff25_sites": [
+    "0x1803D5011"
+   ],
+   "api_resolved": "ord@27092 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1D8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27100 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FAC75"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27100 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1E0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27106 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FF5D9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27106 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1E8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27122 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FB24A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27122 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1F0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27022 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802CA05C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27022 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB1F8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27034 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802CA073"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27034 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB200",
+   "dll": "KERNEL32.dll",
+   "api": "ord@27068 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FD7B5",
+    "0x1802FDADB",
+    "0x1802FE1B7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27068 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB208",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5402 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x1802FCDA1",
+    "0x1802FCDB5",
+    "0x1803D6A23",
+    "0x1803D6A90"
+   ],
+   "ff25_sites": [
+    "0x1803D6ADF",
+    "0x1803D6B48"
+   ],
+   "api_resolved": "ord@5402 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB210",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5436 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FCD7B",
+    "0x1803D6A10",
+    "0x1803D6A50",
+    "0x1803D6AC0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5436 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB218",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5846 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FE244"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5846 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB220",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5856 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803090FC",
+    "0x180309358",
+    "0x1803094B9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5856 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB228",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5880 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180309110",
+    "0x180309370",
+    "0x1803094CC",
+    "0x180309517"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5880 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB230",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5776 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180308ECF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5776 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB238",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5814 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180308F38",
+    "0x1803093DD"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5814 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB240",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5710 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031D9BC",
+    "0x18031DA06",
+    "0x18031DBE8",
+    "0x18031DC18"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5710 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB248",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5732 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18031DA65",
+    "0x18031DB9F",
+    "0x18031DC84"
+   ],
+   "ff25_sites": [
+    "0x18031D976"
+   ],
+   "api_resolved": "ord@5732 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB250",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5748 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180323B74"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5748 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB258",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5758 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180325E06"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5758 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB260",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5646 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803328B6",
+    "0x1803328F2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5646 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB268",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5658 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180333429",
+    "0x180333486"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5658 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB270",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5672 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180334568"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5672 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB278",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6080 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033678E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6080 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB280",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6106 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033A8F0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6106 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB288",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6122 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033A90B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6122 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB290",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6136 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033AA09",
+    "0x18033AA52",
+    "0x18035D235"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6136 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB298",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6028 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033A9DB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6028 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2A0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6044 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033A94D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6044 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2A8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6070 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18034C60A",
+    "0x1803D7537"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6070 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2B0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5964 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035717A",
+    "0x1803571F1"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5964 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2B8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5978 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035D11E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5978 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2C0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5992 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035D16E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5992 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2C8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@6008 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18036D349",
+    "0x1803D751A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@6008 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2D0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5906 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18039CF1B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5906 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2D8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5920 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D598A",
+    "0x1803D59C1",
+    "0x1803D5DEA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5920 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2E0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@5940 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5DD0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5940 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2E8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4294 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5964"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4294 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2F0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4310 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D4FE2",
+    "0x1803D6B07"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4310 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB2F8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4330 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D4FF4",
+    "0x1803D752A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4330 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB300",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4224 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D5141"
+   ],
+   "api_resolved": "ord@4224 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB308",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4244 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D50B6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4244 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB310",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4262 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5C8C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4262 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB318",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4286 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D58EB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4286 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB320",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4170 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D59EB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4170 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB328",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4198 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5DAF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4198 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB330",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4222 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D51A3",
+    "0x1803D5B00"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4222 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB338",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4124 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5CD6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4124 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB340",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4144 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5211",
+    "0x1803D524F",
+    "0x1803D6127",
+    "0x1803D6296",
+    "0x1803D62EC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4144 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB348",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4566 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D55C3",
+    "0x1803D5625",
+    "0x1803D5A8B",
+    "0x1803D5B5C",
+    "0x1803D6098",
+    "0x1803D619A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4566 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB350",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4580 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D52A6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4580 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB358",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4598 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5541",
+    "0x1803D5878"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4598 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB360",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4602 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D517D",
+    "0x1803D568B",
+    "0x1803D5703",
+    "0x1803D5AD9",
+    "0x1803D5ED9",
+    "0x1803D5F3C",
+    "0x1803D5F93",
+    "0x1803D6239"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4602 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB368",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4506 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F759D",
+    "0x18021D746",
+    "0x18022CDF5",
+    "0x1802985E8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4506 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB370",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4534 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18021D710",
+    "0x18022CD20",
+    "0x1802985C0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4534 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB378",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4424 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 2,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D6A36",
+    "0x1803D6AA3"
+   ],
+   "api_resolved": "ord@4424 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB380",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28526 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0B94",
+    "0x1800C0C4B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28526 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB388",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28496 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0B46",
+    "0x1800C0B86",
+    "0x18033261F",
+    "0x180332660",
+    "0x1803D5366",
+    "0x1803D53B7",
+    "0x1803D53F3",
+    "0x1803D5472",
+    "0x1803D54AF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28496 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB390",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28482 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0B0F",
+    "0x1800C0C23"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28482 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB398",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28604 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0C6D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28604 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3A0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28590 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0C12"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28590 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3A8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28560 [plain]",
+   "ff15_count": 17,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18009714A",
+    "0x18009716C",
+    "0x1800971BF",
+    "0x1800971DF",
+    "0x1800C0BFE",
+    "0x1800C0C42",
+    "0x1800D7524",
+    "0x1800D8773",
+    "0x1800D87BE",
+    "0x1801FCF23"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28560 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3B0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28548 [plain]",
+   "ff15_count": 70,
+   "ff25_count": 3273,
+   "ff15_sites": [
+    "0x1800010A6",
+    "0x1800010C6",
+    "0x1800010F6",
+    "0x180001126",
+    "0x180001146",
+    "0x180001166",
+    "0x180001186",
+    "0x1800011A6",
+    "0x180001206",
+    "0x180001246"
+   ],
+   "ff25_sites": [
+    "0x1800010E3",
+    "0x180001113",
+    "0x1800011C3",
+    "0x1800011D3",
+    "0x1800011E3",
+    "0x1800011F3",
+    "0x180001223",
+    "0x180001233",
+    "0x180001363",
+    "0x1800014D3"
+   ],
+   "api_resolved": "ord@28548 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3B8",
+   "dll": "KERNEL32.dll",
+   "api": "ord@4460 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D6E08"
+   ],
+   "api_resolved": "ord@4460 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3C0",
+   "dll": "KERNEL32.dll",
+   "api": "ord@28542 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D53D0",
+    "0x1800D742B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28542 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB3D0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@590 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D6406"
+   ],
+   "api_resolved": "ord@590 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB3D8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@662 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D6400"
+   ],
+   "api_resolved": "ord@662 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB3E0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30342 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18009547B",
+    "0x18010E1AB",
+    "0x1802B131A",
+    "0x1802B13AA",
+    "0x1802B1434",
+    "0x1802B29AE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30342 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB3E8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30368 [plain]",
+   "ff15_count": 58,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18009293B",
+    "0x18009295B",
+    "0x18010D635",
+    "0x18010D902",
+    "0x18010DC13",
+    "0x18010E07B",
+    "0x180112DDE",
+    "0x180113303",
+    "0x180113663",
+    "0x180117AEB"
+   ],
+   "ff25_sites": [
+    "0x1803D3816"
+   ],
+   "api_resolved": "ord@30368 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB3F0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30274 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011A16A"
+   ],
+   "ff25_sites": [
+    "0x1803D4E55"
+   ],
+   "api_resolved": "ord@30274 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB3F8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30308 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180120539"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30308 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB400",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30216 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18010C9E8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30216 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB408",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30236 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 4,
+   "ff15_sites": [
+    "0x18010C0DF",
+    "0x18010CE45",
+    "0x180110CB7",
+    "0x18011CA9F",
+    "0x180120586"
+   ],
+   "ff25_sites": [
+    "0x1803D4F64",
+    "0x1803D8E48",
+    "0x1803D9098",
+    "0x1803D9828"
+   ],
+   "api_resolved": "ord@30236 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB410",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30262 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18010C063",
+    "0x18010CE25",
+    "0x180110B71",
+    "0x18011CA23",
+    "0x180120479"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30262 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB418",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30666 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FC4D6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30666 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB420",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30598 [plain]",
+   "ff15_count": 10,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FCC51",
+    "0x180110ABE",
+    "0x1801205F5",
+    "0x180120613",
+    "0x180120689",
+    "0x1801206A7",
+    "0x180233D12",
+    "0x18026557F",
+    "0x18028F679",
+    "0x18028F6FC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30598 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB428",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30634 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 0,
+   "ff15_sites": [],
+   "ff25_sites": [],
+   "api_resolved": "ord@30634 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB430",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30536 [plain]",
+   "ff15_count": 15,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18010EFB7",
+    "0x180112855",
+    "0x180112C0C",
+    "0x180112D0F",
+    "0x180114641",
+    "0x180114D26",
+    "0x18011505E",
+    "0x180116335",
+    "0x180116487",
+    "0x1801168F8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30536 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB438",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30476 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 0,
+   "ff15_sites": [],
+   "ff25_sites": [],
+   "api_resolved": "ord@30476 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB440",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30504 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 0,
+   "ff15_sites": [],
+   "ff25_sites": [],
+   "api_resolved": "ord@30504 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB448",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28886 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18010CA86"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28886 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB450",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28890 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FC981",
+    "0x18010147A",
+    "0x18011868C",
+    "0x1801254D7",
+    "0x18012C199"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28890 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB458",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28918 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18010C0A7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28918 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB460",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28852 [plain]",
+   "ff15_count": 21,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011021A",
+    "0x18011146A",
+    "0x1801114F3",
+    "0x1801118C5",
+    "0x180111C94",
+    "0x180111CAA",
+    "0x180113DAB",
+    "0x180113DBC",
+    "0x1801153D8",
+    "0x1801158B5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28852 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB468",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28752 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x18010CDD6"
+   ],
+   "ff25_sites": [
+    "0x1803D4FAD",
+    "0x1803D9110"
+   ],
+   "api_resolved": "ord@28752 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB470",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28784 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180110C56"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28784 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB478",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28690 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D4FB3"
+   ],
+   "api_resolved": "ord@28690 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB480",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29128 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D4FB9"
+   ],
+   "api_resolved": "ord@29128 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB488",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29174 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180110C6F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29174 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB490",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29092 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180110C81",
+    "0x18012055B",
+    "0x1803D90FC",
+    "0x1803D9866"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29092 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB498",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29112 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180110C40",
+    "0x1801204ED"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29112 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4A0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29016 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011814D",
+    "0x1801194D0",
+    "0x180122EE0",
+    "0x18022DC9F",
+    "0x18022E4DF",
+    "0x180299881",
+    "0x1802B460A",
+    "0x1802C84A5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29016 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4A8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29040 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801183B5",
+    "0x180118589",
+    "0x1801185D9",
+    "0x1801F8CB7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29040 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4B0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28946 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118156",
+    "0x1801194D9",
+    "0x180122EE9",
+    "0x18022DCA8",
+    "0x18022E4E8",
+    "0x18029988A",
+    "0x1802B4613",
+    "0x1802C84AE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28946 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4B8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@28968 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801183C2",
+    "0x180118596",
+    "0x1801185E6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28968 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4C0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29422 [plain]",
+   "ff15_count": 12,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1801183AE",
+    "0x180118582",
+    "0x18011AA4C",
+    "0x18026647B",
+    "0x1802684AA",
+    "0x180269886",
+    "0x18026D927",
+    "0x18026EBEB",
+    "0x18026F609",
+    "0x18026F733"
+   ],
+   "ff25_sites": [
+    "0x18026F91F"
+   ],
+   "api_resolved": "ord@29422 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4C8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29358 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180261473",
+    "0x180261B81",
+    "0x1802AFBAE",
+    "0x1802B0333"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29358 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4D0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29282 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118326",
+    "0x180118366",
+    "0x1801184E8",
+    "0x180118516"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29282 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4D8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29228 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118345",
+    "0x18011854E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29228 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4E0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29684 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801182C3",
+    "0x18011848B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29684 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4E8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29616 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180129E5E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29616 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4F0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29554 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011829D",
+    "0x1801182D3",
+    "0x180118465",
+    "0x18011849B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29554 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB4F8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29458 [plain]",
+   "ff15_count": 28,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118FAC",
+    "0x18011FEFF",
+    "0x1801222BC",
+    "0x180122A8E",
+    "0x18012341B",
+    "0x18012385C",
+    "0x180129C89",
+    "0x18012B3D8",
+    "0x18012B405",
+    "0x18012B41A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29458 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB500",
+   "dll": "MSVCP140.dll",
+   "api": "ord@29500 [plain]",
+   "ff15_count": 122,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118948",
+    "0x180118964",
+    "0x18011907A",
+    "0x18011914C",
+    "0x180119158",
+    "0x18011916E",
+    "0x180119261",
+    "0x180119297",
+    "0x180119346",
+    "0x18011936A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29500 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB508",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31964 [plain]",
+   "ff15_count": 56,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118939",
+    "0x180118FEB",
+    "0x180119050",
+    "0x180119252",
+    "0x180119337",
+    "0x18011DA7F",
+    "0x18011DBC1",
+    "0x18011DC81",
+    "0x18011E3CD",
+    "0x18011E461"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31964 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB510",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31968 [plain]",
+   "ff15_count": 10,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180119803",
+    "0x1801244FF",
+    "0x1801F6975",
+    "0x1802219E5",
+    "0x18022D288",
+    "0x18023D78E",
+    "0x18025245E",
+    "0x180285D35",
+    "0x180285D62",
+    "0x180285DD2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31968 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB518",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31884 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118F4C",
+    "0x1801F5DA0",
+    "0x18021A81C",
+    "0x18022CDCF",
+    "0x18023C720",
+    "0x1802519CD",
+    "0x18027E687",
+    "0x180280515",
+    "0x18028204C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31884 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB520",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31900 [plain]",
+   "ff15_count": 51,
+   "ff25_count": 8,
+   "ff15_sites": [
+    "0x180119020",
+    "0x1801190AE",
+    "0x1801192EE",
+    "0x18011939C",
+    "0x18011DB9A",
+    "0x18011DC57",
+    "0x18011DCCD",
+    "0x18011E430",
+    "0x18011FB13",
+    "0x18011FC19"
+   ],
+   "ff25_sites": [
+    "0x1801195F4",
+    "0x18011E4BC",
+    "0x18011F364",
+    "0x18011FFEC",
+    "0x1801225A4",
+    "0x18012BD30",
+    "0x18012BF53",
+    "0x18012C0E4"
+   ],
+   "api_resolved": "ord@31900 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB528",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31906 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1801252F3",
+    "0x180208790",
+    "0x180208B43",
+    "0x18021AB63",
+    "0x18023E9A9",
+    "0x18029955B"
+   ],
+   "ff25_sites": [
+    "0x1802087C1"
+   ],
+   "api_resolved": "ord@31906 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB530",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31808 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801256AC",
+    "0x18012657F",
+    "0x180126D23"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31808 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB538",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31756 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A96C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31756 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB540",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32206 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A142",
+    "0x18011A271",
+    "0x18026F596",
+    "0x18026F6C6",
+    "0x1802AFB4F",
+    "0x1802B17C3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32206 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB548",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32130 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A9DC",
+    "0x1802C569E",
+    "0x1802C6450",
+    "0x1802C9333"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32130 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB550",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32012 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011AA17"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32012 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB558",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32462 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A0F2",
+    "0x18011A22A",
+    "0x18026F54C",
+    "0x18026F67C",
+    "0x1802AFAFB",
+    "0x1802B1770"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32462 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB560",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32388 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012570F",
+    "0x1801265E2",
+    "0x180126D86"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32388 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB568",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32320 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801256FD",
+    "0x1801265D0",
+    "0x180126D74"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32320 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB570",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32258 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012569A",
+    "0x1801256BC",
+    "0x18012656D",
+    "0x18012658F",
+    "0x180126D11",
+    "0x180126D33"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32258 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB578",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32716 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012571F",
+    "0x1801265F2",
+    "0x180126D96"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32716 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB580",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32648 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801256DD",
+    "0x1801265B0",
+    "0x180126D54"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32648 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB588",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32596 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A10F",
+    "0x18011A243",
+    "0x1802AFB15"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32596 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB590",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32568 [plain]",
+   "ff15_count": 31,
+   "ff25_count": 4,
+   "ff15_sites": [
+    "0x180119BC9",
+    "0x180119C60",
+    "0x18011A88E",
+    "0x18011B4CE",
+    "0x18011C864",
+    "0x180121BE4",
+    "0x1801257FE",
+    "0x1801266C7",
+    "0x1801267A9",
+    "0x180126E75"
+   ],
+   "ff25_sites": [
+    "0x180119D0C",
+    "0x18011B3DC",
+    "0x18011B96E",
+    "0x1802544C9"
+   ],
+   "api_resolved": "ord@32568 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB598",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30966 [plain]",
+   "ff15_count": 24,
+   "ff25_count": 4,
+   "ff15_sites": [
+    "0x180119BB5",
+    "0x180119C46",
+    "0x180119CEA",
+    "0x18011A089",
+    "0x18011A87B",
+    "0x18011A8E1",
+    "0x18011B3BA",
+    "0x18011B4BB",
+    "0x18011C901",
+    "0x180121BCF"
+   ],
+   "ff25_sites": [
+    "0x18011C7F3",
+    "0x1803D5017",
+    "0x1803D94D8",
+    "0x1803E5B17"
+   ],
+   "api_resolved": "ord@30966 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5A0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30890 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D501D"
+   ],
+   "api_resolved": "ord@30890 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5A8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30826 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D5023"
+   ],
+   "api_resolved": "ord@30826 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5B0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@30772 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D5029"
+   ],
+   "api_resolved": "ord@30772 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5B8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31218 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D502F"
+   ],
+   "api_resolved": "ord@31218 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5C0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31154 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 2,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x18011C0C2",
+    "0x1803D5035"
+   ],
+   "api_resolved": "ord@31154 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5C8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31098 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 2,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x18011BFDF",
+    "0x1803D503B"
+   ],
+   "api_resolved": "ord@31098 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5D0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31426 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D5041"
+   ],
+   "api_resolved": "ord@31426 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5D8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31376 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D5047"
+   ],
+   "api_resolved": "ord@31376 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5E0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31312 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D504D"
+   ],
+   "api_resolved": "ord@31312 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5E8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31270 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180119B77"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31270 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5F0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31714 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801255D9",
+    "0x180125988",
+    "0x180125C5E",
+    "0x180126485",
+    "0x180126C5C",
+    "0x180129636",
+    "0x180129E29"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31714 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB5F8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31660 [plain]",
+   "ff15_count": 17,
+   "ff25_count": 4,
+   "ff15_sites": [
+    "0x180119BBF",
+    "0x180119C53",
+    "0x180119CF4",
+    "0x18011A885",
+    "0x180121BDA",
+    "0x1801257F1",
+    "0x1801266BA",
+    "0x18012679C",
+    "0x180126E68",
+    "0x180126EF6"
+   ],
+   "ff25_sites": [
+    "0x18011A09E",
+    "0x1803D94CA",
+    "0x1803D951A",
+    "0x1803E5B09"
+   ],
+   "api_resolved": "ord@31660 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB600",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31584 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180119951",
+    "0x1801199B4",
+    "0x180261494",
+    "0x180261BA2",
+    "0x1802AFBCF",
+    "0x1802B0354",
+    "0x1802C7AF4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31584 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB608",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31492 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012269C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31492 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB610",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31498 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801226B7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31498 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB618",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31518 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801226E4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31518 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB620",
+   "dll": "MSVCP140.dll",
+   "api": "ord@31532 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026F698",
+    "0x1802B178F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@31532 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB628",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1168 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x18011B3C4",
+    "0x18011B4C5",
+    "0x1802544AC",
+    "0x1802B19B9"
+   ],
+   "ff25_sites": [
+    "0x1803E437A",
+    "0x1803E730A"
+   ],
+   "api_resolved": "ord@1168 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB630",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1098 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B17EC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1098 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB638",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1070 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 0,
+   "ff15_sites": [],
+   "ff25_sites": [],
+   "api_resolved": "ord@1070 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB640",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1496 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026FECB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1496 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB648",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1452 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011BD28",
+    "0x18011CD04",
+    "0x18026F5B9",
+    "0x18026F6E6",
+    "0x18026FE57",
+    "0x18026FEF7"
+   ],
+   "ff25_sites": [
+    "0x18011BC6A"
+   ],
+   "api_resolved": "ord@1452 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB650",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1388 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026F568"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1388 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB658",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1744 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011CC02"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1744 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB660",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1700 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011CA67"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1700 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB668",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1642 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011C328"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1642 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB670",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1990 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011C6A2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1990 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB678",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1938 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011B95B",
+    "0x18011C85B",
+    "0x1802664DE",
+    "0x18026DC49",
+    "0x18026EC86",
+    "0x1802C041B",
+    "0x1802C7CD4"
+   ],
+   "ff25_sites": [
+    "0x1803E432A"
+   ],
+   "api_resolved": "ord@1938 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB680",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1876 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180266447",
+    "0x18026D8F1",
+    "0x18026EBB7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1876 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB688",
+   "dll": "MSVCP140.dll",
+   "api": "ord@1822 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011BC3B",
+    "0x18026FEE0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@1822 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB690",
+   "dll": "MSVCP140.dll",
+   "api": "ord@194 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801208BA",
+    "0x180120923"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@194 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB698",
+   "dll": "MSVCP140.dll",
+   "api": "ord@214 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801207FA",
+    "0x180120863"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@214 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6A0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@218 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x180120AB6"
+   ],
+   "ff25_sites": [
+    "0x1803D5053",
+    "0x1803D987A"
+   ],
+   "api_resolved": "ord@218 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6A8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@248 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180120503"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@248 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6B0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@152 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012051C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@152 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6B8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@72 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18012AD8F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@72 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6C0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@10 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F4A93"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@10 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6C8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@40 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F4930"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@40 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6D0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@456 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180268476",
+    "0x180269852"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@456 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6D8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@402 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026FE3A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@402 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6E0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@442 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B1307",
+    "0x1802B1397",
+    "0x1802B1421",
+    "0x1802B299A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@442 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6E8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@352 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B17FF"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@352 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6F0",
+   "dll": "MSVCP140.dll",
+   "api": "ord@278 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B181F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@278 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB6F8",
+   "dll": "MSVCP140.dll",
+   "api": "ord@720 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802BFE7F",
+    "0x1802C02FB",
+    "0x1802C252E",
+    "0x1802C2597",
+    "0x1802C2951",
+    "0x1802C56C1",
+    "0x1802C6473"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@720 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB700",
+   "dll": "MSVCP140.dll",
+   "api": "ord@32076 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011A9A4",
+    "0x1802C7B38",
+    "0x1802C91A0",
+    "0x1802C91C9",
+    "0x1802C9306"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@32076 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB710",
+   "dll": "SHELL32.dll",
+   "api": "ord@30434 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0D1D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30434 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB720",
+   "dll": "USER32.dll",
+   "api": "ord@26990 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0AE2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26990 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB728",
+   "dll": "USER32.dll",
+   "api": "ord@26962 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0C5F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26962 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB730",
+   "dll": "USER32.dll",
+   "api": "ord@27002 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0C51"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27002 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB738",
+   "dll": "USER32.dll",
+   "api": "ord@26900 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0AF0",
+    "0x1800C0B9A",
+    "0x1800C0C73"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26900 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB740",
+   "dll": "USER32.dll",
+   "api": "ord@26918 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800C0AC2",
+    "0x1800C0BCB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26918 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB748",
+   "dll": "USER32.dll",
+   "api": "ord@26934 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5BD3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@26934 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB750",
+   "dll": "USER32.dll",
+   "api": "ord@27334 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7D95"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27334 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB758",
+   "dll": "USER32.dll",
+   "api": "ord@27338 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5D91"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27338 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB760",
+   "dll": "USER32.dll",
+   "api": "ord@27354 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D872B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27354 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB768",
+   "dll": "USER32.dll",
+   "api": "ord@27374 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D86E6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27374 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB770",
+   "dll": "USER32.dll",
+   "api": "ord@27268 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D78FB",
+    "0x1800D81B8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27268 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB778",
+   "dll": "USER32.dll",
+   "api": "ord@27286 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7446"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27286 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB780",
+   "dll": "USER32.dll",
+   "api": "ord@27296 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D6771",
+    "0x1800D85C4",
+    "0x1802703A0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27296 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB788",
+   "dll": "USER32.dll",
+   "api": "ord@27312 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1800D8399",
+    "0x1800D83AB",
+    "0x1800D882C"
+   ],
+   "ff25_sites": [
+    "0x1800D887B"
+   ],
+   "api_resolved": "ord@27312 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB790",
+   "dll": "USER32.dll",
+   "api": "ord@27202 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5A88",
+    "0x1800D5AA5",
+    "0x1800D5AC2",
+    "0x1800D5ADF",
+    "0x1800D5AFC",
+    "0x1800D5B19",
+    "0x1800D5B36",
+    "0x1800D5B53",
+    "0x1800D5B62"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27202 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB798",
+   "dll": "USER32.dll",
+   "api": "ord@27222 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7840",
+    "0x1800D81C1"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27222 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7A0",
+   "dll": "USER32.dll",
+   "api": "ord@27236 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5A7F",
+    "0x1800D5A9C",
+    "0x1800D5AB9",
+    "0x1800D5AD6",
+    "0x1800D5AF3",
+    "0x1800D5B10",
+    "0x1800D5B2D",
+    "0x1800D5B4A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27236 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7A8",
+   "dll": "USER32.dll",
+   "api": "ord@27242 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D86DD"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27242 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7B0",
+   "dll": "USER32.dll",
+   "api": "ord@27142 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1800D86F5"
+   ],
+   "api_resolved": "ord@27142 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7B8",
+   "dll": "USER32.dll",
+   "api": "ord@27146 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1800D8855"
+   ],
+   "api_resolved": "ord@27146 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7C0",
+   "dll": "USER32.dll",
+   "api": "ord@27176 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D8950"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27176 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7C8",
+   "dll": "USER32.dll",
+   "api": "ord@27196 [plain]",
+   "ff15_count": 18,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5BDC",
+    "0x1800D870A",
+    "0x18026FF79",
+    "0x18026FFD6",
+    "0x180270056",
+    "0x1802700D6",
+    "0x180270144",
+    "0x180270184",
+    "0x1802701C4",
+    "0x180270204"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27196 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7D0",
+   "dll": "USER32.dll",
+   "api": "ord@27594 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D53B4",
+    "0x1800D740F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27594 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7D8",
+   "dll": "USER32.dll",
+   "api": "ord@27622 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D6FC9",
+    "0x1800D76A8",
+    "0x1800D76B2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27622 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7E0",
+   "dll": "USER32.dll",
+   "api": "ord@27632 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5BF9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27632 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7E8",
+   "dll": "USER32.dll",
+   "api": "ord@27642 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5D83",
+    "0x1800D76EB",
+    "0x1800D849B",
+    "0x1802703C4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27642 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7F0",
+   "dll": "USER32.dll",
+   "api": "ord@27540 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D64BD"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27540 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB7F8",
+   "dll": "USER32.dll",
+   "api": "ord@27558 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7832",
+    "0x1800D78F0",
+    "0x1800D81A8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27558 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB800",
+   "dll": "USER32.dll",
+   "api": "ord@27572 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D824C",
+    "0x1800D8432"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27572 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB808",
+   "dll": "USER32.dll",
+   "api": "ord@27578 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5C52"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27578 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB810",
+   "dll": "USER32.dll",
+   "api": "ord@27476 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5589"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27476 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB818",
+   "dll": "USER32.dll",
+   "api": "ord@27488 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D87CA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27488 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB820",
+   "dll": "USER32.dll",
+   "api": "ord@27506 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5DD1",
+    "0x1800D7707"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27506 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB828",
+   "dll": "USER32.dll",
+   "api": "ord@27404 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D80B4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27404 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB830",
+   "dll": "USER32.dll",
+   "api": "ord@27422 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D66FE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27422 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB838",
+   "dll": "USER32.dll",
+   "api": "ord@27444 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D8233",
+    "0x1800D8263",
+    "0x1800D82F6",
+    "0x1802C0CF6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@27444 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB840",
+   "dll": "USER32.dll",
+   "api": "ord@29888 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D88A0",
+    "0x1802C1B65"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29888 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB848",
+   "dll": "USER32.dll",
+   "api": "ord@29916 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D8424",
+    "0x1800D857C",
+    "0x1800D86B5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29916 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB850",
+   "dll": "USER32.dll",
+   "api": "ord@29932 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7D63"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29932 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB858",
+   "dll": "USER32.dll",
+   "api": "ord@29940 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D81D5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29940 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB860",
+   "dll": "USER32.dll",
+   "api": "ord@29828 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D5460",
+    "0x1800D813D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29828 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB868",
+   "dll": "USER32.dll",
+   "api": "ord@29832 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7613",
+    "0x1800D77A4",
+    "0x1800D7873"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29832 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB870",
+   "dll": "USER32.dll",
+   "api": "ord@29862 [plain]",
+   "ff15_count": 15,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D6811",
+    "0x1800D6856",
+    "0x1800D689B",
+    "0x1800D68E0",
+    "0x1800D7020",
+    "0x1800D705D",
+    "0x1800D7092",
+    "0x1800D70C7",
+    "0x1800D70D7",
+    "0x1800D717E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29862 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB878",
+   "dll": "USER32.dll",
+   "api": "ord@30130 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802C0B97"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30130 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB880",
+   "dll": "USER32.dll",
+   "api": "ord@30098 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802C0798",
+    "0x1802C07F7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30098 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB888",
+   "dll": "USER32.dll",
+   "api": "ord@30200 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802C0AB7",
+    "0x1802C1ADB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30200 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB890",
+   "dll": "USER32.dll",
+   "api": "ord@30186 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180285CF7",
+    "0x18029AE48"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30186 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB898",
+   "dll": "USER32.dll",
+   "api": "ord@30166 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18027FA17"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30166 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8A0",
+   "dll": "USER32.dll",
+   "api": "ord@30144 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026FFFC",
+    "0x18027007C",
+    "0x1802700FC",
+    "0x180270119"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@30144 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8A8",
+   "dll": "USER32.dll",
+   "api": "ord@29748 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180270357",
+    "0x180270365"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29748 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8B0",
+   "dll": "USER32.dll",
+   "api": "ord@29734 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180270169",
+    "0x1802701A9",
+    "0x1802701E9",
+    "0x180270229",
+    "0x180270269",
+    "0x1802702A9",
+    "0x180270406",
+    "0x1802704EF",
+    "0x18027058C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29734 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8B8",
+   "dll": "USER32.dll",
+   "api": "ord@29716 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800E1384"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29716 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8C0",
+   "dll": "USER32.dll",
+   "api": "ord@29816 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800E16ED",
+    "0x1800E16FD",
+    "0x1800E172E",
+    "0x1800E1745",
+    "0x1800E175C",
+    "0x1800E1772",
+    "0x1802C1A92"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29816 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8C8",
+   "dll": "USER32.dll",
+   "api": "ord@29806 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800E136C",
+    "0x18026FFE9",
+    "0x180270069",
+    "0x1802700E9",
+    "0x180270106"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29806 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8D0",
+   "dll": "USER32.dll",
+   "api": "ord@29788 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D852C",
+    "0x1800D853D",
+    "0x1800D865B",
+    "0x1800D866C",
+    "0x1800D8817",
+    "0x1800D885B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29788 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8D8",
+   "dll": "USER32.dll",
+   "api": "ord@29762 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1800D8A38"
+   ],
+   "api_resolved": "ord@29762 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8E0",
+   "dll": "USER32.dll",
+   "api": "ord@29876 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800D7EDD",
+    "0x1800D83E1",
+    "0x1800D8555",
+    "0x1800D8684"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@29876 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB8F0",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@946 [plain]",
+   "ff15_count": 17,
+   "ff25_count": 6,
+   "ff15_sites": [
+    "0x18009282D",
+    "0x180131116",
+    "0x180169670",
+    "0x18019DB1D",
+    "0x1801F52A8",
+    "0x1801F76E3",
+    "0x1801F76F0",
+    "0x1801F773C",
+    "0x1801F7783",
+    "0x1801F7790"
+   ],
+   "ff25_sites": [
+    "0x1800927DF",
+    "0x180131166",
+    "0x1801696D0",
+    "0x1801F5308",
+    "0x1801F7754",
+    "0x1801F7EF0"
+   ],
+   "api_resolved": "ord@946 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB8F8",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@852 [plain]",
+   "ff15_count": 22,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1800927B4",
+    "0x1800928D4",
+    "0x180092914",
+    "0x1800FC454",
+    "0x1801188F4",
+    "0x18013120D",
+    "0x180158C21",
+    "0x18016976D",
+    "0x1801F4524",
+    "0x1801F46ED"
+   ],
+   "ff25_sites": [
+    "0x1803D767C"
+   ],
+   "api_resolved": "ord@852 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB900",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@876 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7682"
+   ],
+   "api_resolved": "ord@876 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB908",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@894 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1800B2B47"
+   ],
+   "ff25_sites": [
+    "0x1803D7688"
+   ],
+   "api_resolved": "ord@894 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB910",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3088 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76EE"
+   ],
+   "api_resolved": "ord@3088 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB918",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3186 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76E8"
+   ],
+   "api_resolved": "ord@3186 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB920",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3172 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76E2"
+   ],
+   "api_resolved": "ord@3172 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB928",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3154 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76DC"
+   ],
+   "api_resolved": "ord@3154 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB930",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3144 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76D6"
+   ],
+   "api_resolved": "ord@3144 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB938",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3142 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76D0"
+   ],
+   "api_resolved": "ord@3142 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB940",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3252 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76CA"
+   ],
+   "api_resolved": "ord@3252 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB948",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3234 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76C4"
+   ],
+   "api_resolved": "ord@3234 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB950",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3224 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76BE"
+   ],
+   "api_resolved": "ord@3224 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB958",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3222 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76B8"
+   ],
+   "api_resolved": "ord@3222 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB960",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3212 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76B2"
+   ],
+   "api_resolved": "ord@3212 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB968",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3318 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76AC"
+   ],
+   "api_resolved": "ord@3318 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB970",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3294 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x1801F80FB",
+    "0x1801F810F",
+    "0x1803DC204"
+   ],
+   "ff25_sites": [
+    "0x18019D6BC",
+    "0x1803D76A6"
+   ],
+   "api_resolved": "ord@3294 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB978",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@3274 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D76A0"
+   ],
+   "api_resolved": "ord@3274 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB980",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@818 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D769A"
+   ],
+   "api_resolved": "ord@818 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB988",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@812 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801176E0",
+    "0x1801178A2",
+    "0x1803DC1F3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@812 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB990",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@778 [plain]",
+   "ff15_count": 15,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1801176F4",
+    "0x180117708",
+    "0x1801178B6",
+    "0x1801178CA",
+    "0x180119704",
+    "0x1801F8383",
+    "0x18021E7E6",
+    "0x18021E80E",
+    "0x18021E8E6",
+    "0x18021E90E"
+   ],
+   "ff25_sites": [
+    "0x1803D7694"
+   ],
+   "api_resolved": "ord@778 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB998",
+   "dll": "VCRUNTIME140.dll",
+   "api": "ord@768 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x1800ED7D9",
+    "0x1800ED7F0",
+    "0x180110D1A",
+    "0x180120CB8",
+    "0x180168528"
+   ],
+   "ff25_sites": [
+    "0x1803D768E"
+   ],
+   "api_resolved": "ord@768 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB9A8",
+   "dll": "VCRUNTIME140_1.dll",
+   "api": "ord@932 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7676"
+   ],
+   "api_resolved": "ord@932 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EB9B8",
+   "dll": "WS2_32.dll",
+   "api": "ord@17 [xor]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033CFB4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "recvfrom (ord 17)"
+  },
+  {
+   "iat_va": "0x00000001803EB9C0",
+   "dll": "WS2_32.dll",
+   "api": "ord@20 [xor]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033D246",
+    "0x18033D2F5",
+    "0x18033D37B",
+    "0x18033D43C",
+    "0x18033D990",
+    "0x18033DDF0",
+    "0x18033DE99",
+    "0x18033DF5C",
+    "0x18033E0B0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "sendto (ord 20)"
+  },
+  {
+   "iat_va": "0x00000001803EB9C8",
+   "dll": "WS2_32.dll",
+   "api": "ord@1 [xor]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803223E8",
+    "0x180333E10"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "accept (ord 1)"
+  },
+  {
+   "iat_va": "0x00000001803EB9D0",
+   "dll": "WS2_32.dll",
+   "api": "ord@28238 [plain]",
+   "ff15_count": 12,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011CE45",
+    "0x18011CF6F",
+    "0x18011CFDE",
+    "0x18011D011",
+    "0x18011D25C",
+    "0x18011D553",
+    "0x18011D8DC",
+    "0x180305671",
+    "0x1803057BB",
+    "0x180305809"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28238 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB9D8",
+   "dll": "WS2_32.dll",
+   "api": "ord@115 [xor]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011CDF3",
+    "0x18022BF21",
+    "0x18031DAC8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "WSAStartup (ord 115)"
+  },
+  {
+   "iat_va": "0x00000001803EB9E0",
+   "dll": "WS2_32.dll",
+   "api": "ord@28248 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803CD324",
+    "0x1803CD336"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28248 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB9E8",
+   "dll": "WS2_32.dll",
+   "api": "ord@112 [xor]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011D088",
+    "0x18011D2C6",
+    "0x18031CD4F",
+    "0x1803216BD",
+    "0x180330BC8",
+    "0x180330D69",
+    "0x180330DA8",
+    "0x180331266",
+    "0x180334179"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "WSASetLastError (ord 112)"
+  },
+  {
+   "iat_va": "0x00000001803EB9F0",
+   "dll": "WS2_32.dll",
+   "api": "ord@28268 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011CF18",
+    "0x180302C53",
+    "0x18033A887"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28268 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EB9F8",
+   "dll": "WS2_32.dll",
+   "api": "ord@28286 [plain]",
+   "ff15_count": 8,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011CF78",
+    "0x18011D01B",
+    "0x18011D265",
+    "0x18011D55C",
+    "0x18011D8E5",
+    "0x180303732",
+    "0x18033A8D6",
+    "0x18033ACD5"
+   ],
+   "ff25_sites": [
+    "0x18011CE54"
+   ],
+   "api_resolved": "ord@28286 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBA00",
+   "dll": "WS2_32.dll",
+   "api": "ord@18 [xor]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011D460",
+    "0x180330E14"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "select (ord 18)"
+  },
+  {
+   "iat_va": "0x00000001803EBA08",
+   "dll": "WS2_32.dll",
+   "api": "ord@151 [xor]",
+   "ff15_count": 3,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011D494",
+    "0x18011D4AF",
+    "0x18011D4CA"
+   ],
+   "ff25_sites": [
+    "0x1802CC80B"
+   ],
+   "api_resolved": "__WSAFDIsSet (ord 151)"
+  },
+  {
+   "iat_va": "0x00000001803EBA10",
+   "dll": "WS2_32.dll",
+   "api": "ord@116 [xor]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031DAE3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "WSACleanup (ord 116)"
+  },
+  {
+   "iat_va": "0x00000001803EBA18",
+   "dll": "WS2_32.dll",
+   "api": "ord@13 [xor]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180333D8C",
+    "0x1803482C3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "listen (ord 13)"
+  },
+  {
+   "iat_va": "0x00000001803EBA20",
+   "dll": "WS2_32.dll",
+   "api": "ord@111 [xor]",
+   "ff15_count": 58,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E5E2",
+    "0x18011E8D2",
+    "0x18011E8EA",
+    "0x18011E9AC",
+    "0x18011EA49",
+    "0x180125EB3",
+    "0x180128414",
+    "0x18012A5A2",
+    "0x18012BAAC",
+    "0x180309492"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "WSAGetLastError (ord 111)"
+  },
+  {
+   "iat_va": "0x00000001803EBA28",
+   "dll": "WS2_32.dll",
+   "api": "ord@16 [xor]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E4FB",
+    "0x180321461",
+    "0x180321BE2",
+    "0x180333E93",
+    "0x1803B1DCB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "recv (ord 16)"
+  },
+  {
+   "iat_va": "0x00000001803EBA30",
+   "dll": "WS2_32.dll",
+   "api": "ord@19 [xor]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E4DB",
+    "0x180305654",
+    "0x1803094F9",
+    "0x1803219F5",
+    "0x180333E5D",
+    "0x18033B5AF",
+    "0x18033B8B7",
+    "0x18033B90F",
+    "0x18033BB0C",
+    "0x18033BC19"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "send (ord 19)"
+  },
+  {
+   "iat_va": "0x00000001803EBA38",
+   "dll": "WS2_32.dll",
+   "api": "ord@28412 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033413B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28412 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBA40",
+   "dll": "WS2_32.dll",
+   "api": "ord@4 [xor]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E8C7",
+    "0x180321631",
+    "0x180322154",
+    "0x180333DC5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "connect (ord 4)"
+  },
+  {
+   "iat_va": "0x00000001803EBA48",
+   "dll": "WS2_32.dll",
+   "api": "ord@10 [xor]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E8B6",
+    "0x180357509"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ioctlsocket (ord 10)"
+  },
+  {
+   "iat_va": "0x00000001803EBA50",
+   "dll": "WS2_32.dll",
+   "api": "ord@28330 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011D068",
+    "0x180305710"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28330 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBA58",
+   "dll": "WS2_32.dll",
+   "api": "ord@28306 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011D115",
+    "0x180305761",
+    "0x180305892",
+    "0x18033AA9D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28306 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBA60",
+   "dll": "WS2_32.dll",
+   "api": "ord@2 [xor]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803230C6",
+    "0x18032310D",
+    "0x180333D51",
+    "0x18033C680",
+    "0x18033C8B1",
+    "0x18034817E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "bind (ord 2)"
+  },
+  {
+   "iat_va": "0x00000001803EBA68",
+   "dll": "WS2_32.dll",
+   "api": "ord@6 [xor]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803223C2",
+    "0x18032389B",
+    "0x180333D6B",
+    "0x18034808F",
+    "0x1803481E0",
+    "0x18034826F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "getsockname (ord 6)"
+  },
+  {
+   "iat_va": "0x00000001803EBA70",
+   "dll": "WS2_32.dll",
+   "api": "ord@23 [xor]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E870",
+    "0x180323AF6",
+    "0x180326C9D",
+    "0x180333CAB",
+    "0x180333DA5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "socket (ord 23)"
+  },
+  {
+   "iat_va": "0x00000001803EBA78",
+   "dll": "WS2_32.dll",
+   "api": "ord@15 [xor]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031BF48",
+    "0x1803230F7",
+    "0x18034838C",
+    "0x180362F63",
+    "0x1803635D9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ntohs (ord 15)"
+  },
+  {
+   "iat_va": "0x00000001803EBA80",
+   "dll": "WS2_32.dll",
+   "api": "ord@9 [xor]",
+   "ff15_count": 16,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180322DE6",
+    "0x180322E11",
+    "0x180323033",
+    "0x180323096",
+    "0x1803276D6",
+    "0x1803277B1",
+    "0x180334270",
+    "0x18033435A",
+    "0x1803343FA",
+    "0x1803356C4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "htons (ord 9)"
+  },
+  {
+   "iat_va": "0x00000001803EBA88",
+   "dll": "WS2_32.dll",
+   "api": "ord@21 [xor]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E89D",
+    "0x180321B12",
+    "0x180322BE3",
+    "0x1803233EC",
+    "0x18032345C",
+    "0x180323505",
+    "0x180323548",
+    "0x18032358F",
+    "0x1803235DF",
+    "0x18032362F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "setsockopt (ord 21)"
+  },
+  {
+   "iat_va": "0x00000001803EBA90",
+   "dll": "WS2_32.dll",
+   "api": "ord@28300 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118C69",
+    "0x180333FFC"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@28300 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBA98",
+   "dll": "WS2_32.dll",
+   "api": "ord@3 [xor]",
+   "ff15_count": 15,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E49F",
+    "0x18011E914",
+    "0x18011E975",
+    "0x18011E9A6",
+    "0x18011EA43",
+    "0x180308F26",
+    "0x180308F60",
+    "0x1803093B3",
+    "0x180309404",
+    "0x1803239F7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "closesocket (ord 3)"
+  },
+  {
+   "iat_va": "0x00000001803EBAA0",
+   "dll": "WS2_32.dll",
+   "api": "ord@57 [xor]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180362555"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "gethostname (ord 57)"
+  },
+  {
+   "iat_va": "0x00000001803EBAA8",
+   "dll": "WS2_32.dll",
+   "api": "ord@8 [xor]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180333CF7",
+    "0x1803506F6",
+    "0x180350702"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "htonl (ord 8)"
+  },
+  {
+   "iat_va": "0x00000001803EBAB0",
+   "dll": "WS2_32.dll",
+   "api": "ord@5206 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180321ADD"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5206 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBAB8",
+   "dll": "WS2_32.dll",
+   "api": "ord@5 [xor]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803224A9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "getpeername (ord 5)"
+  },
+  {
+   "iat_va": "0x00000001803EBAC0",
+   "dll": "WS2_32.dll",
+   "api": "ord@5190 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803058DA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@5190 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBAC8",
+   "dll": "WS2_32.dll",
+   "api": "ord@7 [xor]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180305638",
+    "0x180322BB4",
+    "0x1803234D6",
+    "0x180323B97"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "getsockopt (ord 7)"
+  },
+  {
+   "iat_va": "0x00000001803EBAD8",
+   "dll": "api-ms-win-crt-conio-l1-1-0.dll",
+   "api": "ord@3872 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18023C7FE"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3872 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBAE8",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@3368 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FBC78",
+    "0x1800FBDA8",
+    "0x1800FBED8",
+    "0x1800FC008",
+    "0x1800FC148",
+    "0x1800FC268"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3368 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBAF0",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@2048 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FE25A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2048 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBAF8",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@4074 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18014B22A",
+    "0x18014B298",
+    "0x18014B418",
+    "0x18014B45E",
+    "0x1802283DA",
+    "0x1802C581A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4074 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB00",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@3722 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802AE7C2",
+    "0x1802AE844",
+    "0x1802B12F3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3722 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB08",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@2240 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026550B",
+    "0x180265700"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2240 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB10",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@4062 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180152BFB",
+    "0x1801A1B74",
+    "0x18022844A",
+    "0x1802B2987",
+    "0x1802C588A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4062 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB18",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@4054 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801218DD",
+    "0x180182A5B",
+    "0x180329707",
+    "0x1803379D0",
+    "0x18033AFA5",
+    "0x1803505E0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4054 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB20",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@4064 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18014B370",
+    "0x18014B3D9",
+    "0x180228419",
+    "0x1802B1383",
+    "0x1802C5859"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4064 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB28",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@2258 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B140D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2258 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB30",
+   "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+   "api": "ord@4010 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801A1BA0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4010 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB40",
+   "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+   "api": "ord@3920 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F58ED",
+    "0x1802BFFF9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3920 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB50",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@2678 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803077F0",
+    "0x18031E738",
+    "0x18031F568",
+    "0x1803336C7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2678 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB58",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@2494 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18039CDC7",
+    "0x18039CF39"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2494 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB60",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@2536 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180333553",
+    "0x180349A7D",
+    "0x18034A120"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2536 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB68",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@2504 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18033282E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2504 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB70",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@3756 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x18011C75D"
+   ],
+   "api_resolved": "ord@3756 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB78",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@2086 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180331748",
+    "0x180331799",
+    "0x1803317EB",
+    "0x18033183D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2086 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB80",
+   "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api": "ord@3772 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x18011C77D"
+   ],
+   "api_resolved": "ord@3772 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB90",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@2312 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D772A"
+   ],
+   "api_resolved": "ord@2312 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBB98",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@3412 [plain]",
+   "ff15_count": 462,
+   "ff25_count": 16,
+   "ff15_sites": [
+    "0x1800957AD",
+    "0x1800971FC",
+    "0x18009730C",
+    "0x180097CB3",
+    "0x180097DF2",
+    "0x180097F98",
+    "0x18009807D",
+    "0x18009ABB8",
+    "0x18009ABD8",
+    "0x18009B850"
+   ],
+   "ff25_sites": [
+    "0x180095A01",
+    "0x1800C0E2A",
+    "0x1801F44F4",
+    "0x18036D3FD",
+    "0x180386F37",
+    "0x180387047",
+    "0x18039E187",
+    "0x18039E1D7",
+    "0x18039E2C7",
+    "0x18039E427"
+   ],
+   "api_resolved": "ord@3412 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBA0",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@3386 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x180116453",
+    "0x1802A5BCF",
+    "0x1802A7697"
+   ],
+   "ff25_sites": [
+    "0x1803D7706"
+   ],
+   "api_resolved": "ord@3386 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBA8",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@3558 [plain]",
+   "ff15_count": 177,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x180365AF2",
+    "0x180365E50",
+    "0x1803678FC",
+    "0x18036796C",
+    "0x180367B8E",
+    "0x180367ED3",
+    "0x1803686A9",
+    "0x180368A47",
+    "0x180368A8B",
+    "0x180368B83"
+   ],
+   "ff25_sites": [
+    "0x1803D76F4"
+   ],
+   "api_resolved": "ord@3558 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBB0",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@2208 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1802F22D6"
+   ],
+   "api_resolved": "ord@2208 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBB8",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@2224 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802F2262",
+    "0x1802F2291"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2224 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBC0",
+   "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+   "api": "ord@3454 [plain]",
+   "ff15_count": 153,
+   "ff25_count": 5,
+   "ff15_sites": [
+    "0x180097189",
+    "0x1800972D9",
+    "0x180097C92",
+    "0x180097DD1",
+    "0x180097F65",
+    "0x18009B046",
+    "0x18009B2DC",
+    "0x18009BCD8",
+    "0x18009BD66",
+    "0x18009C309"
+   ],
+   "ff25_sites": [
+    "0x1800959F1",
+    "0x1801F44E4",
+    "0x18029E71D",
+    "0x1803D2D37",
+    "0x1803D7700"
+   ],
+   "api_resolved": "ord@3454 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBD0",
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "api": "ord@3900 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18026566A",
+    "0x18026574F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3900 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBD8",
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "api": "ord@2394 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D4E96"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2394 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBE0",
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "api": "ord@2418 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D5294"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2418 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBE8",
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "api": "ord@3846 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18021ED11",
+    "0x18021FD80",
+    "0x1802C28E1"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3846 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBBF0",
+   "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+   "api": "ord@2368 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803D4E8C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2368 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC00",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4696 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8158"
+   ],
+   "api_resolved": "ord@4696 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC08",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4690 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8152"
+   ],
+   "api_resolved": "ord@4690 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC10",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@3978 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180161A69",
+    "0x180198A91",
+    "0x1802AE542"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3978 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC18",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4682 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D814C"
+   ],
+   "api_resolved": "ord@4682 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC20",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4674 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8146"
+   ],
+   "api_resolved": "ord@4674 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC28",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@3968 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18017888A",
+    "0x180227DF3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3968 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC30",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4792 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8140"
+   ],
+   "api_resolved": "ord@4792 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC38",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4712 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8164"
+   ],
+   "api_resolved": "ord@4712 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC40",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@3986 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180162849",
+    "0x180199A02",
+    "0x1802B173D"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3986 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC48",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4784 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D813A"
+   ],
+   "api_resolved": "ord@4784 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC50",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4726 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D816A"
+   ],
+   "api_resolved": "ord@4726 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC58",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4704 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D815E"
+   ],
+   "api_resolved": "ord@4704 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC60",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@3994 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180198D26"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3994 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC68",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4776 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8134"
+   ],
+   "api_resolved": "ord@4776 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC70",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4768 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D812E"
+   ],
+   "api_resolved": "ord@4768 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC78",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@2120 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7724"
+   ],
+   "api_resolved": "ord@2120 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC80",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@2114 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D771E"
+   ],
+   "api_resolved": "ord@2114 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC88",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4608 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8176"
+   ],
+   "api_resolved": "ord@4608 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC90",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4616 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D817C"
+   ],
+   "api_resolved": "ord@4616 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBC98",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4624 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8182"
+   ],
+   "api_resolved": "ord@4624 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCA0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4632 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8188"
+   ],
+   "api_resolved": "ord@4632 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCA8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4760 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8128"
+   ],
+   "api_resolved": "ord@4760 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCB0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4752 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8122"
+   ],
+   "api_resolved": "ord@4752 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCB8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4734 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8170"
+   ],
+   "api_resolved": "ord@4734 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCC0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4640 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D818E"
+   ],
+   "api_resolved": "ord@4640 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCC8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4648 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D8194"
+   ],
+   "api_resolved": "ord@4648 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCD0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4662 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D819A"
+   ],
+   "api_resolved": "ord@4662 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCD8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4670 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81A0"
+   ],
+   "api_resolved": "ord@4670 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCE0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@5062 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81A6"
+   ],
+   "api_resolved": "ord@5062 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCE8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@4002 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180198A06"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4002 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCF0",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@5070 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81AC"
+   ],
+   "api_resolved": "ord@5070 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBCF8",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@5108 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81C4"
+   ],
+   "api_resolved": "ord@5108 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD00",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@5106 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81CA"
+   ],
+   "api_resolved": "ord@5106 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD08",
+   "dll": "api-ms-win-crt-math-l1-1-0.dll",
+   "api": "ord@2570 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803336A7"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2570 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD18",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3938 [plain]",
+   "ff15_count": 46,
+   "ff25_count": 3,
+   "ff15_sites": [
+    "0x18021EBAF",
+    "0x18021F20E",
+    "0x18021F475",
+    "0x18021F522",
+    "0x1802208F0",
+    "0x1802209B3",
+    "0x18023AEDE",
+    "0x18023AFB0",
+    "0x18023DF54",
+    "0x1802D292A"
+   ],
+   "ff25_sites": [
+    "0x1802EF04F",
+    "0x1802EF081",
+    "0x1802EFA5A"
+   ],
+   "api_resolved": "ord@3938 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD20",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3930 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FF64F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3930 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD28",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2654 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7766"
+   ],
+   "api_resolved": "ord@2654 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD30",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3912 [plain]",
+   "ff15_count": 52,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801F6F56",
+    "0x18020A069",
+    "0x18020AB4F",
+    "0x18020AF25",
+    "0x18020AF2C",
+    "0x18021D316",
+    "0x18021D389",
+    "0x18021D7E9",
+    "0x18021F8A4",
+    "0x180220420"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3912 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD38",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3810 [plain]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180118F16",
+    "0x1801225FF",
+    "0x1801F5D79",
+    "0x18021A7F7",
+    "0x18022CDA8",
+    "0x18023C6F9",
+    "0x1802519A3",
+    "0x18027E660",
+    "0x1802804E9",
+    "0x180282020"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3810 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD40",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3836 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011891A",
+    "0x18011968A",
+    "0x180122455",
+    "0x18012261B"
+   ],
+   "ff25_sites": [
+    "0x1803D770C"
+   ],
+   "api_resolved": "ord@3836 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD48",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3712 [plain]",
+   "ff15_count": 103,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180120078",
+    "0x18012010E",
+    "0x180120128",
+    "0x18014B276",
+    "0x18014B281",
+    "0x18014B2A1",
+    "0x18014B3B3",
+    "0x18014B3C2",
+    "0x18014B3E2",
+    "0x18014B43C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3712 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD50",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2634 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7760"
+   ],
+   "api_resolved": "ord@2634 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD58",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2624 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D775A"
+   ],
+   "api_resolved": "ord@2624 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD60",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2146 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FDA21"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2146 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD68",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2738 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7754"
+   ],
+   "api_resolved": "ord@2738 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD70",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2714 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D774E"
+   ],
+   "api_resolved": "ord@2714 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD78",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2694 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7748"
+   ],
+   "api_resolved": "ord@2694 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD80",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2786 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7742"
+   ],
+   "api_resolved": "ord@2786 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD88",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2752 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D773C"
+   ],
+   "api_resolved": "ord@2752 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD90",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2350 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7736"
+   ],
+   "api_resolved": "ord@2350 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBD98",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2332 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7730"
+   ],
+   "api_resolved": "ord@2332 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDA0",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2162 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802FDA17"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2162 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDA8",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@2286 [plain]",
+   "ff15_count": 52,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802CC905",
+    "0x1802CCC21",
+    "0x1802CD058",
+    "0x1802CD338",
+    "0x1802CD8B9",
+    "0x1802CE008",
+    "0x1802CE22A",
+    "0x1802CE9E0",
+    "0x1802CED6B",
+    "0x1802CEDAA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2286 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDB0",
+   "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api": "ord@3612 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011E8F2",
+    "0x18011E9B4",
+    "0x18011EA51"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3612 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDC0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3710 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011BD54",
+    "0x18026FE80"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3710 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDC8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3690 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18011BF11"
+   ],
+   "ff25_sites": [
+    "0x1803584D1"
+   ],
+   "api_resolved": "ord@3690 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDD0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3680 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011BE0B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3680 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDD8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3678 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011C40E",
+    "0x18011C50F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3678 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDE0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3668 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011BD03"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3668 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDE8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3650 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011BF27"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3650 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDF0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2560 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031D664"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2560 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBDF8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2588 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180333546"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2588 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE00",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3748 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011C289",
+    "0x18011C2C0",
+    "0x18011C38E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3748 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE08",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3740 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18011C650",
+    "0x18011C6C2",
+    "0x180320747"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3740 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE10",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2598 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803336BE",
+    "0x180349E6D",
+    "0x180349FBA",
+    "0x18034A12D",
+    "0x18034A264"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2598 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE18",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2470 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180365A9B",
+    "0x18039CCC7",
+    "0x18039CEB3"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2470 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE20",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3616 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180159DE5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3616 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE28",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2068 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803076D1",
+    "0x18031E524",
+    "0x18031F431"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2068 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE30",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2462 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180365A6D",
+    "0x18039CCAD",
+    "0x18039CD97",
+    "0x18039CE9C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2462 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE38",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2438 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180349CDB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2438 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE40",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2250 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18030D167",
+    "0x180332C51"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2250 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE48",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3860 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18022D5A6",
+    "0x18022D656"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3860 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE50",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2524 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180332C09",
+    "0x180332C68"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2524 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE58",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2502 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803327A4"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2502 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE60",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3550 [plain]",
+   "ff15_count": 5,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180097287",
+    "0x1800972B0",
+    "0x1803108D9",
+    "0x1803384EE",
+    "0x180365AB5"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3550 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE68",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3328 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FA773",
+    "0x18019155F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3328 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE70",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3882 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18023C7F0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3882 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE78",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3428 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180095704"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3428 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE80",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3420 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800972F5",
+    "0x18011C185",
+    "0x18011C1B9",
+    "0x18030C855",
+    "0x180310939",
+    "0x180338522",
+    "0x180365B11",
+    "0x18039CBB9",
+    "0x18039CCE0"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3420 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE88",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3506 [plain]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180096DD3",
+    "0x180096FED",
+    "0x180097D7B",
+    "0x180097E45",
+    "0x1800FC358",
+    "0x1800FC3C3",
+    "0x180161661",
+    "0x1801616DA",
+    "0x1801915C4",
+    "0x1801A1C6E"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3506 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE90",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3496 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800971EB",
+    "0x1803326E9"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3496 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBE98",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3494 [plain]",
+   "ff15_count": 11,
+   "ff25_count": 1,
+   "ff15_sites": [
+    "0x18009E17E",
+    "0x18011C059",
+    "0x18011C6F9",
+    "0x18011CC5B",
+    "0x180318F1C",
+    "0x180318F49",
+    "0x180318F62",
+    "0x180319762",
+    "0x18031977B",
+    "0x18039CED1"
+   ],
+   "ff25_sites": [
+    "0x1800B23D9"
+   ],
+   "api_resolved": "ord@3494 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEA0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@2680 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031D604"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2680 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEA8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3478 [plain]",
+   "ff15_count": 12,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800972A3",
+    "0x1800972C6",
+    "0x18030C8E9",
+    "0x1803108C8",
+    "0x1803108EA",
+    "0x18031A0B6",
+    "0x1803384D3",
+    "0x1803385F8",
+    "0x180365AAC",
+    "0x180365ADB"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3478 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEB0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3468 [plain]",
+   "ff15_count": 32,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180097303",
+    "0x180097314",
+    "0x18009732A",
+    "0x18009E187",
+    "0x1800A7193",
+    "0x18011CCED",
+    "0x1803070A4",
+    "0x1803073C2",
+    "0x1803077CA",
+    "0x18030781A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3468 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEB8",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3578 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800A71A2",
+    "0x18011BC9A",
+    "0x1803309FA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3578 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEC0",
+   "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api": "ord@3560 [plain]",
+   "ff15_count": 12,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180159DC4",
+    "0x18022D4FE",
+    "0x18022D5AE",
+    "0x180301F8A",
+    "0x180306F8F",
+    "0x1803072AD",
+    "0x180307693",
+    "0x1803148B7",
+    "0x1803148C6",
+    "0x1803148D8"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3560 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBED0",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@5080 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81B8"
+   ],
+   "api_resolved": "ord@5080 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBED8",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@5078 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81B2"
+   ],
+   "api_resolved": "ord@5078 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEE0",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@5114 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81D0"
+   ],
+   "api_resolved": "ord@5114 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEE8",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2090 [plain]",
+   "ff15_count": 14,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180332898",
+    "0x18033291B",
+    "0x180332939",
+    "0x18033295E",
+    "0x18033297C",
+    "0x18033299A",
+    "0x180338121",
+    "0x180338143",
+    "0x180338165",
+    "0x180338187"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2090 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEF0",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2108 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1803329DA",
+    "0x180332A31",
+    "0x180357326"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2108 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBEF8",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2076 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18031D93C",
+    "0x18031DB7A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2076 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF00",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3376 [plain]",
+   "ff15_count": 3,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18023EAF3",
+    "0x180240D14",
+    "0x180280E67"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3376 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF08",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2556 [plain]",
+   "ff15_count": 6,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180342EB7",
+    "0x180343158",
+    "0x180343297",
+    "0x1803436B4",
+    "0x18034FB83",
+    "0x180358ACA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2556 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF10",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3788 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FE1AD",
+    "0x1800FE20A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3788 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF18",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2276 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1802B49C2"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2276 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF20",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2196 [plain]",
+   "ff15_count": 31,
+   "ff25_count": 2,
+   "ff15_sites": [
+    "0x1802EA09A",
+    "0x1802EA3B7",
+    "0x180306D88",
+    "0x180307DAA",
+    "0x180307DCC",
+    "0x180308071",
+    "0x1803083E8",
+    "0x1803084C0",
+    "0x1803084D9",
+    "0x180310729"
+   ],
+   "ff25_sites": [
+    "0x18035ADFC",
+    "0x1803D7712"
+   ],
+   "api_resolved": "ord@2196 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF28",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2206 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7718"
+   ],
+   "api_resolved": "ord@2206 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF30",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3798 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180102819",
+    "0x18010611B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3798 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF38",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2136 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 0,
+   "ff15_sites": [],
+   "ff25_sites": [],
+   "api_resolved": "ord@2136 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF40",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3800 [plain]",
+   "ff15_count": 17,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800FDE6D",
+    "0x1800FDEB8",
+    "0x1800FDF91",
+    "0x1800FE037",
+    "0x1800FE073",
+    "0x1800FE0AB",
+    "0x1801001E8",
+    "0x1801001FE",
+    "0x180100433",
+    "0x18010044C"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3800 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF48",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3910 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801A1FDA"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3910 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF50",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@4028 [plain]",
+   "ff15_count": 9,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801A1F34",
+    "0x18030843F",
+    "0x1803337CE",
+    "0x18033EC45",
+    "0x18033FE83",
+    "0x18034F095",
+    "0x18034F950",
+    "0x18035AFCA",
+    "0x18035B10A"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4028 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF58",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@2668 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D776C"
+   ],
+   "api_resolved": "ord@2668 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF60",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3364 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1800E168B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3364 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF68",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@4094 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180152C36",
+    "0x18034F342"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4094 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF70",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@4044 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180120DA6"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@4044 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF78",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@3642 [plain]",
+   "ff15_count": 7,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180244568",
+    "0x1802657F6",
+    "0x180299BE3",
+    "0x18029A163",
+    "0x1802B1A43",
+    "0x1802B1B48",
+    "0x1802BC123"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3642 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF80",
+   "dll": "api-ms-win-crt-string-l1-1-0.dll",
+   "api": "ord@5090 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D81BE"
+   ],
+   "api_resolved": "ord@5090 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF90",
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "api": "ord@2472 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18036D38F"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2472 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBF98",
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "api": "ord@2532 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180332D42"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2532 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBFA0",
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "api": "ord@2442 [plain]",
+   "ff15_count": 1,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18035A592"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2442 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBFA8",
+   "dll": "api-ms-win-crt-time-l1-1-0.dll",
+   "api": "ord@2134 [plain]",
+   "ff15_count": 24,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x180307C9E",
+    "0x18030869D",
+    "0x18031DE9A",
+    "0x18031E33C",
+    "0x18031EDA7",
+    "0x18031F16F",
+    "0x180326930",
+    "0x180326B76",
+    "0x180327B6F",
+    "0x18032B79B"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@2134 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBFB8",
+   "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+   "api": "ord@3864 [plain]",
+   "ff15_count": 4,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18022E430",
+    "0x180236250",
+    "0x180236432",
+    "0x180239100"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3864 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBFC0",
+   "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+   "api": "ord@3486 [plain]",
+   "ff15_count": 11,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x18009ED94",
+    "0x1800B9AD9",
+    "0x1800BD9C1",
+    "0x1800C307C",
+    "0x1800C31D2",
+    "0x1800E5892",
+    "0x1800F74EC",
+    "0x1800F79A5",
+    "0x180306E87",
+    "0x180307767"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "ord@3486 [plain]"
+  },
+  {
+   "iat_va": "0x00000001803EBFD0",
+   "dll": "bcrypt.dll",
+   "api": "ord@996 [plain]",
+   "ff15_count": 0,
+   "ff25_count": 1,
+   "ff15_sites": [],
+   "ff25_sites": [
+    "0x1803D7670"
+   ],
+   "api_resolved": "ord@996 [plain] <no-such-ord>"
+  },
+  {
+   "iat_va": "0x00000001803EBFE0",
+   "dll": "ntdll.dll",
+   "api": "ord@1018 [plain]",
+   "ff15_count": 2,
+   "ff25_count": 0,
+   "ff15_sites": [
+    "0x1801FEA44",
+    "0x1801FF599"
+   ],
+   "ff25_sites": [],
+   "api_resolved": "RtlFindActivationContextSectionString (ord 1018)"
+  }
+ ]
+}
